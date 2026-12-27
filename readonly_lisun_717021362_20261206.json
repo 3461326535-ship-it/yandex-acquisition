@@ -1,0 +1,304 @@
+{
+  "queriedAtLocal": "2026-12-06T02:56:44+08:00",
+  "campaignId": 717021362,
+  "readOnly": true,
+  "calls": {
+    "campaign": {
+      "service": "campaigns",
+      "method": "get",
+      "request": {
+        "method": "get",
+        "params": {
+          "SelectionCriteria": {
+            "Ids": [
+              717021362
+            ]
+          },
+          "FieldNames": [
+            "Id",
+            "Name",
+            "Type",
+            "Status",
+            "State",
+            "StartDate"
+          ],
+          "TextCampaignFieldNames": [
+            "BiddingStrategy",
+            "Settings"
+          ],
+          "Page": {
+            "Limit": 10,
+            "Offset": 0
+          }
+        }
+      },
+      "httpStatus": 200,
+      "requestId": "7004366160244003166",
+      "Units": "11/167952/168000",
+      "response": {
+        "result": {
+          "Campaigns": [
+            {
+              "Id": 717021362,
+              "Name": "CIS_2026_Products_20_SevenCountries",
+              "StartDate": "2026-12-03",
+              "Type": "TEXT_CAMPAIGN",
+              "Status": "ACCEPTED",
+              "State": "ON",
+              "TextCampaign": {
+                "BiddingStrategy": {
+                  "Search": {
+                    "BiddingStrategyType": "AVERAGE_CPC",
+                    "AverageCpc": {
+                      "AverageCpc": 1000000,
+                      "WeeklySpendLimit": 30000000,
+                      "BudgetType": "WEEKLY_BUDGET"
+                    }
+                  },
+                  "Network": {
+                    "BiddingStrategyType": "SERVING_OFF"
+                  }
+                },
+                "Settings": [
+                  {
+                    "Option": "ADD_METRICA_TAG",
+                    "Value": "NO"
+                  },
+                  {
+                    "Option": "ADD_OPENSTAT_TAG",
+                    "Value": "NO"
+                  },
+                  {
+                    "Option": "ADD_TO_FAVORITES",
+                    "Value": "NO"
+                  },
+                  {
+                    "Option": "CAMPAIGN_EXACT_PHRASE_MATCHING_ENABLED",
+                    "Value": "NO"
+                  },
+                  {
+                    "Option": "DAILY_BUDGET_ALLOWED",
+                    "Value": "YES"
+                  },
+                  {
+                    "Option": "ENABLE_AREA_OF_INTEREST_TARGETING",
+                    "Value": "YES"
+                  },
+                  {
+                    "Option": "ENABLE_COMPANY_INFO",
+                    "Value": "YES"
+                  },
+                  {
+                    "Option": "ENABLE_EXTENDED_AD_TITLE",
+                    "Value": "YES"
+                  },
+                  {
+                    "Option": "ENABLE_SITE_MONITORING",
+                    "Value": "NO"
+                  },
+                  {
+                    "Option": "EXCLUDE_PAUSED_COMPETING_ADS",
+                    "Value": "NO"
+                  },
+                  {
+                    "Option": "MAINTAIN_NETWORK_CPC",
+                    "Value": "NO"
+                  },
+                  {
+                    "Option": "REQUIRE_SERVICING",
+                    "Value": "NO"
+                  },
+                  {
+                    "Option": "SHARED_ACCOUNT_ENABLED",
+                    "Value": "YES"
+                  },
+                  {
+                    "Option": "ALTERNATIVE_TEXTS_ENABLED",
+                    "Value": "YES"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "feed": {
+      "service": "feeds",
+      "method": "get",
+      "request": {
+        "method": "get",
+        "params": {
+          "SelectionCriteria": {
+            "Ids": [
+              4184466,
+              4039059
+            ]
+          },
+          "FieldNames": [
+            "Id",
+            "Name",
+            "BusinessType",
+            "SourceType",
+            "Status",
+            "NumberOfItems",
+            "NumberOfListings",
+            "UpdatedAt",
+            "FilterSchema"
+          ],
+          "UrlFeedFieldNames": [
+            "Url",
+            "RemoveUtmTags"
+          ],
+          "Page": {
+            "Limit": 10,
+            "Offset": 0
+          }
+        }
+      },
+      "httpStatus": 200,
+      "requestId": "5715261538477241040",
+      "Units": "17/167935/168000",
+      "response": {
+        "result": {
+          "Feeds": [
+            {
+              "Id": 4039059,
+              "Name": "Товары с сайта ru.lisungroup.com",
+              "BusinessType": "OTHER",
+              "FilterSchema": "SiteSchema",
+              "UpdatedAt": "2026-11-12T17:11:44",
+              "NumberOfItems": 789,
+              "NumberOfListings": 3,
+              "Status": "DONE",
+              "UrlFeed": {
+                "Url": "https://ru.lisungroup.com/",
+                "RemoveUtmTags": "NO"
+              }
+            },
+            {
+              "Id": 4184466,
+              "Name": "LISUN CIS products 2026-12",
+              "BusinessType": "OTHER",
+              "SourceType": "URL",
+              "FilterSchema": "PerformanceDefault",
+              "UpdatedAt": "2026-12-05T19:12:02",
+              "NumberOfItems": 20,
+              "NumberOfListings": 0,
+              "Status": "DONE",
+              "UrlFeed": {
+                "Url": "https://demo.lisungroup.cn/yandex-feed.xml?v=20261203-1602",
+                "RemoveUtmTags": "NO"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "adgroups": {
+      "service": "adgroups",
+      "method": "get",
+      "request": {
+        "method": "get",
+        "params": {
+          "SelectionCriteria": {
+            "CampaignIds": [
+              717021362
+            ]
+          },
+          "FieldNames": [
+            "Id",
+            "CampaignId",
+            "Name",
+            "Status",
+            "ServingStatus",
+            "Type",
+            "RegionIds"
+          ],
+          "Page": {
+            "Limit": 1000,
+            "Offset": 0
+          }
+        }
+      },
+      "httpStatus": 200,
+      "requestId": "1960473451020192064",
+      "Units": "16/167919/168000",
+      "response": {
+        "result": {
+          "AdGroups": [
+            {
+              "Id": 5835845226,
+              "Name": "CIS7_20_Audited_Products_OfferOnly",
+              "CampaignId": 717021362,
+              "Status": "ACCEPTED",
+              "Type": "TEXT_AD_GROUP",
+              "ServingStatus": "ELIGIBLE",
+              "RegionIds": [
+                225,
+                977,
+                167,
+                168,
+                169,
+                207,
+                208,
+                209
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "ads": {
+      "service": "ads",
+      "method": "get",
+      "request": {
+        "method": "get",
+        "params": {
+          "SelectionCriteria": {
+            "CampaignIds": [
+              717021362
+            ]
+          },
+          "FieldNames": [
+            "Id",
+            "CampaignId",
+            "AdGroupId",
+            "Status",
+            "State",
+            "Type"
+          ],
+          "Page": {
+            "Limit": 1000,
+            "Offset": 0
+          }
+        }
+      },
+      "httpStatus": 200,
+      "requestId": "268612704745377291",
+      "Units": "17/167902/168000",
+      "response": {
+        "result": {
+          "Ads": [
+            {
+              "Id": 1928744985853100333,
+              "CampaignId": 717021362,
+              "AdGroupId": 5835845226,
+              "Status": "UNKNOWN",
+              "State": "ARCHIVED",
+              "Type": "SHOPPING_AD"
+            },
+            {
+              "Id": 1928747168769449404,
+              "CampaignId": 717021362,
+              "AdGroupId": 5835845226,
+              "Status": "ACCEPTED",
+              "State": "ON",
+              "Type": "SHOPPING_AD"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

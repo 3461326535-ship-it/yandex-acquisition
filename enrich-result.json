@@ -1,0 +1,122 @@
+[
+ {
+  "adGroupId": 5832353356,
+  "adId": 1928099727146962505,
+  "status": "OK",
+  "sitelinkSetId": 1529802298
+ },
+ {
+  "adGroupId": 5832353357,
+  "adId": 1928099727146962506,
+  "status": "OK",
+  "sitelinkSetId": 1529802301
+ },
+ {
+  "adGroupId": 5832353358,
+  "adId": 1928099727146962507,
+  "status": "OK",
+  "sitelinkSetId": 1529802305
+ },
+ {
+  "adGroupId": 5832353359,
+  "adId": 1928099727146962508,
+  "status": "OK",
+  "sitelinkSetId": 1529802309
+ },
+ {
+  "adGroupId": 5832353360,
+  "adId": 1928099727146962509,
+  "status": "OK",
+  "sitelinkSetId": 1529802313
+ },
+ {
+  "adGroupId": 5832353361,
+  "adId": 1928099727146962510,
+  "status": "AD FAIL: API 1000: The service is temporarily unavailable",
+  "sitelinkSetId": 1529802319
+ },
+ {
+  "adGroupId": 5832353362,
+  "adId": 1928099727146962511,
+  "status": "OK",
+  "sitelinkSetId": 1529802325
+ },
+ {
+  "adGroupId": 5832353363,
+  "adId": 1928099727146962512,
+  "status": "AD FAIL: [{\"Code\": 5001, \"Message\": \"Maximum length exceeded\", \"Details\": \"Value in field  must not exceed 20 characters\"}]",
+  "sitelinkSetId": 1529802331
+ },
+ {
+  "adGroupId": 5832353364,
+  "adId": 1928099727146962513,
+  "status": "OK",
+  "sitelinkSetId": 1529802333
+ },
+ {
+  "adGroupId": 5832353365,
+  "adId": 1928099727146962514,
+  "status": "OK",
+  "sitelinkSetId": 1529802336
+ },
+ {
+  "adGroupId": 5832353366,
+  "adId": 1928099727146962515,
+  "status": "OK",
+  "sitelinkSetId": 1529802416
+ },
+ {
+  "adGroupId": 5832353367,
+  "adId": 1928099727146962516,
+  "status": "OK",
+  "sitelinkSetId": 1529802420
+ },
+ {
+  "adGroupId": 5832353368,
+  "adId": 1928099727146962517,
+  "status": "OK",
+  "sitelinkSetId": 1529802425
+ },
+ {
+  "adGroupId": 5832353369,
+  "adId": 1928099727146962518,
+  "status": "OK",
+  "sitelinkSetId": 1529802427
+ },
+ {
+  "adGroupId": 5832353370,
+  "adId": 1928099727146962519,
+  "status": "OK",
+  "sitelinkSetId": 1529802431
+ },
+ {
+  "adGroupId": 5832353371,
+  "adId": 1928099727146962520,
+  "status": "SKIP (already done)",
+  "sitelinkSetId": 1529801864
+ },
+ {
+  "adGroupId": 5832353372,
+  "adId": 1928099727146962521,
+  "status": "AD FAIL: [{\"Code\": 5001, \"Message\": \"Maximum length exceeded\", \"Details\": \"Value in field  must not exceed 20 characters\"}]",
+  "sitelinkSetId": 1529802434
+ },
+ {
+  "adGroupId": 5832353373,
+  "adId": 1928099727146962522,
+  "status": "OK",
+  "sitelinkSetId": 1529802437
+ },
+ {
+  "adGroupId": 5832353374,
+  "adId": 1928099727146962523,
+  "status": "OK",
+  "sitelinkSetId": 1529802518
+ },
+ {
+  "adGroupId": 5832353375,
+  "adId": 1928099727146962524,
+  "status": "OK",
+  "sitelinkSetId": 1529802524
+ }
+]

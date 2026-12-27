@@ -1,0 +1,189 @@
+﻿{
+  "timestamp": "2026-11-26T17:17:09",
+  "operations": [
+    "campaign-startdate",
+    "campaign-resume"
+  ],
+  "results": [
+    {
+      "operation": {
+        "type": "campaign-startdate",
+        "ids": [
+          716738018,
+          716738019,
+          716738020,
+          716738021
+        ],
+        "startDate": "2026-11-26",
+        "reason": "全部20条广告已通过审核，将新统一CIS系列开始日期改为今天，避免暂停旧系列后断流"
+      },
+      "httpStatus": 200,
+      "requestId": "8074182883194862195",
+      "response": {
+        "result": {
+          "UpdateResults": [
+            {
+              "Id": 716738018,
+              "Errors": []
+            },
+            {
+              "Id": 716738019,
+              "Errors": []
+            },
+            {
+              "Id": 716738020,
+              "Errors": []
+            },
+            {
+              "Id": 716738021,
+              "Errors": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "operation": {
+        "type": "campaign-resume",
+        "ids": [
+          716738018,
+          716738019,
+          716738020,
+          716738021
+        ],
+        "reason": "启用4个统一CIS产品系列；旧系列将在确认新系列State ON后另行暂停"
+      },
+      "httpStatus": 200,
+      "requestId": "3660677425238275175",
+      "response": {
+        "result": {
+          "ResumeResults": [
+            {
+              "Id": 716738018,
+              "Warnings": [
+                {
+                  "Code": 10021,
+                  "Message": "Object is not stopped",
+                  "Details": "Campaign is not stopped"
+                }
+              ],
+              "Errors": []
+            },
+            {
+              "Id": 716738019,
+              "Warnings": [
+                {
+                  "Code": 10021,
+                  "Message": "Object is not stopped",
+                  "Details": "Campaign is not stopped"
+                }
+              ],
+              "Errors": []
+            },
+            {
+              "Id": 716738020,
+              "Warnings": [
+                {
+                  "Code": 10021,
+                  "Message": "Object is not stopped",
+                  "Details": "Campaign is not stopped"
+                }
+              ],
+              "Errors": []
+            },
+            {
+              "Id": 716738021,
+              "Warnings": [
+                {
+                  "Code": 10021,
+                  "Message": "Object is not stopped",
+                  "Details": "Campaign is not stopped"
+                }
+              ],
+              "Errors": []
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "verification": [
+    {
+      "ids": [
+        716738018,
+        716738019,
+        716738020,
+        716738021
+      ],
+      "current": [
+        {
+          "Id": 716738018,
+          "Name": "CIS_2026_Lighting_Photometry",
+          "StartDate": "2026-11-26",
+          "Status": "ACCEPTED",
+          "State": "ON"
+        },
+        {
+          "Id": 716738019,
+          "Name": "CIS_2026_EMC",
+          "StartDate": "2026-11-26",
+          "Status": "ACCEPTED",
+          "State": "ON"
+        },
+        {
+          "Id": 716738020,
+          "Name": "CIS_2026_Environmental",
+          "StartDate": "2026-11-26",
+          "Status": "ACCEPTED",
+          "State": "ON"
+        },
+        {
+          "Id": 716738021,
+          "Name": "CIS_2026_Electrical_Safety",
+          "StartDate": "2026-11-26",
+          "Status": "ACCEPTED",
+          "State": "ON"
+        }
+      ]
+    },
+    {
+      "ids": [
+        716738018,
+        716738019,
+        716738020,
+        716738021
+      ],
+      "current": [
+        {
+          "Id": 716738018,
+          "Name": "CIS_2026_Lighting_Photometry",
+          "StartDate": "2026-11-26",
+          "Status": "ACCEPTED",
+          "State": "ON"
+        },
+        {
+          "Id": 716738019,
+          "Name": "CIS_2026_EMC",
+          "StartDate": "2026-11-26",
+          "Status": "ACCEPTED",
+          "State": "ON"
+        },
+        {
+          "Id": 716738020,
+          "Name": "CIS_2026_Environmental",
+          "StartDate": "2026-11-26",
+          "Status": "ACCEPTED",
+          "State": "ON"
+        },
+        {
+          "Id": 716738021,
+          "Name": "CIS_2026_Electrical_Safety",
+          "StartDate": "2026-11-26",
+          "Status": "ACCEPTED",
+          "State": "ON"
+        }
+      ]
+    }
+  ]
+}
+

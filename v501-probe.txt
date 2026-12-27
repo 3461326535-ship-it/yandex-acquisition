@@ -1,0 +1,7 @@
+v501/feeditems → HTTP 404 
+
+v501/feeds → HTTP 200 {"result":{"Feeds":[{"Id":4039059,"Name":"Товары с сайта ru.lisungroup.com"}]}}
+
+v5/feeditems → HTTP 404 
+
+v5/feeds → HTTP 200 {"result":{"Feeds":[{"Id":4039059,"Name":"Товары с сайта ru.lisungroup.com"}]}}

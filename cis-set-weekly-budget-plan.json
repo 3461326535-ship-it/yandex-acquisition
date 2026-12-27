@@ -1,0 +1,28 @@
+{
+  "operations": [
+    {
+      "type": "campaign-budget",
+      "ids": [716738018],
+      "weeklyLimit": 25,
+      "reason": "Lighting & Photometry（3个产品）：切换为每周预算内尽可能获得点击，周预算 $25"
+    },
+    {
+      "type": "campaign-budget",
+      "ids": [716738019],
+      "weeklyLimit": 50,
+      "reason": "EMC（12个产品，历史报价与订单最多）：周预算 $50"
+    },
+    {
+      "type": "campaign-budget",
+      "ids": [716738020],
+      "weeklyLimit": 25,
+      "reason": "Environmental（4个产品）：周预算 $25"
+    },
+    {
+      "type": "campaign-budget",
+      "ids": [716738021],
+      "weeklyLimit": 10,
+      "reason": "Electrical Safety（1个产品）：周预算 $10"
+    }
+  ]
+}

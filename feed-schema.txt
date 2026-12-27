@@ -1,0 +1,26 @@
+{
+ "result": {
+  "Feeds": [
+   {
+    "Id": 4039059,
+    "Name": "Товары с сайта ru.lisungroup.com",
+    "FilterSchema": "SiteSchema",
+    "NumberOfItems": 776,
+    "TitleAndTextSources": null
+   },
+   {
+    "Id": 4184466,
+    "Name": "LISUN CIS products 2026-12",
+    "FilterSchema": "PerformanceDefault",
+    "NumberOfItems": 20,
+    "TitleAndTextSources": {
+     "Items": [
+      "name",
+      "description",
+      "vendor"
+     ]
+    }
+   }
+  ]
+ }
+}

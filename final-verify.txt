@@ -1,0 +1,22 @@
+1928099727146962505  5832353356   T=50 X=68 sl=Y dp=gniofotometr      img=Y        OK
+1928099727146962506  5832353357   T=53 X=66 sl=Y dp=sfera-lpce2       img=Y        OK
+1928099727146962507  5832353358   T=55 X=65 sl=Y dp=spektroradiometr  img=Y        OK
+1928099727146962508  5832353359   T=56 X=69 sl=Y dp=emi-priemnik      img=Y        OK
+1928099727146962509  5832353360   T=52 X=66 sl=Y dp=surge-generator   img=Y        OK
+1928099727146962510  5832353361   T=53 X=66 sl=Y dp=esd-generator     img=Y        OK
+1928099727146962511  5832353362   T=42 X=63 sl=Y dp=eft-generator     img=Y        OK
+1928099727146962512  5832353363   T=45 X=67 sl=Y dp=provaly-napr      img=Y        OK
+1928099727146962513  5832353364   T=56 X=66 sl=Y dp=iso-7637-2        img=Y        OK
+1928099727146962514  5832353365   T=54 X=62 sl=Y dp=iso-16750-2       img=Y        OK
+1928099727146962515  5832353366   T=40 X=66 sl=Y dp=rf-conducted      img=Y        OK
+1928099727146962516  5832353367   T=39 X=68 sl=Y dp=garmoniki-fliker  img=Y        OK
+1928099727146962517  5832353368   T=56 X=63 sl=Y dp=usilitel-ems      img=Y        OK
+1928099727146962518  5832353369   T=36 X=61 sl=Y dp=bezehovaya-kamera img=Y        OK
+1928099727146962519  5832353370   T=47 X=67 sl=Y dp=gtem-kamera       img=Y        OK
+1928099727146962520  5832353371   T=37 X=68 sl=Y dp=ip-test-kamera    img=Y        OK
+1928099727146962521  5832353372   T=40 X=69 sl=Y dp=klimat-kamera     img=Y        OK
+1928099727146962522  5832353373   T=56 X=61 sl=Y dp=uf-kamera         img=Y        OK
+1928099727146962523  5832353374   T=51 X=65 sl=Y dp=solyanoy-tuman    img=Y        OK
+1928099727146962524  5832353375   T=55 X=67 sl=Y dp=glow-wire         img=Y        OK
+
+完整度: 20/20

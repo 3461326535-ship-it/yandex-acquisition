@@ -1,0 +1,2 @@
+OTHER    ERR 8000 | Invalid value for Feeds.UrlFeed
+RETAIL   ERR 8000 | Invalid value for Feeds.UrlFeed

@@ -1,0 +1,32 @@
+=== 旧 feed 4039059 ===
+[
+ {
+  "Id": 4039059,
+  "Name": "Товары с сайта ru.lisungroup.com",
+  "CampaignIds": {},
+  "NumberOfItems": 776,
+  "NumberOfListings": 3,
+  "Status": "DONE",
+  "UrlFeed": {
+   "Url": "https://ru.lisungroup.com/"
+  }
+ }
+]
+
+=== 全部系列（含 Type）===
+  29685287     ru.lisungroup.com Поиск            TEXT_CAMPAIGN          SUSPENDED
+  30766965     网盟平台                               TEXT_CAMPAIGN          ARCHIVED
+  30767003     力汕电子科技有限公司+网盟平台                    TEXT_CAMPAIGN          ARCHIVED
+  716087815    RU_Search_Optical                  TEXT_CAMPAIGN          SUSPENDED
+  716087816    RU_Search_EMC                      TEXT_CAMPAIGN          SUSPENDED
+  716087817    RU_Search_Environmental            TEXT_CAMPAIGN          SUSPENDED
+  716087818    UZ_Search_EMC                      TEXT_CAMPAIGN          SUSPENDED
+  716087819    UZ_Search_Laboratory               TEXT_CAMPAIGN          SUSPENDED
+  716087820    KZ_Search_Core                     TEXT_CAMPAIGN          SUSPENDED
+  716087821    BY_Search_EMC                      TEXT_CAMPAIGN          SUSPENDED
+  716087822    CIS_Other_Search                   TEXT_CAMPAIGN          SUSPENDED
+  716087823    CIS_Search_Brand                   TEXT_CAMPAIGN          ON
+  716738018    CIS_2026_Lighting_Photometry       TEXT_CAMPAIGN          ON
+  716738019    CIS_2026_EMC                       TEXT_CAMPAIGN          ON
+  716738020    CIS_2026_Environmental             TEXT_CAMPAIGN          ON
+  716738021    CIS_2026_Electrical_Safety         TEXT_CAMPAIGN          ON

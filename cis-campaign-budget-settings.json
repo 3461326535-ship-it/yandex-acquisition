@@ -1,0 +1,1268 @@
+{
+  "result": {
+    "Campaigns": [
+      {
+        "Id": 29685287,
+        "Name": "ru.lisungroup.com Поиск",
+        "Type": "TEXT_CAMPAIGN",
+        "Status": "ACCEPTED",
+        "State": "SUSPENDED",
+        "TextCampaign": {
+          "BiddingStrategy": {
+            "Search": {
+              "BiddingStrategyType": "WB_MAXIMUM_CONVERSION_RATE",
+              "WbMaximumConversionRate": {
+                "GoalId": 13,
+                "WeeklySpendLimit": 20000000,
+                "BudgetType": "WEEKLY_BUDGET",
+                "BidCeiling": null
+              }
+            },
+            "Network": {
+              "BiddingStrategyType": "SERVING_OFF"
+            }
+          },
+          "Settings": [
+            {
+              "Option": "ADD_METRICA_TAG",
+              "Value": "YES"
+            },
+            {
+              "Option": "ADD_OPENSTAT_TAG",
+              "Value": "NO"
+            },
+            {
+              "Option": "ADD_TO_FAVORITES",
+              "Value": "NO"
+            },
+            {
+              "Option": "CAMPAIGN_EXACT_PHRASE_MATCHING_ENABLED",
+              "Value": "YES"
+            },
+            {
+              "Option": "DAILY_BUDGET_ALLOWED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_AREA_OF_INTEREST_TARGETING",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_COMPANY_INFO",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_EXTENDED_AD_TITLE",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_SITE_MONITORING",
+              "Value": "YES"
+            },
+            {
+              "Option": "EXCLUDE_PAUSED_COMPETING_ADS",
+              "Value": "NO"
+            },
+            {
+              "Option": "MAINTAIN_NETWORK_CPC",
+              "Value": "NO"
+            },
+            {
+              "Option": "REQUIRE_SERVICING",
+              "Value": "NO"
+            },
+            {
+              "Option": "SHARED_ACCOUNT_ENABLED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ALTERNATIVE_TEXTS_ENABLED",
+              "Value": "YES"
+            }
+          ]
+        }
+      },
+      {
+        "Id": 30766965,
+        "Name": "网盟平台",
+        "Type": "TEXT_CAMPAIGN",
+        "Status": "MODERATION",
+        "State": "ARCHIVED",
+        "TextCampaign": {
+          "BiddingStrategy": {
+            "Search": {
+              "BiddingStrategyType": "AVERAGE_CPC",
+              "AverageCpc": {
+                "AverageCpc": 30000,
+                "WeeklySpendLimit": 10000000,
+                "BudgetType": "WEEKLY_BUDGET"
+              }
+            },
+            "Network": {
+              "BiddingStrategyType": "NETWORK_DEFAULT"
+            }
+          },
+          "Settings": [
+            {
+              "Option": "ADD_METRICA_TAG",
+              "Value": "YES"
+            },
+            {
+              "Option": "ADD_OPENSTAT_TAG",
+              "Value": "NO"
+            },
+            {
+              "Option": "ADD_TO_FAVORITES",
+              "Value": "NO"
+            },
+            {
+              "Option": "CAMPAIGN_EXACT_PHRASE_MATCHING_ENABLED",
+              "Value": "NO"
+            },
+            {
+              "Option": "DAILY_BUDGET_ALLOWED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_AREA_OF_INTEREST_TARGETING",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_COMPANY_INFO",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_EXTENDED_AD_TITLE",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_SITE_MONITORING",
+              "Value": "NO"
+            },
+            {
+              "Option": "EXCLUDE_PAUSED_COMPETING_ADS",
+              "Value": "NO"
+            },
+            {
+              "Option": "MAINTAIN_NETWORK_CPC",
+              "Value": "NO"
+            },
+            {
+              "Option": "REQUIRE_SERVICING",
+              "Value": "NO"
+            },
+            {
+              "Option": "SHARED_ACCOUNT_ENABLED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ALTERNATIVE_TEXTS_ENABLED",
+              "Value": "NO"
+            }
+          ]
+        }
+      },
+      {
+        "Id": 30767003,
+        "Name": "力汕电子科技有限公司+网盟平台",
+        "Type": "TEXT_CAMPAIGN",
+        "Status": "MODERATION",
+        "State": "ARCHIVED",
+        "TextCampaign": {
+          "BiddingStrategy": {
+            "Search": {
+              "BiddingStrategyType": "SERVING_OFF"
+            },
+            "Network": {
+              "BiddingStrategyType": "WB_MAXIMUM_CLICKS",
+              "WbMaximumClicks": {
+                "WeeklySpendLimit": 10000000,
+                "BudgetType": "WEEKLY_BUDGET",
+                "BidCeiling": 150000
+              }
+            }
+          },
+          "Settings": [
+            {
+              "Option": "ADD_METRICA_TAG",
+              "Value": "NO"
+            },
+            {
+              "Option": "ADD_OPENSTAT_TAG",
+              "Value": "NO"
+            },
+            {
+              "Option": "ADD_TO_FAVORITES",
+              "Value": "NO"
+            },
+            {
+              "Option": "CAMPAIGN_EXACT_PHRASE_MATCHING_ENABLED",
+              "Value": "NO"
+            },
+            {
+              "Option": "DAILY_BUDGET_ALLOWED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_AREA_OF_INTEREST_TARGETING",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_COMPANY_INFO",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_EXTENDED_AD_TITLE",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_SITE_MONITORING",
+              "Value": "YES"
+            },
+            {
+              "Option": "EXCLUDE_PAUSED_COMPETING_ADS",
+              "Value": "NO"
+            },
+            {
+              "Option": "MAINTAIN_NETWORK_CPC",
+              "Value": "YES"
+            },
+            {
+              "Option": "REQUIRE_SERVICING",
+              "Value": "NO"
+            },
+            {
+              "Option": "SHARED_ACCOUNT_ENABLED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ALTERNATIVE_TEXTS_ENABLED",
+              "Value": "NO"
+            }
+          ]
+        }
+      },
+      {
+        "Id": 716087815,
+        "Name": "RU_Search_Optical",
+        "Type": "TEXT_CAMPAIGN",
+        "Status": "ACCEPTED",
+        "State": "SUSPENDED",
+        "TextCampaign": {
+          "BiddingStrategy": {
+            "Search": {
+              "BiddingStrategyType": "WB_MAXIMUM_CLICKS",
+              "WbMaximumClicks": {
+                "WeeklySpendLimit": 20000000,
+                "BudgetType": "WEEKLY_BUDGET",
+                "BidCeiling": 550000
+              }
+            },
+            "Network": {
+              "BiddingStrategyType": "SERVING_OFF"
+            }
+          },
+          "Settings": [
+            {
+              "Option": "ADD_METRICA_TAG",
+              "Value": "YES"
+            },
+            {
+              "Option": "ADD_OPENSTAT_TAG",
+              "Value": "NO"
+            },
+            {
+              "Option": "ADD_TO_FAVORITES",
+              "Value": "NO"
+            },
+            {
+              "Option": "CAMPAIGN_EXACT_PHRASE_MATCHING_ENABLED",
+              "Value": "NO"
+            },
+            {
+              "Option": "DAILY_BUDGET_ALLOWED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_AREA_OF_INTEREST_TARGETING",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_COMPANY_INFO",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_EXTENDED_AD_TITLE",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_SITE_MONITORING",
+              "Value": "NO"
+            },
+            {
+              "Option": "EXCLUDE_PAUSED_COMPETING_ADS",
+              "Value": "NO"
+            },
+            {
+              "Option": "MAINTAIN_NETWORK_CPC",
+              "Value": "NO"
+            },
+            {
+              "Option": "REQUIRE_SERVICING",
+              "Value": "NO"
+            },
+            {
+              "Option": "SHARED_ACCOUNT_ENABLED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ALTERNATIVE_TEXTS_ENABLED",
+              "Value": "YES"
+            }
+          ]
+        }
+      },
+      {
+        "Id": 716087816,
+        "Name": "RU_Search_EMC",
+        "Type": "TEXT_CAMPAIGN",
+        "Status": "ACCEPTED",
+        "State": "SUSPENDED",
+        "TextCampaign": {
+          "BiddingStrategy": {
+            "Search": {
+              "BiddingStrategyType": "WB_MAXIMUM_CLICKS",
+              "WbMaximumClicks": {
+                "WeeklySpendLimit": 40000000,
+                "BudgetType": "WEEKLY_BUDGET",
+                "BidCeiling": 550000
+              }
+            },
+            "Network": {
+              "BiddingStrategyType": "SERVING_OFF"
+            }
+          },
+          "Settings": [
+            {
+              "Option": "ADD_METRICA_TAG",
+              "Value": "YES"
+            },
+            {
+              "Option": "ADD_OPENSTAT_TAG",
+              "Value": "NO"
+            },
+            {
+              "Option": "ADD_TO_FAVORITES",
+              "Value": "NO"
+            },
+            {
+              "Option": "CAMPAIGN_EXACT_PHRASE_MATCHING_ENABLED",
+              "Value": "NO"
+            },
+            {
+              "Option": "DAILY_BUDGET_ALLOWED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_AREA_OF_INTEREST_TARGETING",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_COMPANY_INFO",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_EXTENDED_AD_TITLE",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_SITE_MONITORING",
+              "Value": "NO"
+            },
+            {
+              "Option": "EXCLUDE_PAUSED_COMPETING_ADS",
+              "Value": "NO"
+            },
+            {
+              "Option": "MAINTAIN_NETWORK_CPC",
+              "Value": "NO"
+            },
+            {
+              "Option": "REQUIRE_SERVICING",
+              "Value": "NO"
+            },
+            {
+              "Option": "SHARED_ACCOUNT_ENABLED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ALTERNATIVE_TEXTS_ENABLED",
+              "Value": "YES"
+            }
+          ]
+        }
+      },
+      {
+        "Id": 716087817,
+        "Name": "RU_Search_Environmental",
+        "Type": "TEXT_CAMPAIGN",
+        "Status": "ACCEPTED",
+        "State": "SUSPENDED",
+        "TextCampaign": {
+          "BiddingStrategy": {
+            "Search": {
+              "BiddingStrategyType": "WB_MAXIMUM_CLICKS",
+              "WbMaximumClicks": {
+                "WeeklySpendLimit": 25000000,
+                "BudgetType": "WEEKLY_BUDGET",
+                "BidCeiling": 550000
+              }
+            },
+            "Network": {
+              "BiddingStrategyType": "SERVING_OFF"
+            }
+          },
+          "Settings": [
+            {
+              "Option": "ADD_METRICA_TAG",
+              "Value": "YES"
+            },
+            {
+              "Option": "ADD_OPENSTAT_TAG",
+              "Value": "NO"
+            },
+            {
+              "Option": "ADD_TO_FAVORITES",
+              "Value": "NO"
+            },
+            {
+              "Option": "CAMPAIGN_EXACT_PHRASE_MATCHING_ENABLED",
+              "Value": "NO"
+            },
+            {
+              "Option": "DAILY_BUDGET_ALLOWED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_AREA_OF_INTEREST_TARGETING",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_COMPANY_INFO",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_EXTENDED_AD_TITLE",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_SITE_MONITORING",
+              "Value": "NO"
+            },
+            {
+              "Option": "EXCLUDE_PAUSED_COMPETING_ADS",
+              "Value": "NO"
+            },
+            {
+              "Option": "MAINTAIN_NETWORK_CPC",
+              "Value": "NO"
+            },
+            {
+              "Option": "REQUIRE_SERVICING",
+              "Value": "NO"
+            },
+            {
+              "Option": "SHARED_ACCOUNT_ENABLED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ALTERNATIVE_TEXTS_ENABLED",
+              "Value": "YES"
+            }
+          ]
+        }
+      },
+      {
+        "Id": 716087818,
+        "Name": "UZ_Search_EMC",
+        "Type": "TEXT_CAMPAIGN",
+        "Status": "ACCEPTED",
+        "State": "SUSPENDED",
+        "TextCampaign": {
+          "BiddingStrategy": {
+            "Search": {
+              "BiddingStrategyType": "WB_MAXIMUM_CLICKS",
+              "WbMaximumClicks": {
+                "WeeklySpendLimit": 55000000,
+                "BudgetType": "WEEKLY_BUDGET",
+                "BidCeiling": 550000
+              }
+            },
+            "Network": {
+              "BiddingStrategyType": "SERVING_OFF"
+            }
+          },
+          "Settings": [
+            {
+              "Option": "ADD_METRICA_TAG",
+              "Value": "YES"
+            },
+            {
+              "Option": "ADD_OPENSTAT_TAG",
+              "Value": "NO"
+            },
+            {
+              "Option": "ADD_TO_FAVORITES",
+              "Value": "NO"
+            },
+            {
+              "Option": "CAMPAIGN_EXACT_PHRASE_MATCHING_ENABLED",
+              "Value": "NO"
+            },
+            {
+              "Option": "DAILY_BUDGET_ALLOWED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_AREA_OF_INTEREST_TARGETING",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_COMPANY_INFO",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_EXTENDED_AD_TITLE",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_SITE_MONITORING",
+              "Value": "NO"
+            },
+            {
+              "Option": "EXCLUDE_PAUSED_COMPETING_ADS",
+              "Value": "NO"
+            },
+            {
+              "Option": "MAINTAIN_NETWORK_CPC",
+              "Value": "NO"
+            },
+            {
+              "Option": "REQUIRE_SERVICING",
+              "Value": "NO"
+            },
+            {
+              "Option": "SHARED_ACCOUNT_ENABLED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ALTERNATIVE_TEXTS_ENABLED",
+              "Value": "YES"
+            }
+          ]
+        }
+      },
+      {
+        "Id": 716087819,
+        "Name": "UZ_Search_Laboratory",
+        "Type": "TEXT_CAMPAIGN",
+        "Status": "ACCEPTED",
+        "State": "SUSPENDED",
+        "TextCampaign": {
+          "BiddingStrategy": {
+            "Search": {
+              "BiddingStrategyType": "WB_MAXIMUM_CLICKS",
+              "WbMaximumClicks": {
+                "WeeklySpendLimit": 20000000,
+                "BudgetType": "WEEKLY_BUDGET",
+                "BidCeiling": 550000
+              }
+            },
+            "Network": {
+              "BiddingStrategyType": "SERVING_OFF"
+            }
+          },
+          "Settings": [
+            {
+              "Option": "ADD_METRICA_TAG",
+              "Value": "YES"
+            },
+            {
+              "Option": "ADD_OPENSTAT_TAG",
+              "Value": "NO"
+            },
+            {
+              "Option": "ADD_TO_FAVORITES",
+              "Value": "NO"
+            },
+            {
+              "Option": "CAMPAIGN_EXACT_PHRASE_MATCHING_ENABLED",
+              "Value": "NO"
+            },
+            {
+              "Option": "DAILY_BUDGET_ALLOWED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_AREA_OF_INTEREST_TARGETING",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_COMPANY_INFO",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_EXTENDED_AD_TITLE",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_SITE_MONITORING",
+              "Value": "NO"
+            },
+            {
+              "Option": "EXCLUDE_PAUSED_COMPETING_ADS",
+              "Value": "NO"
+            },
+            {
+              "Option": "MAINTAIN_NETWORK_CPC",
+              "Value": "NO"
+            },
+            {
+              "Option": "REQUIRE_SERVICING",
+              "Value": "NO"
+            },
+            {
+              "Option": "SHARED_ACCOUNT_ENABLED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ALTERNATIVE_TEXTS_ENABLED",
+              "Value": "YES"
+            }
+          ]
+        }
+      },
+      {
+        "Id": 716087820,
+        "Name": "KZ_Search_Core",
+        "Type": "TEXT_CAMPAIGN",
+        "Status": "ACCEPTED",
+        "State": "SUSPENDED",
+        "TextCampaign": {
+          "BiddingStrategy": {
+            "Search": {
+              "BiddingStrategyType": "WB_MAXIMUM_CLICKS",
+              "WbMaximumClicks": {
+                "WeeklySpendLimit": 20000000,
+                "BudgetType": "WEEKLY_BUDGET",
+                "BidCeiling": 550000
+              }
+            },
+            "Network": {
+              "BiddingStrategyType": "SERVING_OFF"
+            }
+          },
+          "Settings": [
+            {
+              "Option": "ADD_METRICA_TAG",
+              "Value": "YES"
+            },
+            {
+              "Option": "ADD_OPENSTAT_TAG",
+              "Value": "NO"
+            },
+            {
+              "Option": "ADD_TO_FAVORITES",
+              "Value": "NO"
+            },
+            {
+              "Option": "CAMPAIGN_EXACT_PHRASE_MATCHING_ENABLED",
+              "Value": "NO"
+            },
+            {
+              "Option": "DAILY_BUDGET_ALLOWED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_AREA_OF_INTEREST_TARGETING",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_COMPANY_INFO",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_EXTENDED_AD_TITLE",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_SITE_MONITORING",
+              "Value": "NO"
+            },
+            {
+              "Option": "EXCLUDE_PAUSED_COMPETING_ADS",
+              "Value": "NO"
+            },
+            {
+              "Option": "MAINTAIN_NETWORK_CPC",
+              "Value": "NO"
+            },
+            {
+              "Option": "REQUIRE_SERVICING",
+              "Value": "NO"
+            },
+            {
+              "Option": "SHARED_ACCOUNT_ENABLED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ALTERNATIVE_TEXTS_ENABLED",
+              "Value": "YES"
+            }
+          ]
+        }
+      },
+      {
+        "Id": 716087821,
+        "Name": "BY_Search_EMC",
+        "Type": "TEXT_CAMPAIGN",
+        "Status": "ACCEPTED",
+        "State": "SUSPENDED",
+        "TextCampaign": {
+          "BiddingStrategy": {
+            "Search": {
+              "BiddingStrategyType": "WB_MAXIMUM_CLICKS",
+              "WbMaximumClicks": {
+                "WeeklySpendLimit": 20000000,
+                "BudgetType": "WEEKLY_BUDGET",
+                "BidCeiling": 550000
+              }
+            },
+            "Network": {
+              "BiddingStrategyType": "SERVING_OFF"
+            }
+          },
+          "Settings": [
+            {
+              "Option": "ADD_METRICA_TAG",
+              "Value": "YES"
+            },
+            {
+              "Option": "ADD_OPENSTAT_TAG",
+              "Value": "NO"
+            },
+            {
+              "Option": "ADD_TO_FAVORITES",
+              "Value": "NO"
+            },
+            {
+              "Option": "CAMPAIGN_EXACT_PHRASE_MATCHING_ENABLED",
+              "Value": "NO"
+            },
+            {
+              "Option": "DAILY_BUDGET_ALLOWED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_AREA_OF_INTEREST_TARGETING",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_COMPANY_INFO",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_EXTENDED_AD_TITLE",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_SITE_MONITORING",
+              "Value": "NO"
+            },
+            {
+              "Option": "EXCLUDE_PAUSED_COMPETING_ADS",
+              "Value": "NO"
+            },
+            {
+              "Option": "MAINTAIN_NETWORK_CPC",
+              "Value": "NO"
+            },
+            {
+              "Option": "REQUIRE_SERVICING",
+              "Value": "NO"
+            },
+            {
+              "Option": "SHARED_ACCOUNT_ENABLED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ALTERNATIVE_TEXTS_ENABLED",
+              "Value": "YES"
+            }
+          ]
+        }
+      },
+      {
+        "Id": 716087822,
+        "Name": "CIS_Other_Search",
+        "Type": "TEXT_CAMPAIGN",
+        "Status": "ACCEPTED",
+        "State": "SUSPENDED",
+        "TextCampaign": {
+          "BiddingStrategy": {
+            "Search": {
+              "BiddingStrategyType": "WB_MAXIMUM_CLICKS",
+              "WbMaximumClicks": {
+                "WeeklySpendLimit": 10000000,
+                "BudgetType": "WEEKLY_BUDGET",
+                "BidCeiling": 550000
+              }
+            },
+            "Network": {
+              "BiddingStrategyType": "SERVING_OFF"
+            }
+          },
+          "Settings": [
+            {
+              "Option": "ADD_METRICA_TAG",
+              "Value": "YES"
+            },
+            {
+              "Option": "ADD_OPENSTAT_TAG",
+              "Value": "NO"
+            },
+            {
+              "Option": "ADD_TO_FAVORITES",
+              "Value": "NO"
+            },
+            {
+              "Option": "CAMPAIGN_EXACT_PHRASE_MATCHING_ENABLED",
+              "Value": "NO"
+            },
+            {
+              "Option": "DAILY_BUDGET_ALLOWED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_AREA_OF_INTEREST_TARGETING",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_COMPANY_INFO",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_EXTENDED_AD_TITLE",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_SITE_MONITORING",
+              "Value": "NO"
+            },
+            {
+              "Option": "EXCLUDE_PAUSED_COMPETING_ADS",
+              "Value": "NO"
+            },
+            {
+              "Option": "MAINTAIN_NETWORK_CPC",
+              "Value": "NO"
+            },
+            {
+              "Option": "REQUIRE_SERVICING",
+              "Value": "NO"
+            },
+            {
+              "Option": "SHARED_ACCOUNT_ENABLED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ALTERNATIVE_TEXTS_ENABLED",
+              "Value": "YES"
+            }
+          ]
+        }
+      },
+      {
+        "Id": 716087823,
+        "Name": "CIS_Search_Brand",
+        "Type": "TEXT_CAMPAIGN",
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "TextCampaign": {
+          "BiddingStrategy": {
+            "Search": {
+              "BiddingStrategyType": "WB_MAXIMUM_CLICKS",
+              "WbMaximumClicks": {
+                "WeeklySpendLimit": 10000000,
+                "BudgetType": "WEEKLY_BUDGET",
+                "BidCeiling": 550000
+              }
+            },
+            "Network": {
+              "BiddingStrategyType": "SERVING_OFF"
+            }
+          },
+          "Settings": [
+            {
+              "Option": "ADD_METRICA_TAG",
+              "Value": "YES"
+            },
+            {
+              "Option": "ADD_OPENSTAT_TAG",
+              "Value": "NO"
+            },
+            {
+              "Option": "ADD_TO_FAVORITES",
+              "Value": "NO"
+            },
+            {
+              "Option": "CAMPAIGN_EXACT_PHRASE_MATCHING_ENABLED",
+              "Value": "NO"
+            },
+            {
+              "Option": "DAILY_BUDGET_ALLOWED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_AREA_OF_INTEREST_TARGETING",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_COMPANY_INFO",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_EXTENDED_AD_TITLE",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_SITE_MONITORING",
+              "Value": "NO"
+            },
+            {
+              "Option": "EXCLUDE_PAUSED_COMPETING_ADS",
+              "Value": "NO"
+            },
+            {
+              "Option": "MAINTAIN_NETWORK_CPC",
+              "Value": "NO"
+            },
+            {
+              "Option": "REQUIRE_SERVICING",
+              "Value": "NO"
+            },
+            {
+              "Option": "SHARED_ACCOUNT_ENABLED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ALTERNATIVE_TEXTS_ENABLED",
+              "Value": "YES"
+            }
+          ]
+        }
+      },
+      {
+        "Id": 716738018,
+        "Name": "CIS_2026_Lighting_Photometry",
+        "Type": "TEXT_CAMPAIGN",
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "TextCampaign": {
+          "BiddingStrategy": {
+            "Search": {
+              "BiddingStrategyType": "HIGHEST_POSITION"
+            },
+            "Network": {
+              "BiddingStrategyType": "SERVING_OFF"
+            }
+          },
+          "Settings": [
+            {
+              "Option": "ADD_METRICA_TAG",
+              "Value": "YES"
+            },
+            {
+              "Option": "ADD_OPENSTAT_TAG",
+              "Value": "NO"
+            },
+            {
+              "Option": "ADD_TO_FAVORITES",
+              "Value": "NO"
+            },
+            {
+              "Option": "CAMPAIGN_EXACT_PHRASE_MATCHING_ENABLED",
+              "Value": "NO"
+            },
+            {
+              "Option": "DAILY_BUDGET_ALLOWED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_AREA_OF_INTEREST_TARGETING",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_COMPANY_INFO",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_EXTENDED_AD_TITLE",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_SITE_MONITORING",
+              "Value": "NO"
+            },
+            {
+              "Option": "EXCLUDE_PAUSED_COMPETING_ADS",
+              "Value": "NO"
+            },
+            {
+              "Option": "MAINTAIN_NETWORK_CPC",
+              "Value": "NO"
+            },
+            {
+              "Option": "REQUIRE_SERVICING",
+              "Value": "NO"
+            },
+            {
+              "Option": "SHARED_ACCOUNT_ENABLED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ALTERNATIVE_TEXTS_ENABLED",
+              "Value": "YES"
+            }
+          ]
+        }
+      },
+      {
+        "Id": 716738019,
+        "Name": "CIS_2026_EMC",
+        "Type": "TEXT_CAMPAIGN",
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "TextCampaign": {
+          "BiddingStrategy": {
+            "Search": {
+              "BiddingStrategyType": "HIGHEST_POSITION"
+            },
+            "Network": {
+              "BiddingStrategyType": "SERVING_OFF"
+            }
+          },
+          "Settings": [
+            {
+              "Option": "ADD_METRICA_TAG",
+              "Value": "YES"
+            },
+            {
+              "Option": "ADD_OPENSTAT_TAG",
+              "Value": "NO"
+            },
+            {
+              "Option": "ADD_TO_FAVORITES",
+              "Value": "NO"
+            },
+            {
+              "Option": "CAMPAIGN_EXACT_PHRASE_MATCHING_ENABLED",
+              "Value": "NO"
+            },
+            {
+              "Option": "DAILY_BUDGET_ALLOWED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_AREA_OF_INTEREST_TARGETING",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_COMPANY_INFO",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_EXTENDED_AD_TITLE",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_SITE_MONITORING",
+              "Value": "NO"
+            },
+            {
+              "Option": "EXCLUDE_PAUSED_COMPETING_ADS",
+              "Value": "NO"
+            },
+            {
+              "Option": "MAINTAIN_NETWORK_CPC",
+              "Value": "NO"
+            },
+            {
+              "Option": "REQUIRE_SERVICING",
+              "Value": "NO"
+            },
+            {
+              "Option": "SHARED_ACCOUNT_ENABLED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ALTERNATIVE_TEXTS_ENABLED",
+              "Value": "YES"
+            }
+          ]
+        }
+      },
+      {
+        "Id": 716738020,
+        "Name": "CIS_2026_Environmental",
+        "Type": "TEXT_CAMPAIGN",
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "TextCampaign": {
+          "BiddingStrategy": {
+            "Search": {
+              "BiddingStrategyType": "HIGHEST_POSITION"
+            },
+            "Network": {
+              "BiddingStrategyType": "SERVING_OFF"
+            }
+          },
+          "Settings": [
+            {
+              "Option": "ADD_METRICA_TAG",
+              "Value": "YES"
+            },
+            {
+              "Option": "ADD_OPENSTAT_TAG",
+              "Value": "NO"
+            },
+            {
+              "Option": "ADD_TO_FAVORITES",
+              "Value": "NO"
+            },
+            {
+              "Option": "CAMPAIGN_EXACT_PHRASE_MATCHING_ENABLED",
+              "Value": "NO"
+            },
+            {
+              "Option": "DAILY_BUDGET_ALLOWED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_AREA_OF_INTEREST_TARGETING",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_COMPANY_INFO",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_EXTENDED_AD_TITLE",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_SITE_MONITORING",
+              "Value": "NO"
+            },
+            {
+              "Option": "EXCLUDE_PAUSED_COMPETING_ADS",
+              "Value": "NO"
+            },
+            {
+              "Option": "MAINTAIN_NETWORK_CPC",
+              "Value": "NO"
+            },
+            {
+              "Option": "REQUIRE_SERVICING",
+              "Value": "NO"
+            },
+            {
+              "Option": "SHARED_ACCOUNT_ENABLED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ALTERNATIVE_TEXTS_ENABLED",
+              "Value": "YES"
+            }
+          ]
+        }
+      },
+      {
+        "Id": 716738021,
+        "Name": "CIS_2026_Electrical_Safety",
+        "Type": "TEXT_CAMPAIGN",
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "TextCampaign": {
+          "BiddingStrategy": {
+            "Search": {
+              "BiddingStrategyType": "HIGHEST_POSITION"
+            },
+            "Network": {
+              "BiddingStrategyType": "SERVING_OFF"
+            }
+          },
+          "Settings": [
+            {
+              "Option": "ADD_METRICA_TAG",
+              "Value": "YES"
+            },
+            {
+              "Option": "ADD_OPENSTAT_TAG",
+              "Value": "NO"
+            },
+            {
+              "Option": "ADD_TO_FAVORITES",
+              "Value": "NO"
+            },
+            {
+              "Option": "CAMPAIGN_EXACT_PHRASE_MATCHING_ENABLED",
+              "Value": "NO"
+            },
+            {
+              "Option": "DAILY_BUDGET_ALLOWED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_AREA_OF_INTEREST_TARGETING",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_COMPANY_INFO",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_EXTENDED_AD_TITLE",
+              "Value": "YES"
+            },
+            {
+              "Option": "ENABLE_SITE_MONITORING",
+              "Value": "NO"
+            },
+            {
+              "Option": "EXCLUDE_PAUSED_COMPETING_ADS",
+              "Value": "NO"
+            },
+            {
+              "Option": "MAINTAIN_NETWORK_CPC",
+              "Value": "NO"
+            },
+            {
+              "Option": "REQUIRE_SERVICING",
+              "Value": "NO"
+            },
+            {
+              "Option": "SHARED_ACCOUNT_ENABLED",
+              "Value": "YES"
+            },
+            {
+              "Option": "ALTERNATIVE_TEXTS_ENABLED",
+              "Value": "YES"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "count": 16
+}

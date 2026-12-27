@@ -1,0 +1,9 @@
+=== 流量来源构成（11-26 ~ 12-02）===
+总计: 8825.0 会话 / 8204.0 用户
+来源                                     会话         用户
+Direct traffic                     5211.0     5076.0
+Search engine traffic              2694.0     2495.0
+Ad traffic                          688.0      569.0
+Link traffic                        139.0       49.0
+Internal traffic                     90.0       65.0
+Social network traffic                3.0        3.0

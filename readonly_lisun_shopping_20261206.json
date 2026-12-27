@@ -1,0 +1,107 @@
+{
+  "queriedAtLocal": "2026-12-06T02:59:27+08:00",
+  "apiBase": "v501",
+  "method": "get",
+  "request": {
+    "method": "get",
+    "params": {
+      "SelectionCriteria": {
+        "CampaignIds": [
+          717021362
+        ]
+      },
+      "FieldNames": [
+        "Id",
+        "CampaignId",
+        "AdGroupId",
+        "Type",
+        "Status",
+        "State"
+      ],
+      "ShoppingAdFieldNames": [
+        "FeedId",
+        "GenerationScopes",
+        "FeedFilterConditions",
+        "FeedProcessingStatus",
+        "ListingFeedFilterConditions"
+      ],
+      "Page": {
+        "Limit": 1000,
+        "Offset": 0
+      }
+    }
+  },
+  "httpStatus": 200,
+  "requestId": "1180788450906950428",
+  "Units": "17/167785/168000",
+  "response": {
+    "result": {
+      "Ads": [
+        {
+          "Id": 1928744985853100333,
+          "CampaignId": 717021362,
+          "AdGroupId": 5835845226,
+          "Status": "UNKNOWN",
+          "State": "ARCHIVED",
+          "Type": "SHOPPING_AD",
+          "ShoppingAd": {
+            "FeedId": 4039059,
+            "FeedFilterConditions": {
+              "Items": [
+                {
+                  "Operand": "url",
+                  "Operator": "CONTAINS_ANY",
+                  "Arguments": [
+                    "/products/goniophotometer/lm-79-moving-detector-goniophotometer.html",
+                    "/products/integrating-sphere/high-precision-spectroradiometer-integrating-sphere-system.html",
+                    "/products/integrating-sphere/portable-ccd-spectroradiometer.html",
+                    "/products/emi-test-system/emi-test-receiver.html",
+                    "/products/emi-and-emc-test-system/surge-generator.html",
+                    "/products/emi-and-emc-test-system/electrostatic-discharge-simulator.html",
+                    "/products/emi-and-emc-test-system/eft-immunity-measurement.html",
+                    "/products/emi-and-emc-test-system/voltage-dips-and-interruptions-generator.html",
+                    "/products/automotive-emc-test/multifunctional-immunity-test-system-for-automotive-electronics.html",
+                    "/products/automotive-emc-test/iso-16750-22023-automotive-electrics-electronics-testing-system.html",
+                    "/products/emi-and-emc-test-system/rf-conducted-immunity-test-system.html",
+                    "/products/emi-test-system/harmonics-and-flicker-analyzer.html",
+                    "/products/automotive-emc-test/emc-rf-power-amplifier.html",
+                    "/products/emi-test-system/3m-anechoic-chamber.html",
+                    "/products/emi-test-system/gtem-cell-chamber.html",
+                    "/products/ip-waterproof-dustproof/waterproof-test.html",
+                    "/products/environmental-test-chamber/high-and-low-temperature-humidity-chamber.html",
+                    "/products/weathering-corrosion-test/uv-aging-test-chamber.html",
+                    "/products/weathering-corrosion-test/salt-spray-test-machine.html",
+                    "/products/flame-fire-resistance-test/glow-wire-test-apparatus.html"
+                  ]
+                }
+              ]
+            },
+            "FeedProcessingStatus": "UNPROCESSED",
+            "GenerationScopes": [
+              "OFFER",
+              "LISTING"
+            ],
+            "ListingFeedFilterConditions": null
+          }
+        },
+        {
+          "Id": 1928747168769449404,
+          "CampaignId": 717021362,
+          "AdGroupId": 5835845226,
+          "Status": "ACCEPTED",
+          "State": "ON",
+          "Type": "SHOPPING_AD",
+          "ShoppingAd": {
+            "FeedId": 4184466,
+            "FeedFilterConditions": null,
+            "FeedProcessingStatus": "PROCESSED",
+            "GenerationScopes": [
+              "OFFER"
+            ],
+            "ListingFeedFilterConditions": null
+          }
+        }
+      ]
+    }
+  }
+}

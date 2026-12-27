@@ -1,0 +1,9 @@
+=== 关键目标转化按流量来源拆分（11-26 ~ 12-02）===
+来源                       tel_click  wpform_submit email_click chat_online 自动-填联系方式  
+Ad traffic               4.0        2.0        1.0        1.0        2.0       
+Internal traffic         3.0        0.0        0.0        1.0        0.0       
+Direct traffic           1.0        13.0       2.0        1.0        2.0       
+Link traffic             1.0        0.0        0.0        0.0        0.0       
+Search engine traffic    1.0        22.0       2.0        2.0        9.0       
+
+=== 按广告系列(Direct)拆分 ===

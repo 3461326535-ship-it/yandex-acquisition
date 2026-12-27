@@ -1,0 +1,13 @@
+=== lastAdvEngine 取值 ===
+  Google Ads                     690
+  Yandex: Direct                 84
+  Yandex Direct: Not defined     2
+
+=== Yandex Direct ===
+  会话=68 跳出=41.2% 时长=63s 页深=1.25
+
+=== Google Ads ===
+  会话=0 跳出=0.0% 时长=0s 页深=0.00
+
+=== Google Ads(备用) ===
+  会话=0 跳出=0.0% 时长=0s 页深=0.00

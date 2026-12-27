@@ -1,0 +1,385 @@
+{
+  "result": {
+    "Ads": [
+      {
+        "Id": 1926700909985133179,
+        "CampaignId": 716087823,
+        "AdGroupId": 5823049183,
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Приборы для светотехники, ЭМС и климатических испытаний. Каталог.",
+          "Title": "LISUN — измерительное оборудование",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962505,
+        "CampaignId": 716738018,
+        "AdGroupId": 5832353356,
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Измерение КСС и светового потока светильников. Подбор модели и цена.",
+          "Title": "LSG-6000 — гониофотометр для LM-79. LSG-6000: цена",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/goniophotometer/lm-79-moving-detector-goniophotometer.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962506,
+        "CampaignId": 716738018,
+        "AdGroupId": 5832353357,
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Измерение спектра, цвета и потока LED. Подбор конфигурации и цена.",
+          "Title": "LPCE-2 (LMS-9000) — интегрирующая сфера. LPCE-2: цена",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/integrating-sphere/high-precision-spectroradiometer-integrating-sphere-system.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962507,
+        "CampaignId": 716738018,
+        "AdGroupId": 5832353358,
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Измерение спектра и цвета в лаборатории и в поле. Запросите цену.",
+          "Title": "LMS-6000 — портативный спектрорадиометр. LMS-6000: цена",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/integrating-sphere/portable-ccd-spectroradiometer.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962508,
+        "CampaignId": 716738019,
+        "AdGroupId": 5832353359,
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Измерение помех для испытаний ЭМС. Подбор конфигурации и расчёт цены.",
+          "Title": "EMI-9KB — приёмник электромагнитных помех. EMI-9KB: цена",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/emi-test-system/emi-test-receiver.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962509,
+        "CampaignId": 716738019,
+        "AdGroupId": 5832353360,
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Испытания на устойчивость к перенапряжениям. Подбор модели и цена.",
+          "Title": "SG61000-5 — генератор импульсных помех IEC 61000-4-5",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/emi-and-emc-test-system/surge-generator.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962510,
+        "CampaignId": 716738019,
+        "AdGroupId": 5832353361,
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Имитатор электростатического разряда для ЭМС. Цена и комплектация.",
+          "Title": "ESD61000-2 — генератор разрядов ESD. ESD61000-2: цена",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/emi-and-emc-test-system/electrostatic-discharge-simulator.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962511,
+        "CampaignId": 716738019,
+        "AdGroupId": 5832353362,
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Испытания импульсными помехами по IEC 61000-4-4. Подбор модели.",
+          "Title": "EFT61000-4 — генератор наносекундных помех",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/emi-and-emc-test-system/eft-immunity-measurement.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962512,
+        "CampaignId": 716738019,
+        "AdGroupId": 5832353363,
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Имитация провалов напряжения по IEC 61000-4-11. Подбор и стоимость.",
+          "Title": "CSS61000-11 — провалы и прерывания напряжения",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/emi-and-emc-test-system/voltage-dips-and-interruptions-generator.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962513,
+        "CampaignId": 716738019,
+        "AdGroupId": 5832353364,
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Генератор импульсных помех для бортовой сети. Конфигурация и цена.",
+          "Title": "ISO 7637-2 — испытания автоэлектроники. ISO 7637-2: цена",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/automotive-emc-test/multifunctional-immunity-test-system-for-automotive-electronics.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962514,
+        "CampaignId": 716738019,
+        "AdGroupId": 5832353365,
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Испытания электрических систем автомобиля. Подбор и стоимость.",
+          "Title": "ISO 16750-2 — стенд автоэлектроники. ISO 16750-2: цена",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/automotive-emc-test/iso-16750-22023-automotive-electrics-electronics-testing-system.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962515,
+        "CampaignId": 716738019,
+        "AdGroupId": 5832353366,
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Испытания на устойчивость к РЧ-помехам. Конфигурация под стандарт.",
+          "Title": "RFCI61000-6 — система кондуктивных помех",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/emi-and-emc-test-system/rf-conducted-immunity-test-system.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962516,
+        "CampaignId": 716738019,
+        "AdGroupId": 5832353367,
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Измерение гармоник и фликера по IEC 61000-3-2. Подбор модели и цена.",
+          "Title": "LSHF61000-3 — анализ гармоник и фликера",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/emi-test-system/harmonics-and-flicker-analyzer.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962517,
+        "CampaignId": 716738019,
+        "AdGroupId": 5832353368,
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Широкополосный усилитель мощности для испытаний. Подбор и цена.",
+          "Title": "LS-PA80M1G-300W — усилитель для ЭМС. Усилитель ЭМС: цена",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/automotive-emc-test/emc-rf-power-amplifier.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962518,
+        "CampaignId": 716738019,
+        "AdGroupId": 5832353369,
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Проект 3-метровой камеры для испытаний. Комплектация и сроки.",
+          "Title": "AC-3M — полубезэховая камера для ЭМС",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/emi-test-system/3m-anechoic-chamber.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962519,
+        "CampaignId": 716738019,
+        "AdGroupId": 5832353370,
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Компактная GTEM-камера для излучений и устойчивости. Подбор и цена.",
+          "Title": "GTEM-2 — камера для ЭМС-испытаний. GTEM-2: цена",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/emi-test-system/gtem-cell-chamber.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962520,
+        "CampaignId": 716738020,
+        "AdGroupId": 5832353371,
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Испытания на водонепроницаемость и пылезащиту. Подбор и расчёт цены.",
+          "Title": "JL-X — камера для испытаний IPX5/IPX6. Камера IPX: цена",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/ip-waterproof-dustproof/waterproof-test.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962521,
+        "CampaignId": 716738020,
+        "AdGroupId": 5832353372,
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Климатические испытания материалов. Подбор объёма и расчёт стоимости.",
+          "Title": "GDJS-015B — камера тепла, холода и влаги",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/environmental-test-chamber/high-and-low-temperature-humidity-chamber.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962522,
+        "CampaignId": 716738020,
+        "AdGroupId": 5832353373,
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Ускоренные испытания на светостойкость. Подбор модели и цена.",
+          "Title": "UV-263LS — камера УФ-старения материалов. UV-263LS: цена",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/weathering-corrosion-test/uv-aging-test-chamber.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962523,
+        "CampaignId": 716738020,
+        "AdGroupId": 5832353374,
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Испытания на коррозионную стойкость покрытий. Подбор и стоимость.",
+          "Title": "YWX/Q-010 — камера соляного тумана. YWX/Q-010: цена",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/weathering-corrosion-test/salt-spray-test-machine.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962524,
+        "CampaignId": 716738021,
+        "AdGroupId": 5832353375,
+        "Status": "ACCEPTED",
+        "State": "ON",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Проверка огнестойкости материалов и изделий. Подбор прибора и цена.",
+          "Title": "ZRS-3H — испытание раскалённой проволокой. ZRS-3H: цена",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/flame-fire-resistance-test/glow-wire-test-apparatus.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      }
+    ]
+  },
+  "count": 21
+}

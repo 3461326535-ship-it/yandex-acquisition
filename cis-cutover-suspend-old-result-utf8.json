@@ -1,0 +1,137 @@
+﻿{
+  "timestamp": "2026-11-26T17:18:04",
+  "operations": [
+    "campaign-suspend"
+  ],
+  "results": [
+    {
+      "operation": {
+        "type": "campaign-suspend",
+        "ids": [
+          716087815,
+          716087816,
+          716087817,
+          716087818,
+          716087819,
+          716087820,
+          716087821,
+          716087822
+        ],
+        "reason": "4个统一CIS新系列已全部审核通过且StartDate为今天、State ON；暂停旧的8个重复产品系列以避免重叠竞价，保留品牌系列716087823"
+      },
+      "httpStatus": 200,
+      "requestId": "8987244619940686405",
+      "response": {
+        "result": {
+          "SuspendResults": [
+            {
+              "Id": 716087815,
+              "Errors": []
+            },
+            {
+              "Id": 716087816,
+              "Errors": []
+            },
+            {
+              "Id": 716087817,
+              "Errors": []
+            },
+            {
+              "Id": 716087818,
+              "Errors": []
+            },
+            {
+              "Id": 716087819,
+              "Errors": []
+            },
+            {
+              "Id": 716087820,
+              "Errors": []
+            },
+            {
+              "Id": 716087821,
+              "Errors": []
+            },
+            {
+              "Id": 716087822,
+              "Errors": []
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "verification": [
+    {
+      "ids": [
+        716087815,
+        716087816,
+        716087817,
+        716087818,
+        716087819,
+        716087820,
+        716087821,
+        716087822
+      ],
+      "current": [
+        {
+          "Id": 716087815,
+          "Name": "RU_Search_Optical",
+          "StartDate": "2026-11-16",
+          "Status": "ACCEPTED",
+          "State": "SUSPENDED"
+        },
+        {
+          "Id": 716087816,
+          "Name": "RU_Search_EMC",
+          "StartDate": "2026-11-16",
+          "Status": "ACCEPTED",
+          "State": "SUSPENDED"
+        },
+        {
+          "Id": 716087817,
+          "Name": "RU_Search_Environmental",
+          "StartDate": "2026-11-16",
+          "Status": "ACCEPTED",
+          "State": "SUSPENDED"
+        },
+        {
+          "Id": 716087818,
+          "Name": "UZ_Search_EMC",
+          "StartDate": "2026-11-16",
+          "Status": "ACCEPTED",
+          "State": "SUSPENDED"
+        },
+        {
+          "Id": 716087819,
+          "Name": "UZ_Search_Laboratory",
+          "StartDate": "2026-11-16",
+          "Status": "ACCEPTED",
+          "State": "SUSPENDED"
+        },
+        {
+          "Id": 716087820,
+          "Name": "KZ_Search_Core",
+          "StartDate": "2026-11-16",
+          "Status": "ACCEPTED",
+          "State": "SUSPENDED"
+        },
+        {
+          "Id": 716087821,
+          "Name": "BY_Search_EMC",
+          "StartDate": "2026-11-16",
+          "Status": "ACCEPTED",
+          "State": "SUSPENDED"
+        },
+        {
+          "Id": 716087822,
+          "Name": "CIS_Other_Search",
+          "StartDate": "2026-11-16",
+          "Status": "ACCEPTED",
+          "State": "SUSPENDED"
+        }
+      ]
+    }
+  ]
+}
+

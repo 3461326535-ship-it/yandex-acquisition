@@ -1,0 +1,125 @@
+﻿{
+  "generatedAt": "2026-11-26T14:36:31",
+  "campaigns": [
+    {
+      "campaignId": 29685287,
+      "name": "ru.lisungroup.com Поиск",
+      "type": "TEXT_CAMPAIGN",
+      "state": "SUSPENDED",
+      "status": "ACCEPTED",
+      "adGroups": 0,
+      "draftAdGroups": 0,
+      "keywords": 0
+    },
+    {
+      "campaignId": 30766965,
+      "name": "网盟平台",
+      "type": "TEXT_CAMPAIGN",
+      "state": "ARCHIVED",
+      "status": "MODERATION",
+      "adGroups": 0,
+      "draftAdGroups": 0,
+      "keywords": 0
+    },
+    {
+      "campaignId": 30767003,
+      "name": "力汕电子科技有限公司+网盟平台",
+      "type": "TEXT_CAMPAIGN",
+      "state": "ARCHIVED",
+      "status": "MODERATION",
+      "adGroups": 0,
+      "draftAdGroups": 0,
+      "keywords": 0
+    },
+    {
+      "campaignId": 716087815,
+      "name": "RU_Search_Optical",
+      "type": "TEXT_CAMPAIGN",
+      "state": "ON",
+      "status": "ACCEPTED",
+      "adGroups": 0,
+      "draftAdGroups": 0,
+      "keywords": 0
+    },
+    {
+      "campaignId": 716087816,
+      "name": "RU_Search_EMC",
+      "type": "TEXT_CAMPAIGN",
+      "state": "ON",
+      "status": "ACCEPTED",
+      "adGroups": 0,
+      "draftAdGroups": 0,
+      "keywords": 0
+    },
+    {
+      "campaignId": 716087817,
+      "name": "RU_Search_Environmental",
+      "type": "TEXT_CAMPAIGN",
+      "state": "ON",
+      "status": "ACCEPTED",
+      "adGroups": 0,
+      "draftAdGroups": 0,
+      "keywords": 0
+    },
+    {
+      "campaignId": 716087818,
+      "name": "UZ_Search_EMC",
+      "type": "TEXT_CAMPAIGN",
+      "state": "ON",
+      "status": "ACCEPTED",
+      "adGroups": 0,
+      "draftAdGroups": 0,
+      "keywords": 0
+    },
+    {
+      "campaignId": 716087819,
+      "name": "UZ_Search_Laboratory",
+      "type": "TEXT_CAMPAIGN",
+      "state": "ON",
+      "status": "ACCEPTED",
+      "adGroups": 0,
+      "draftAdGroups": 0,
+      "keywords": 0
+    },
+    {
+      "campaignId": 716087820,
+      "name": "KZ_Search_Core",
+      "type": "TEXT_CAMPAIGN",
+      "state": "ON",
+      "status": "ACCEPTED",
+      "adGroups": 0,
+      "draftAdGroups": 0,
+      "keywords": 0
+    },
+    {
+      "campaignId": 716087821,
+      "name": "BY_Search_EMC",
+      "type": "TEXT_CAMPAIGN",
+      "state": "ON",
+      "status": "ACCEPTED",
+      "adGroups": 0,
+      "draftAdGroups": 0,
+      "keywords": 0
+    },
+    {
+      "campaignId": 716087822,
+      "name": "CIS_Other_Search",
+      "type": "TEXT_CAMPAIGN",
+      "state": "ON",
+      "status": "ACCEPTED",
+      "adGroups": 0,
+      "draftAdGroups": 0,
+      "keywords": 0
+    },
+    {
+      "campaignId": 716087823,
+      "name": "CIS_Search_Brand",
+      "type": "TEXT_CAMPAIGN",
+      "state": "ON",
+      "status": "ACCEPTED",
+      "adGroups": 0,
+      "draftAdGroups": 0,
+      "keywords": 0
+    }
+  ]
+}

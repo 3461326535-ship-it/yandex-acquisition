@@ -1,0 +1,227 @@
+{
+  "result": {
+    "AdGroups": [
+      {
+        "Id": 5823049149,
+        "Name": "G8_LSG-6000",
+        "CampaignId": 716087815,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD_GROUP",
+        "ServingStatus": "ELIGIBLE",
+        "RegionIds": [
+          225
+        ]
+      },
+      {
+        "Id": 5823049150,
+        "Name": "G10_LPCE-2(LMS-9000)",
+        "CampaignId": 716087815,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD_GROUP",
+        "ServingStatus": "ELIGIBLE",
+        "RegionIds": [
+          225
+        ]
+      },
+      {
+        "Id": 5823049151,
+        "Name": "H1_LMS-6000",
+        "CampaignId": 716087815,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD_GROUP",
+        "ServingStatus": "ELIGIBLE",
+        "RegionIds": [
+          225
+        ]
+      },
+      {
+        "Id": 5823049152,
+        "Name": "G1_EMI-9KB",
+        "CampaignId": 716087816,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD_GROUP",
+        "ServingStatus": "ELIGIBLE",
+        "RegionIds": [
+          225
+        ]
+      },
+      {
+        "Id": 5823049153,
+        "Name": "G2_SG61000-5",
+        "CampaignId": 716087816,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD_GROUP",
+        "ServingStatus": "ELIGIBLE",
+        "RegionIds": [
+          225
+        ]
+      },
+      {
+        "Id": 5823049154,
+        "Name": "G3_ESD61000-2",
+        "CampaignId": 716087816,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD_GROUP",
+        "ServingStatus": "ELIGIBLE",
+        "RegionIds": [
+          225
+        ]
+      },
+      {
+        "Id": 5823049155,
+        "Name": "G4_EFT61000-4",
+        "CampaignId": 716087816,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD_GROUP",
+        "ServingStatus": "ELIGIBLE",
+        "RegionIds": [
+          225
+        ]
+      },
+      {
+        "Id": 5823049156,
+        "Name": "G6_CSS61000-11",
+        "CampaignId": 716087816,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD_GROUP",
+        "ServingStatus": "ELIGIBLE",
+        "RegionIds": [
+          225
+        ]
+      },
+      {
+        "Id": 5823049157,
+        "Name": "G18A_EMS-ISO7637",
+        "CampaignId": 716087816,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD_GROUP",
+        "ServingStatus": "ELIGIBLE",
+        "RegionIds": [
+          225
+        ]
+      },
+      {
+        "Id": 5823049158,
+        "Name": "G18B_LS-ISO16750",
+        "CampaignId": 716087816,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD_GROUP",
+        "ServingStatus": "ELIGIBLE",
+        "RegionIds": [
+          225
+        ]
+      },
+      {
+        "Id": 5823049159,
+        "Name": "G9_JL-X",
+        "CampaignId": 716087817,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD_GROUP",
+        "ServingStatus": "ELIGIBLE",
+        "RegionIds": [
+          225
+        ]
+      },
+      {
+        "Id": 5823049160,
+        "Name": "G11_GDJS-015B",
+        "CampaignId": 716087817,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD_GROUP",
+        "ServingStatus": "ELIGIBLE",
+        "RegionIds": [
+          225
+        ]
+      },
+      {
+        "Id": 5823049161,
+        "Name": "G12_UV-263LS",
+        "CampaignId": 716087817,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD_GROUP",
+        "ServingStatus": "ELIGIBLE",
+        "RegionIds": [
+          225
+        ]
+      },
+      {
+        "Id": 5823049162,
+        "Name": "G13_YWX/Q-010",
+        "CampaignId": 716087817,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD_GROUP",
+        "ServingStatus": "ELIGIBLE",
+        "RegionIds": [
+          225
+        ]
+      },
+      {
+        "Id": 5823049172,
+        "Name": "G7_ZRS-3H",
+        "CampaignId": 716087819,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD_GROUP",
+        "ServingStatus": "ELIGIBLE",
+        "RegionIds": [
+          171
+        ]
+      },
+      {
+        "Id": 5823049173,
+        "Name": "G9_JL-X",
+        "CampaignId": 716087819,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD_GROUP",
+        "ServingStatus": "ELIGIBLE",
+        "RegionIds": [
+          171
+        ]
+      },
+      {
+        "Id": 5823049174,
+        "Name": "G11_GDJS-015B",
+        "CampaignId": 716087819,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD_GROUP",
+        "ServingStatus": "ELIGIBLE",
+        "RegionIds": [
+          171
+        ]
+      },
+      {
+        "Id": 5823049175,
+        "Name": "G10_LPCE-2(LMS-9000)",
+        "CampaignId": 716087820,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD_GROUP",
+        "ServingStatus": "ELIGIBLE",
+        "RegionIds": [
+          159
+        ]
+      },
+      {
+        "Id": 5823049176,
+        "Name": "G3_ESD61000-2",
+        "CampaignId": 716087820,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD_GROUP",
+        "ServingStatus": "ELIGIBLE",
+        "RegionIds": [
+          159
+        ]
+      },
+      {
+        "Id": 5823049177,
+        "Name": "G9_JL-X",
+        "CampaignId": 716087820,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD_GROUP",
+        "ServingStatus": "ELIGIBLE",
+        "RegionIds": [
+          159
+        ]
+      }
+    ]
+  },
+  "count": 20
+}

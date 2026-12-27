@@ -1,0 +1,879 @@
+{
+  "result": {
+    "Keywords": [
+      {
+        "Id": 58485957127,
+        "Keyword": "lisun",
+        "AdGroupId": 5823049183,
+        "CampaignId": 716087823,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58485957128,
+        "Keyword": "лисун",
+        "AdGroupId": 5823049183,
+        "CampaignId": 716087823,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58485957129,
+        "Keyword": "lisun оборудование",
+        "AdGroupId": 5823049183,
+        "CampaignId": 716087823,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58485957130,
+        "Keyword": "LISUN lisungroup",
+        "AdGroupId": 5823049183,
+        "CampaignId": 716087823,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58485957131,
+        "Keyword": "лисун оборудование",
+        "AdGroupId": 5823049183,
+        "CampaignId": 716087823,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015630,
+        "Keyword": "гониофотометр купить",
+        "AdGroupId": 5832353356,
+        "CampaignId": 716738018,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015631,
+        "Keyword": "гониофотометр для светильников",
+        "AdGroupId": 5832353356,
+        "CampaignId": 716738018,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015632,
+        "Keyword": "lsg 6000",
+        "AdGroupId": 5832353356,
+        "CampaignId": 716738018,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015633,
+        "Keyword": "LSG-6000 купить",
+        "AdGroupId": 5832353356,
+        "CampaignId": 716738018,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015634,
+        "Keyword": "спектрорадиометр с интегрирующей сферой",
+        "AdGroupId": 5832353357,
+        "CampaignId": 716738018,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015635,
+        "Keyword": "система измерения светового потока",
+        "AdGroupId": 5832353357,
+        "CampaignId": 716738018,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015636,
+        "Keyword": "lpce 2",
+        "AdGroupId": 5832353357,
+        "CampaignId": 716738018,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015637,
+        "Keyword": "LMS-9000",
+        "AdGroupId": 5832353357,
+        "CampaignId": 716738018,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015638,
+        "Keyword": "портативный спектрорадиометр",
+        "AdGroupId": 5832353358,
+        "CampaignId": 716738018,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015639,
+        "Keyword": "спектрорадиометр для светодиодов",
+        "AdGroupId": 5832353358,
+        "CampaignId": 716738018,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015640,
+        "Keyword": "lms 6000",
+        "AdGroupId": 5832353358,
+        "CampaignId": 716738018,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015641,
+        "Keyword": "LMS-6000 купить",
+        "AdGroupId": 5832353358,
+        "CampaignId": 716738018,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015642,
+        "Keyword": "приемник электромагнитных помех",
+        "AdGroupId": 5832353359,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015643,
+        "Keyword": "измеритель помех emi",
+        "AdGroupId": 5832353359,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015644,
+        "Keyword": "emi 9kb",
+        "AdGroupId": 5832353359,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015645,
+        "Keyword": "EMI-9KB купить",
+        "AdGroupId": 5832353359,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015646,
+        "Keyword": "генератор микросекундных импульсных помех",
+        "AdGroupId": 5832353360,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015647,
+        "Keyword": "генератор помех iec 61000 4 5",
+        "AdGroupId": 5832353360,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015648,
+        "Keyword": "sg61000 5",
+        "AdGroupId": 5832353360,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015649,
+        "Keyword": "IEC 61000-4-5",
+        "AdGroupId": 5832353360,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015650,
+        "Keyword": "генератор электростатических разрядов",
+        "AdGroupId": 5832353361,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015651,
+        "Keyword": "имитатор разрядов esd купить",
+        "AdGroupId": 5832353361,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015652,
+        "Keyword": "esd61000 2",
+        "AdGroupId": 5832353361,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015653,
+        "Keyword": "ESD61000-2 купить",
+        "AdGroupId": 5832353361,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015654,
+        "Keyword": "генератор наносекундных импульсных помех",
+        "AdGroupId": 5832353362,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015655,
+        "Keyword": "генератор помех iec 61000 4 4",
+        "AdGroupId": 5832353362,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015656,
+        "Keyword": "eft61000 4",
+        "AdGroupId": 5832353362,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015657,
+        "Keyword": "IEC 61000-4-4",
+        "AdGroupId": 5832353362,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015658,
+        "Keyword": "генератор провалов напряжения",
+        "AdGroupId": 5832353363,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015659,
+        "Keyword": "испытания iec 61000 4 11 оборудование",
+        "AdGroupId": 5832353363,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015660,
+        "Keyword": "css61000 11",
+        "AdGroupId": 5832353363,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015661,
+        "Keyword": "IEC 61000-4-11",
+        "AdGroupId": 5832353363,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015662,
+        "Keyword": "генератор импульсов iso 7637 2",
+        "AdGroupId": 5832353364,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015663,
+        "Keyword": "испытания автомобильной электроники iso 7637",
+        "AdGroupId": 5832353364,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015664,
+        "Keyword": "ems iso7637",
+        "AdGroupId": 5832353364,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015665,
+        "Keyword": "ISO 7637-2",
+        "AdGroupId": 5832353364,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015666,
+        "Keyword": "оборудование для испытаний iso 16750 2",
+        "AdGroupId": 5832353365,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015667,
+        "Keyword": "система испытаний автомобильной электроники",
+        "AdGroupId": 5832353365,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015668,
+        "Keyword": "ls iso16750",
+        "AdGroupId": 5832353365,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015669,
+        "Keyword": "ISO 16750-2",
+        "AdGroupId": 5832353365,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015670,
+        "Keyword": "система испытаний на кондуктивные помехи",
+        "AdGroupId": 5832353366,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015671,
+        "Keyword": "генератор помех iec 61000 4 6",
+        "AdGroupId": 5832353366,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015672,
+        "Keyword": "rfci61000 6",
+        "AdGroupId": 5832353366,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015673,
+        "Keyword": "IEC 61000-4-6",
+        "AdGroupId": 5832353366,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015674,
+        "Keyword": "анализатор гармоник и фликера",
+        "AdGroupId": 5832353367,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015675,
+        "Keyword": "анализатор iec 61000 3 2",
+        "AdGroupId": 5832353367,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015676,
+        "Keyword": "lshf61000",
+        "AdGroupId": 5832353367,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015677,
+        "Keyword": "LSHF61000-3-2",
+        "AdGroupId": 5832353367,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015678,
+        "Keyword": "IEC 61000-3-2",
+        "AdGroupId": 5832353367,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015679,
+        "Keyword": "усилитель мощности для испытаний эмс",
+        "AdGroupId": 5832353368,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015680,
+        "Keyword": "широкополосный усилитель для испытаний",
+        "AdGroupId": 5832353368,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015681,
+        "Keyword": "ls pa80m1g 300w",
+        "AdGroupId": 5832353368,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015682,
+        "Keyword": "усилитель ЭМС купить",
+        "AdGroupId": 5832353368,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015683,
+        "Keyword": "полубезэховая камера для испытаний эмс",
+        "AdGroupId": 5832353369,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015684,
+        "Keyword": "безэховая камера 3 метра",
+        "AdGroupId": 5832353369,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015685,
+        "Keyword": "ac 3m lisun",
+        "AdGroupId": 5832353369,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015686,
+        "Keyword": "AC-3M",
+        "AdGroupId": 5832353369,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015687,
+        "Keyword": "gtem камера купить",
+        "AdGroupId": 5832353370,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015688,
+        "Keyword": "камера gtem для испытаний эмс",
+        "AdGroupId": 5832353370,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015689,
+        "Keyword": "gtem 2",
+        "AdGroupId": 5832353370,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015690,
+        "Keyword": "GTEM-2 LISUN",
+        "AdGroupId": 5832353370,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015691,
+        "Keyword": "оборудование для испытаний ipx",
+        "AdGroupId": 5832353371,
+        "CampaignId": 716738020,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015692,
+        "Keyword": "установка испытаний на водонепроницаемость",
+        "AdGroupId": 5832353371,
+        "CampaignId": 716738020,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015693,
+        "Keyword": "камера испытаний ipx5 ipx6",
+        "AdGroupId": 5832353371,
+        "CampaignId": 716738020,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015694,
+        "Keyword": "JL-X",
+        "AdGroupId": 5832353371,
+        "CampaignId": 716738020,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015695,
+        "Keyword": "камера IPX5 IPX6 купить",
+        "AdGroupId": 5832353371,
+        "CampaignId": 716738020,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015696,
+        "Keyword": "климатическая камера тепло холод влага",
+        "AdGroupId": 5832353372,
+        "CampaignId": 716738020,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015697,
+        "Keyword": "камера температуры и влажности купить",
+        "AdGroupId": 5832353372,
+        "CampaignId": 716738020,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015698,
+        "Keyword": "gdjs 015b",
+        "AdGroupId": 5832353372,
+        "CampaignId": 716738020,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015699,
+        "Keyword": "GDJS-015B купить",
+        "AdGroupId": 5832353372,
+        "CampaignId": 716738020,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015700,
+        "Keyword": "камера уф старения",
+        "AdGroupId": 5832353373,
+        "CampaignId": 716738020,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015701,
+        "Keyword": "камера ультрафиолетового старения купить",
+        "AdGroupId": 5832353373,
+        "CampaignId": 716738020,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015702,
+        "Keyword": "uv 263ls",
+        "AdGroupId": 5832353373,
+        "CampaignId": 716738020,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015703,
+        "Keyword": "UV-263LS купить",
+        "AdGroupId": 5832353373,
+        "CampaignId": 716738020,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015704,
+        "Keyword": "камера соляного тумана",
+        "AdGroupId": 5832353374,
+        "CampaignId": 716738020,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015705,
+        "Keyword": "камера коррозионных испытаний купить",
+        "AdGroupId": 5832353374,
+        "CampaignId": 716738020,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015706,
+        "Keyword": "камера солевого тумана ywx",
+        "AdGroupId": 5832353374,
+        "CampaignId": 716738020,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015707,
+        "Keyword": "YWX-Q-010",
+        "AdGroupId": 5832353374,
+        "CampaignId": 716738020,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015708,
+        "Keyword": "YWX-Q-010 купить",
+        "AdGroupId": 5832353374,
+        "CampaignId": 716738020,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015709,
+        "Keyword": "прибор для испытания нагретой проволокой",
+        "AdGroupId": 5832353375,
+        "CampaignId": 716738021,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015710,
+        "Keyword": "установка испытания раскаленной проволокой",
+        "AdGroupId": 5832353375,
+        "CampaignId": 716738021,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015711,
+        "Keyword": "zrs 3h",
+        "AdGroupId": 5832353375,
+        "CampaignId": 716738021,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 58634015712,
+        "Keyword": "ZRS-3H купить",
+        "AdGroupId": 5832353375,
+        "CampaignId": 716738021,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 205823049183,
+        "Keyword": "---autotargeting",
+        "AdGroupId": 5823049183,
+        "CampaignId": 716087823,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 205832353356,
+        "Keyword": "---autotargeting",
+        "AdGroupId": 5832353356,
+        "CampaignId": 716738018,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 205832353357,
+        "Keyword": "---autotargeting",
+        "AdGroupId": 5832353357,
+        "CampaignId": 716738018,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 205832353358,
+        "Keyword": "---autotargeting",
+        "AdGroupId": 5832353358,
+        "CampaignId": 716738018,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 205832353359,
+        "Keyword": "---autotargeting",
+        "AdGroupId": 5832353359,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 205832353360,
+        "Keyword": "---autotargeting",
+        "AdGroupId": 5832353360,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 205832353361,
+        "Keyword": "---autotargeting",
+        "AdGroupId": 5832353361,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 205832353362,
+        "Keyword": "---autotargeting",
+        "AdGroupId": 5832353362,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 205832353363,
+        "Keyword": "---autotargeting",
+        "AdGroupId": 5832353363,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 205832353364,
+        "Keyword": "---autotargeting",
+        "AdGroupId": 5832353364,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 205832353365,
+        "Keyword": "---autotargeting",
+        "AdGroupId": 5832353365,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 205832353366,
+        "Keyword": "---autotargeting",
+        "AdGroupId": 5832353366,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 205832353367,
+        "Keyword": "---autotargeting",
+        "AdGroupId": 5832353367,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 205832353368,
+        "Keyword": "---autotargeting",
+        "AdGroupId": 5832353368,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 205832353369,
+        "Keyword": "---autotargeting",
+        "AdGroupId": 5832353369,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 205832353370,
+        "Keyword": "---autotargeting",
+        "AdGroupId": 5832353370,
+        "CampaignId": 716738019,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 205832353371,
+        "Keyword": "---autotargeting",
+        "AdGroupId": 5832353371,
+        "CampaignId": 716738020,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 205832353372,
+        "Keyword": "---autotargeting",
+        "AdGroupId": 5832353372,
+        "CampaignId": 716738020,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 205832353373,
+        "Keyword": "---autotargeting",
+        "AdGroupId": 5832353373,
+        "CampaignId": 716738020,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 205832353374,
+        "Keyword": "---autotargeting",
+        "AdGroupId": 5832353374,
+        "CampaignId": 716738020,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      },
+      {
+        "Id": 205832353375,
+        "Keyword": "---autotargeting",
+        "AdGroupId": 5832353375,
+        "CampaignId": 716738021,
+        "State": "ON",
+        "Status": "ACCEPTED"
+      }
+    ]
+  },
+  "count": 109
+}

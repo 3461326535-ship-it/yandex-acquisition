@@ -1,0 +1,7 @@
+=== 试建 UNIFIED_CAMPAIGN（最小字段）===
+HTTP 200
+{"result": {"AddResults": [{"Errors": [{"Code": 3500, "Message": "Not supported", "Details": "Тип кампании не поддерживается в v5, используйте v501"}, {"Code": 4000, "Message": "Invalid request parameters", "Details": "These strategies are not compatible"}]}]}}
+
+=== 试建 DYNAMIC_TEXT_CAMPAIGN（最小字段）===
+HTTP 200
+{"result": {"AddResults": [{"Errors": [{"Code": 3500, "Message": "Not supported", "Details": "Создание кампании заданного типа не поддерживается"}]}]}}

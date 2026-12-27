@@ -1,0 +1,89 @@
+{
+  "count": 14,
+  "regions": [
+    {
+      "id": 149,
+      "name": "Belarus",
+      "type": "Country",
+      "parentId": 0
+    },
+    {
+      "id": 159,
+      "name": "Kazakhstan",
+      "type": "Country",
+      "parentId": 0
+    },
+    {
+      "id": 167,
+      "name": "Azerbaijan",
+      "type": "Country",
+      "parentId": 0
+    },
+    {
+      "id": 168,
+      "name": "Armenia",
+      "type": "Country",
+      "parentId": 0
+    },
+    {
+      "id": 169,
+      "name": "Georgia",
+      "type": "Country",
+      "parentId": 0
+    },
+    {
+      "id": 171,
+      "name": "Uzbekistan",
+      "type": "Country",
+      "parentId": 0
+    },
+    {
+      "id": 207,
+      "name": "Kyrgyzstan",
+      "type": "Country",
+      "parentId": 0
+    },
+    {
+      "id": 208,
+      "name": "Moldova",
+      "type": "Country",
+      "parentId": 0
+    },
+    {
+      "id": 209,
+      "name": "Tajikistan",
+      "type": "Country",
+      "parentId": 0
+    },
+    {
+      "id": 225,
+      "name": "Russia",
+      "type": "Country",
+      "parentId": 0
+    },
+    {
+      "id": 105791,
+      "name": "Armavir (Armenia)",
+      "type": "Federation subject",
+      "parentId": 168
+    },
+    {
+      "id": 29408,
+      "name": "East-Kazakhstan District",
+      "type": "Federation subject",
+      "parentId": 159
+    },
+    {
+      "id": 29410,
+      "name": "West-Kazakhstan District",
+      "type": "Federation subject",
+      "parentId": 159
+    },
+    {
+      "id": 29416,
+      "name": "North-Kazakhstan District",
+      "type": "Federation subject",
+      "parentId": 159
+    }
+  ]
+}

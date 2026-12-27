@@ -1,0 +1,16 @@
+{
+ "result": {
+  "Feeds": [
+   {
+    "Id": 4039059,
+    "Name": "Товары с сайта ru.lisungroup.com",
+    "NumberOfItems": 776,
+    "NumberOfListings": 3,
+    "Status": "DONE",
+    "UrlFeed": {
+     "Url": "https://ru.lisungroup.com/"
+    }
+   }
+  ]
+ }
+}

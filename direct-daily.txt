@@ -1,0 +1,20 @@
+=== 每日（仅 Yandex Direct 归因）===
+date,visits,tel_click,wpform_submit,email_click,chat_online,fill_contact,conv_total
+2026-11-24,3,0,0,0,0,0,0
+2026-11-25,3,0,0,0,0,0,0
+2026-11-26,2,0,0,0,0,0,0
+2026-11-27,13,0,0,0,0,0,0
+2026-11-28,13,0,0,0,0,0,0
+2026-11-29,18,0,0,0,0,0,0
+2026-11-30,5,0,0,0,0,0,0
+2026-12-01,9,0,0,0,0,0,0
+2026-12-02,1,0,0,0,0,0,0
+
+=== 汇总 ===
+Direct会话合计: 67
+Direct转化互合计: 0
+  tel_click      0
+  wpform_submit  0
+  email_click    0
+  chat_online    0
+  fill_contact   0

@@ -1,0 +1,104 @@
+====================================================================================================
+Google Ads 有转化的关键词（共 158 个）
+====================================================================================================
+关键词                                                      匹配             展示     点击       费用$    转化      CPA$
+                                                                    1079030  71134 170797.70  1918     89.01
+                                                                    1079030  71134 170797.70  1918     89.01
+                                                                    656184  42311  99211.10  1073     92.44
+                                                                    422846  28823  71586.60   845     84.65
+                                                                    422846  28823  71586.60   845     84.65
+                                                          --        288776  20349  53797.25   657     81.85
+"lisun"                                                  词组匹配         7908   1403   1307.52    79     16.47
+"lisun group"                                            词组匹配         1623    551    148.02    41      3.58
+"surge generator"                                        词组匹配         3363    397    609.84    23     26.07
+"ip rating testing"                                      词组匹配         4523    241   1103.23    13     81.72
+"esd gun"                                                词组匹配         1983    192    330.43    13     25.42
+"esd gun"                                                词组匹配         3929    272   1421.42    12    115.25
+"environmental test chamber"                             词组匹配         9231    334   1412.35    11    117.94
+"emi compliance testing"                                 词组匹配         5110    298    460.31    11     39.31
+"esd gun"                                                词组匹配         2325    131    341.08    11     30.21
+"water proof test"                                       词组匹配         1567     98    445.28    11     40.48
+"salt fog chamber"                                       词组匹配         2038    168    974.11    11     88.56
+"goniometer"                                             词组匹配         2684    154    310.47    10     29.57
+"surge voltage generator"                                词组匹配         1025    122    146.01    10     14.57
+"esd simulator gun"                                      词组匹配         1898    235    401.37     9     41.52
+"lisungroup"                                             词组匹配          250     58     26.05     9      2.75
+"surge generator price"                                  词组匹配          702    124    179.59     9     19.11
+"led test instruments"                                   词组匹配          998    122    153.79     8     17.16
+"integrating sphere"                                     词组匹配         2403    187    322.46     8     37.21
+"impulse voltage tester"                                 词组匹配         2329    207    312.18     8     36.73
+"climatic chamber"                                       词组匹配         4457    238   1214.39     8    145.73
+"climatic chamber"                                       词组匹配        10464    333   1106.91     7    139.54
+"esd simulator gun"                                      词组匹配         4103    320   1143.12     7    153.51
+"esd simulator gun"                                      词组匹配         2051    139    324.29     7     46.33
+"photometric testing equipment"                          词组匹配         3928    331    619.90     7     88.56
+"surge generator"                                        词组匹配         1908    161    743.38     6    117.38
+"emi measurement equipment"                              词组匹配         3771    191    346.02     6     54.63
+"esd test gun"                                           词组匹配         1204    103    548.22     6     89.58
+"esd generator"                                          词组匹配         2148    154    425.48     6     70.91
+"goniophotometer for sale"                               词组匹配         1049     68    272.12     6     45.35
+"impulse generators"                                     词组匹配         1243    109    210.90     6     35.15
+"esd generator"                                          词组匹配         2229    141    624.06     6    104.01
+"glow wire tester"                                       词组匹配          792     60    355.29     6     59.21
+"ingress protection testing"                             词组匹配         2153    141    846.68     5    141.99
+"ingress testing"                                        词组匹配         1740    127    682.92     5    135.58
+thermal test chamber                                     广泛匹配         2527    106    524.02     5    104.80
+"salt spray cabinet"                                     词组匹配          968     58    233.14     5     46.63
+"prima surge generator"                                  词组匹配          532    121    178.15     4     35.89
+"salt spray test machine"                                词组匹配         1694    111    415.79     4     84.18
+"emi receiver"                                           词组匹配         1416    105    150.77     4     32.59
+"emc test equipment"                                     词组匹配         1196    122    178.79     4     39.53
+"emi measurement equipment"                              词组匹配         1350     68    357.27     4     87.98
+"ipx7 waterproof test"                                   词组匹配          393     26    156.39     4     39.10
+"glow wire standard"                                     词组匹配          793     26     97.99     4     24.50
+"goniophotometer price"                                  词组匹配          399     44     68.84     4     17.21
+"goniophotometer"                                        词组匹配         1758    142    179.38     4     44.85
+"10kv surge generator"                                   词组匹配          224     29     47.87     4     11.97
+"salt chamber test"                                      词组匹配          781     74    437.67     4    109.42
+"salt spray test"                                        词组匹配         2251    147    708.30     4    177.07
+"salt spray chamber"                                     词组匹配         2527    147    449.52     3    117.27
+[surge testing equipment]                                完全匹配          281     27    111.98     3     30.54
+"ip test machine"                                        词组匹配          691     80    431.14     3    123.18
+cyclic corrosion chamber                                 广泛匹配         1329     74    493.79     3    141.08
+"30kv esd gun"                                           词组匹配          436     25    118.49     3     33.85
+"surge voltage generator"                                词组匹配          616     52    257.91     3     77.37
+
+--- 按转化数排名 TOP 30 ---
+ 1.                                                    转化=1918 CPA=$89.01   组=
+ 2.                                                    转化=1918 CPA=$89.01   组=
+ 3.                                                    转化=1073 CPA=$92.44   组=
+ 4.                                                    转化=845 CPA=$84.65   组=
+ 5.                                                    转化=845 CPA=$84.65   组=
+ 6.                                                    转化=657 CPA=$81.85   组= --
+ 7. "lisun"                                            转化=79  CPA=$16.47   组=G1_LISUN Core Brand
+ 8. "lisun group"                                      转化=41  CPA=$3.58    组=G1_LISUN Core Brand
+ 9. "surge generator"                                  转化=23  CPA=$26.07   组=G2_SG61000-5
+10. "ip rating testing"                                转化=13  CPA=$81.72   组=G9_JL
+11. "esd gun"                                          转化=13  CPA=$25.42   组=G3_ESD61000-2
+12. "esd gun"                                          转化=12  CPA=$115.25  组=G3_ESD61000-2
+13. "environmental test chamber"                       转化=11  CPA=$117.94  组=G11_GDJS/HLST
+14. "emi compliance testing"                           转化=11  CPA=$39.31   组=G1_EMI-9KB
+15. "esd gun"                                          转化=11  CPA=$30.21   组=G3_ESD61000-2
+16. "water proof test"                                 转化=11  CPA=$40.48   组=G9_JL
+17. "salt fog chamber"                                 转化=11  CPA=$88.56   组=G13_YWX
+18. "goniometer"                                       转化=10  CPA=$29.57   组=G8_LSG
+19. "surge voltage generator"                          转化=10  CPA=$14.57   组=G2_SG61000-5
+20. "esd simulator gun"                                转化=9   CPA=$41.52   组=G3_ESD61000-2
+21. "lisungroup"                                       转化=9   CPA=$2.75    组=G1_LISUN Core Brand
+22. "surge generator price"                            转化=9   CPA=$19.11   组=G2_SG61000-5
+23. "led test instruments"                             转化=8   CPA=$17.16   组=G10_LPCE/IS
+24. "integrating sphere"                               转化=8   CPA=$37.21   组=G10_LPCE/IS
+25. "impulse voltage tester"                           转化=8   CPA=$36.73   组=G2_SG61000-5
+26. "climatic chamber"                                 转化=8   CPA=$145.73  组=G11_GDJS/HLST
+27. "climatic chamber"                                 转化=7   CPA=$139.54  组=G11_GDJS/HLST
+28. "esd simulator gun"                                转化=7   CPA=$153.51  组=G3_ESD61000-2
+29. "esd simulator gun"                                转化=7   CPA=$46.33   组=G3_ESD61000-2
+30. "photometric testing equipment"                    转化=7   CPA=$88.56   组=G8_LSG
+
+====================================================================================================
+俄语关键词（含西里尔字母）表现
+====================================================================================================
+俄语关键词总数: 0
+其中有转化: 0
+
+关键词                                                  匹配           展示     点击       费用$    转化

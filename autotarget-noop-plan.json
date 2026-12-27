@@ -1,0 +1,11 @@
+{
+  "operations": [
+    {
+      "type": "keyword-bid",
+      "id": 58485956896,
+      "searchBid": 0.55,
+      "contextBid": 0.01,
+      "reason": "本会话首次写入安全校验：保持当前出价不变"
+    }
+  ]
+}

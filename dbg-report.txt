@@ -1,0 +1,2 @@
+status=400
+{"error":{"request_id":"2517567696962917825","error_detail":"Array Goals cannot contain more than 10 elements","error_string":"Number of permitted elements exceeded or equals zero","error_code":"7000"}}

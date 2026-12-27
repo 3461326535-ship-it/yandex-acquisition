@@ -1,0 +1,5 @@
+only Name                          ERR 8000 | The required field SourceType is omitted in an item in the Feeds array
+Name+BusinessType                  ERR 8000 | The required field SourceType is omitted in an item in the Feeds array
+Name+BusinessType+SourceType       ERR 5000 | Required field: Feeds[0].UrlFeed
+with FileUrl                       ERR 8000 | The required field SourceType is omitted in an item in the Feeds array
+with FeedUrl                       ERR 8000 | The required field SourceType is omitted in an item in the Feeds array

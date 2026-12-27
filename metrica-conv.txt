@@ -1,0 +1,18 @@
+=== 广告流量(Ad traffic) 各目标转化 11-26~12-02 ===
+目标                          转化数
+Автоцель填联系方式                 2
+wpform_submission             0
+wpform_submit                 2
+tel_click                     4
+email_click                   1
+chat_online                   1
+Контактная форма              0
+Все телефоны                  4
+
+广告流量转化总计: 14
+
+=== 全部来源 vs 广告来源 对比 ===
+Автоцель填联系方式          全部= 13  广告=  2
+wpform_submission      全部= 16  广告=  0
+wpform_submit          全部= 37  广告=  2
+tel_click              全部= 10  广告=  4

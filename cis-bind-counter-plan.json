@@ -1,0 +1,10 @@
+{
+  "operations": [
+    {
+      "type": "campaign-counter",
+      "ids": [716738018, 716738019, 716738020, 716738021, 716087823],
+      "counterIds": [45633777],
+      "reason": "新建系列 CounterIds 为 null，导致点击无法归因到 Metrica 计数器 45633777，转化数恒为 0；绑定后转化目标（表单提交 wpform_submission、tel_click、email_click、chat_online 等）才能正常统计"
+    }
+  ]
+}

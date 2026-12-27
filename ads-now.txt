@@ -1,0 +1,125 @@
+Ad 1926700909985133179  Group 5823049183  ACCEPTED
+  Title : LISUN — измерительное оборудование
+  Text  : Приборы для светотехники, ЭМС и климатических испытаний. Каталог.
+  Href  : https://ru.lisungroup.com/
+  Sitelinks: None   VCard: None   DisplayUrl: None
+
+Ad 1928099727146962505  Group 5832353356  ACCEPTED
+  Title : LSG-6000 — гониофотометр для LM-79. LSG-6000: цена
+  Text  : Измерение КСС и светового потока светильников. Подбор модели и цена.
+  Href  : https://ru.lisungroup.com/products/goniophotometer/lm-79-moving-detector-goniophotometer.html
+  Sitelinks: None   VCard: None   DisplayUrl: None
+
+Ad 1928099727146962506  Group 5832353357  ACCEPTED
+  Title : LPCE-2 (LMS-9000) — интегрирующая сфера. LPCE-2: цена
+  Text  : Измерение спектра, цвета и потока LED. Подбор конфигурации и цена.
+  Href  : https://ru.lisungroup.com/products/integrating-sphere/high-precision-spectroradiometer-integrating-sphere-system.html
+  Sitelinks: None   VCard: None   DisplayUrl: None
+
+Ad 1928099727146962507  Group 5832353358  ACCEPTED
+  Title : LMS-6000 — портативный спектрорадиометр. LMS-6000: цена
+  Text  : Измерение спектра и цвета в лаборатории и в поле. Запросите цену.
+  Href  : https://ru.lisungroup.com/products/integrating-sphere/portable-ccd-spectroradiometer.html
+  Sitelinks: None   VCard: None   DisplayUrl: None
+
+Ad 1928099727146962508  Group 5832353359  ACCEPTED
+  Title : EMI-9KB — приёмник электромагнитных помех. EMI-9KB: цена
+  Text  : Измерение помех для испытаний ЭМС. Подбор конфигурации и расчёт цены.
+  Href  : https://ru.lisungroup.com/products/emi-test-system/emi-test-receiver.html
+  Sitelinks: None   VCard: None   DisplayUrl: None
+
+Ad 1928099727146962509  Group 5832353360  ACCEPTED
+  Title : SG61000-5 — генератор импульсных помех IEC 61000-4-5
+  Text  : Испытания на устойчивость к перенапряжениям. Подбор модели и цена.
+  Href  : https://ru.lisungroup.com/products/emi-and-emc-test-system/surge-generator.html
+  Sitelinks: None   VCard: None   DisplayUrl: None
+
+Ad 1928099727146962510  Group 5832353361  ACCEPTED
+  Title : ESD61000-2 — генератор разрядов ESD. ESD61000-2: цена
+  Text  : Имитатор электростатического разряда для ЭМС. Цена и комплектация.
+  Href  : https://ru.lisungroup.com/products/emi-and-emc-test-system/electrostatic-discharge-simulator.html
+  Sitelinks: None   VCard: None   DisplayUrl: None
+
+Ad 1928099727146962511  Group 5832353362  ACCEPTED
+  Title : EFT61000-4 — генератор наносекундных помех
+  Text  : Испытания импульсными помехами по IEC 61000-4-4. Подбор модели.
+  Href  : https://ru.lisungroup.com/products/emi-and-emc-test-system/eft-immunity-measurement.html
+  Sitelinks: None   VCard: None   DisplayUrl: None
+
+Ad 1928099727146962512  Group 5832353363  ACCEPTED
+  Title : CSS61000-11 — провалы и прерывания напряжения
+  Text  : Имитация провалов напряжения по IEC 61000-4-11. Подбор и стоимость.
+  Href  : https://ru.lisungroup.com/products/emi-and-emc-test-system/voltage-dips-and-interruptions-generator.html
+  Sitelinks: None   VCard: None   DisplayUrl: None
+
+Ad 1928099727146962513  Group 5832353364  ACCEPTED
+  Title : ISO 7637-2 — испытания автоэлектроники. ISO 7637-2: цена
+  Text  : Генератор импульсных помех для бортовой сети. Конфигурация и цена.
+  Href  : https://ru.lisungroup.com/products/automotive-emc-test/multifunctional-immunity-test-system-for-automotive-electronics.html
+  Sitelinks: None   VCard: None   DisplayUrl: None
+
+Ad 1928099727146962514  Group 5832353365  ACCEPTED
+  Title : ISO 16750-2 — стенд автоэлектроники. ISO 16750-2: цена
+  Text  : Испытания электрических систем автомобиля. Подбор и стоимость.
+  Href  : https://ru.lisungroup.com/products/automotive-emc-test/iso-16750-22023-automotive-electrics-electronics-testing-system.html
+  Sitelinks: None   VCard: None   DisplayUrl: None
+
+Ad 1928099727146962515  Group 5832353366  ACCEPTED
+  Title : RFCI61000-6 — система кондуктивных помех
+  Text  : Испытания на устойчивость к РЧ-помехам. Конфигурация под стандарт.
+  Href  : https://ru.lisungroup.com/products/emi-and-emc-test-system/rf-conducted-immunity-test-system.html
+  Sitelinks: None   VCard: None   DisplayUrl: None
+
+Ad 1928099727146962516  Group 5832353367  ACCEPTED
+  Title : LSHF61000-3 — анализ гармоник и фликера
+  Text  : Измерение гармоник и фликера по IEC 61000-3-2. Подбор модели и цена.
+  Href  : https://ru.lisungroup.com/products/emi-test-system/harmonics-and-flicker-analyzer.html
+  Sitelinks: None   VCard: None   DisplayUrl: None
+
+Ad 1928099727146962517  Group 5832353368  ACCEPTED
+  Title : LS-PA80M1G-300W — усилитель для ЭМС. Усилитель ЭМС: цена
+  Text  : Широкополосный усилитель мощности для испытаний. Подбор и цена.
+  Href  : https://ru.lisungroup.com/products/automotive-emc-test/emc-rf-power-amplifier.html
+  Sitelinks: None   VCard: None   DisplayUrl: None
+
+Ad 1928099727146962518  Group 5832353369  ACCEPTED
+  Title : AC-3M — полубезэховая камера для ЭМС
+  Text  : Проект 3-метровой камеры для испытаний. Комплектация и сроки.
+  Href  : https://ru.lisungroup.com/products/emi-test-system/3m-anechoic-chamber.html
+  Sitelinks: None   VCard: None   DisplayUrl: None
+
+Ad 1928099727146962519  Group 5832353370  ACCEPTED
+  Title : GTEM-2 — камера для ЭМС-испытаний. GTEM-2: цена
+  Text  : Компактная GTEM-камера для излучений и устойчивости. Подбор и цена.
+  Href  : https://ru.lisungroup.com/products/emi-test-system/gtem-cell-chamber.html
+  Sitelinks: None   VCard: None   DisplayUrl: None
+
+Ad 1928099727146962520  Group 5832353371  ACCEPTED
+  Title : JL-X — камера для испытаний IPX5/IPX6. Камера IPX: цена
+  Text  : Испытания на водонепроницаемость и пылезащиту. Подбор и расчёт цены.
+  Href  : https://ru.lisungroup.com/products/ip-waterproof-dustproof/waterproof-test.html
+  Sitelinks: None   VCard: None   DisplayUrl: None
+
+Ad 1928099727146962521  Group 5832353372  ACCEPTED
+  Title : GDJS-015B — камера тепла, холода и влаги
+  Text  : Климатические испытания материалов. Подбор объёма и расчёт стоимости.
+  Href  : https://ru.lisungroup.com/products/environmental-test-chamber/high-and-low-temperature-humidity-chamber.html
+  Sitelinks: None   VCard: None   DisplayUrl: None
+
+Ad 1928099727146962522  Group 5832353373  ACCEPTED
+  Title : UV-263LS — камера УФ-старения материалов. UV-263LS: цена
+  Text  : Ускоренные испытания на светостойкость. Подбор модели и цена.
+  Href  : https://ru.lisungroup.com/products/weathering-corrosion-test/uv-aging-test-chamber.html
+  Sitelinks: None   VCard: None   DisplayUrl: None
+
+Ad 1928099727146962523  Group 5832353374  ACCEPTED
+  Title : YWX/Q-010 — камера соляного тумана. YWX/Q-010: цена
+  Text  : Испытания на коррозионную стойкость покрытий. Подбор и стоимость.
+  Href  : https://ru.lisungroup.com/products/weathering-corrosion-test/salt-spray-test-machine.html
+  Sitelinks: None   VCard: None   DisplayUrl: None
+
+Ad 1928099727146962524  Group 5832353375  ACCEPTED
+  Title : ZRS-3H — испытание раскалённой проволокой. ZRS-3H: цена
+  Text  : Проверка огнестойкости материалов и изделий. Подбор прибора и цена.
+  Href  : https://ru.lisungroup.com/products/flame-fire-resistance-test/glow-wire-test-apparatus.html
+  Sitelinks: None   VCard: None   DisplayUrl: None

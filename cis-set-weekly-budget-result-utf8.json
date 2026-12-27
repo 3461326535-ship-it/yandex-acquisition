@@ -1,0 +1,218 @@
+﻿{
+  "timestamp": "2026-11-26T17:33:03",
+  "operations": [
+    "campaign-budget",
+    "campaign-budget",
+    "campaign-budget",
+    "campaign-budget"
+  ],
+  "results": [
+    {
+      "operation": {
+        "type": "campaign-budget",
+        "ids": [
+          716738018
+        ],
+        "weeklyLimit": 25,
+        "reason": "Lighting & Photometry（3个产品）：切换为每周预算内尽可能获得点击，周预算 $25"
+      },
+      "httpStatus": 200,
+      "requestId": "97661438237424177",
+      "response": {
+        "result": {
+          "UpdateResults": [
+            {
+              "Id": 716738018,
+              "Errors": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "operation": {
+        "type": "campaign-budget",
+        "ids": [
+          716738019
+        ],
+        "weeklyLimit": 50,
+        "reason": "EMC（12个产品，历史报价与订单最多）：周预算 $50"
+      },
+      "httpStatus": 200,
+      "requestId": "8986540291208050292",
+      "response": {
+        "result": {
+          "UpdateResults": [
+            {
+              "Id": 716738019,
+              "Errors": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "operation": {
+        "type": "campaign-budget",
+        "ids": [
+          716738020
+        ],
+        "weeklyLimit": 25,
+        "reason": "Environmental（4个产品）：周预算 $25"
+      },
+      "httpStatus": 200,
+      "requestId": "1869400179930619980",
+      "response": {
+        "result": {
+          "UpdateResults": [
+            {
+              "Id": 716738020,
+              "Errors": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "operation": {
+        "type": "campaign-budget",
+        "ids": [
+          716738021
+        ],
+        "weeklyLimit": 10,
+        "reason": "Electrical Safety（1个产品）：周预算 $10"
+      },
+      "httpStatus": 200,
+      "requestId": "6346606881387153928",
+      "response": {
+        "result": {
+          "UpdateResults": [
+            {
+              "Id": 716738021,
+              "Errors": []
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "verification": [
+    {
+      "ids": [
+        716738018
+      ],
+      "current": [
+        {
+          "Id": 716738018,
+          "Name": "CIS_2026_Lighting_Photometry",
+          "Type": "TEXT_CAMPAIGN",
+          "Status": "ACCEPTED",
+          "State": "ON",
+          "TextCampaign": {
+            "BiddingStrategy": {
+              "Search": {
+                "BiddingStrategyType": "WB_MAXIMUM_CLICKS",
+                "WbMaximumClicks": {
+                  "WeeklySpendLimit": 25000000,
+                  "BudgetType": "WEEKLY_BUDGET",
+                  "BidCeiling": null
+                }
+              },
+              "Network": {
+                "BiddingStrategyType": "SERVING_OFF"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ids": [
+        716738019
+      ],
+      "current": [
+        {
+          "Id": 716738019,
+          "Name": "CIS_2026_EMC",
+          "Type": "TEXT_CAMPAIGN",
+          "Status": "ACCEPTED",
+          "State": "ON",
+          "TextCampaign": {
+            "BiddingStrategy": {
+              "Search": {
+                "BiddingStrategyType": "WB_MAXIMUM_CLICKS",
+                "WbMaximumClicks": {
+                  "WeeklySpendLimit": 50000000,
+                  "BudgetType": "WEEKLY_BUDGET",
+                  "BidCeiling": null
+                }
+              },
+              "Network": {
+                "BiddingStrategyType": "SERVING_OFF"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ids": [
+        716738020
+      ],
+      "current": [
+        {
+          "Id": 716738020,
+          "Name": "CIS_2026_Environmental",
+          "Type": "TEXT_CAMPAIGN",
+          "Status": "ACCEPTED",
+          "State": "ON",
+          "TextCampaign": {
+            "BiddingStrategy": {
+              "Search": {
+                "BiddingStrategyType": "WB_MAXIMUM_CLICKS",
+                "WbMaximumClicks": {
+                  "WeeklySpendLimit": 25000000,
+                  "BudgetType": "WEEKLY_BUDGET",
+                  "BidCeiling": null
+                }
+              },
+              "Network": {
+                "BiddingStrategyType": "SERVING_OFF"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "ids": [
+        716738021
+      ],
+      "current": [
+        {
+          "Id": 716738021,
+          "Name": "CIS_2026_Electrical_Safety",
+          "Type": "TEXT_CAMPAIGN",
+          "Status": "ACCEPTED",
+          "State": "ON",
+          "TextCampaign": {
+            "BiddingStrategy": {
+              "Search": {
+                "BiddingStrategyType": "WB_MAXIMUM_CLICKS",
+                "WbMaximumClicks": {
+                  "WeeklySpendLimit": 10000000,
+                  "BudgetType": "WEEKLY_BUDGET",
+                  "BidCeiling": null
+                }
+              },
+              "Network": {
+                "BiddingStrategyType": "SERVING_OFF"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
+

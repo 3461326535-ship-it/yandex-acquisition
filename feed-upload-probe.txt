@@ -1,0 +1,10 @@
+UrlFeed only             ERR 8000 | Invalid value for Feeds.UrlFeed
+with Content base64      ERR 8000 | An item in the Feeds array contains the unknown parameter Content
+SourceType=FILE+UrlFeed  ERR 8000 | Invalid value for Feeds.UrlFeed
+
+=== SourceType 枚举探测 ===
+  URL      ERR Invalid value for Feeds.UrlFeed
+  FILE     ERR Invalid value for Feeds.UrlFeed
+  YML      ERR Feeds.SourceType contains an invalid enumeration value, expected: URL, FILE
+  XML      ERR Feeds.SourceType contains an invalid enumeration value, expected: URL, FILE
+  UPLOAD   ERR Feeds.SourceType contains an invalid enumeration value, expected: URL, FILE

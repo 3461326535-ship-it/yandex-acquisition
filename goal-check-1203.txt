@@ -1,0 +1,18 @@
+=== Direct 归因：每日会话与关键目标转化 ===
+2026-11-30   会话=5    tel_click=0 wpform_submit=0 email_click=0 chat_online=0 fill_contact=0  合计=0
+2026-12-01   会话=9    tel_click=0 wpform_submit=0 email_click=0 chat_online=0 fill_contact=0  合计=0
+2026-12-02   会话=7    tel_click=0 wpform_submit=0 email_click=0 chat_online=0 fill_contact=0  合计=0
+2026-12-03   会话=1    tel_click=0 wpform_submit=0 email_click=0 chat_online=0 fill_contact=0  合计=0
+
+=== 对比：广告流量合计（含Google） ===
+2026-11-30   会话=106  转化合计=1
+2026-12-01   会话=121  转化合计=8
+2026-12-02   会话=128  转化合计=8
+2026-12-03   会话=16   转化合计=3
+
+=== Direct 会话按系列（11-16~12-03） ===
+CIS_2026_EMC                       会话=29   转化=0
+CIS_2026_Environmental             会话=25   转化=0
+CIS_Search_Brand                   会话=9    转化=0
+CIS_2026_Lighting_Photometry       会话=8    转化=0
+External campaigns                 会话=3    转化=0

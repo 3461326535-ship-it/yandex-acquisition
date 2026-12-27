@@ -1,0 +1,237 @@
+<?xml version='1.0' encoding='utf-8'?>
+<yml_catalog date="2026-12-09 14:07">
+  <shop>
+    <name>LISUN GROUP</name>
+    <company>LISUN GROUP</company>
+    <url>https://ru.lisungroup.com</url>
+    <currencies>
+      <currency id="USD" rate="1" />
+    </currencies>
+    <categories>
+      <category id="1">Светотехника и фотометрия</category>
+      <category id="2">Испытания ЭМС</category>
+      <category id="3">Климатические камеры</category>
+      <category id="4">Испытания на огнестойкость</category>
+    </categories>
+    <offers>
+      <offer id="P01_LSG-6000" available="true">
+        <name>Гониофотометр LSG-6000 (LM-79, зеркальный тип C)</name>
+        <vendor>LISUN</vendor>
+        <vendorCode>LSG-6000</vendorCode>
+        <url>https://ru.lisungroup.com/продуктов/гониофотометра/детектор-движения-lm-79-гониофотометр</url>
+        <price>68100</price>
+        <currencyId>USD</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://www.lisungroup.com/wp-content/uploads/2019/06/LSG-6000_AL1-1080x1080.jpg</picture>
+        <description>Гониофотометр с подвижным детектором и зеркалом типа C по LM-79. Измерение КСС и светового потока светильников.</description>
+      </offer>
+      <offer id="P02_LPCE-2" available="true">
+        <name>Спектрорадиометр с интегрирующей сферой LPCE-2 (LMS-9000)</name>
+        <vendor>LISUN</vendor>
+        <vendorCode>LMS-9000CG</vendorCode>
+        <url>https://ru.lisungroup.com/продуктов/интегрирующая-сфера/высокоточный-спектрорадиометр%2C-интегрирующий-сферу</url>
+        <price>7400</price>
+        <currencyId>USD</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://www.lisungroup.com/wp-content/uploads/2019/06/LPCE-2LMS-9000_AL1-1080x1080.jpg</picture>
+        <description>Спектрорадиометр с интегрирующей сферой для измерения спектра, цвета и светового потока LED.</description>
+      </offer>
+      <offer id="P03_LMS-6000" available="true">
+        <name>Портативный спектрорадиометр LMS-6000</name>
+        <vendor>LISUN</vendor>
+        <vendorCode>LMS-6000</vendorCode>
+        <url>https://ru.lisungroup.com/продуктов/интегрирующая-сфера/портативный-спектрорадиометр-ccd</url>
+        <price>800</price>
+        <currencyId>USD</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://www.lisungroup.com/wp-content/uploads/2019/06/LMS-6000_AL-1-1080x1080.jpg</picture>
+        <description>Портативный CCD-спектрорадиометр для измерения спектра и цвета в лаборатории и в поле.</description>
+      </offer>
+      <offer id="P04_EMI-9KB" available="true">
+        <name>Приёмник электромагнитных помех EMI-9KB</name>
+        <vendor>LISUN</vendor>
+        <vendorCode>EMI-9KB</vendorCode>
+        <url>https://ru.lisungroup.com/продуктов/тестовая-система-emi/тестовый-приемник-emi</url>
+        <price>11400</price>
+        <currencyId>USD</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://www.lisungroup.com/wp-content/uploads/2019/06/EMI-9KB_AL-2-1080x1080.jpg</picture>
+        <description>Приёмник электромагнитных помех для испытаний ЭМС по CISPR 16.</description>
+      </offer>
+      <offer id="P05_SG61000-5" available="true">
+        <name>Генератор импульсных помех SG61000-5 (IEC 61000-4-5)</name>
+        <vendor>LISUN</vendor>
+        <vendorCode>SG61000-5</vendorCode>
+        <url>https://ru.lisungroup.com/продуктов/тестирование-системы-emi-и-emc/импульсный-генератор</url>
+        <price>5800</price>
+        <currencyId>USD</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://www.lisungroup.com/wp-content/uploads/2019/06/SG61000-5_AL-2-1080x1080.jpg</picture>
+        <description>Генератор микросекундных импульсных помех по IEC 61000-4-5. Испытания на устойчивость к перенапряжениям.</description>
+      </offer>
+      <offer id="P06_ESD61000-2" available="true">
+        <name>Генератор электростатических разрядов ESD61000-2</name>
+        <vendor>LISUN</vendor>
+        <vendorCode>ESD61000-2</vendorCode>
+        <url>https://ru.lisungroup.com/продуктов/тестирование-системы-emi-и-emc/симулятор-электростатического-разряда</url>
+        <price>3700</price>
+        <currencyId>USD</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://www.lisungroup.com/wp-content/uploads/2019/07/ESD61000-2_AL-2-1080x1080.jpg</picture>
+        <description>Имитатор электростатического разряда по IEC 61000-4-2 для испытаний ЭМС.</description>
+      </offer>
+      <offer id="P07_EFT61000-4" available="true">
+        <name>Генератор наносекундных помех EFT61000-4 (IEC 61000-4-4)</name>
+        <vendor>LISUN</vendor>
+        <vendorCode>EFT61000-4</vendorCode>
+        <url>https://ru.lisungroup.com/продуктов/тестирование-системы-emi-и-emc/измерение-иммунной-системы</url>
+        <price>5900</price>
+        <currencyId>USD</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://www.lisungroup.com/wp-content/uploads/2019/07/EFT61000-4_AL-1-1080x1080.jpg</picture>
+        <description>Генератор наносекундных импульсных помех по IEC 61000-4-4.</description>
+      </offer>
+      <offer id="P08_CSS61000-11" available="true">
+        <name>Генератор провалов и прерываний напряжения CSS61000-11</name>
+        <vendor>LISUN</vendor>
+        <vendorCode>CSS61000-11</vendorCode>
+        <url>https://ru.lisungroup.com/продуктов/тестирование-системы-emi-и-emc/генератор-провалов-напряжения-и-прерываний</url>
+        <price>4800</price>
+        <currencyId>USD</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://www.lisungroup.com/wp-content/uploads/2019/07/CSS61000-11_AL-1080x1080.jpg</picture>
+        <description>Генератор провалов и прерываний напряжения по IEC 61000-4-11.</description>
+      </offer>
+      <offer id="P09_EMS-ISO7637" available="true">
+        <name>Система испытаний автоэлектроники EMS-ISO7637 (ISO 7637-2)</name>
+        <vendor>LISUN</vendor>
+        <vendorCode>EMS-ISO7637-P1235-80V100A</vendorCode>
+        <url>https://ru.lisungroup.com/продуктов/автомобильные-испытания-ЭМС/многофункциональная-система-испытаний-на-устойчивость-к-автомобильной-электронике</url>
+        <price>20800</price>
+        <currencyId>USD</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://www.lisungroup.com/wp-content/uploads/2019/07/EMS-ISO7637_AL-3-1080x1080.jpg</picture>
+        <description>Система испытаний автомобильной электроники импульсными помехами по ISO 7637-2.</description>
+      </offer>
+      <offer id="P10_LS-ISO16750" available="true">
+        <name>Испытательный стенд автоэлектроники LS-ISO16750 (ISO 16750-2)</name>
+        <vendor>LISUN</vendor>
+        <url>https://ru.lisungroup.com/продуктов/автомобильные-испытания-ЭМС/iso-16750-22023-система-тестирования-автомобильной-электроники</url>
+        <price>23100</price>
+        <currencyId>USD</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://www.lisungroup.com/wp-content/uploads/2024/09/LS-ISO16750_AL-1-1080x1080.jpg</picture>
+        <description>Испытательный стенд для проверки электрических систем автомобиля по ISO 16750-2.</description>
+      </offer>
+      <offer id="P15_RFCI61000-6" available="true">
+        <name>Система испытаний на кондуктивные помехи RFCI61000-6</name>
+        <vendor>LISUN</vendor>
+        <vendorCode>RFCI61000-6</vendorCode>
+        <url>https://ru.lisungroup.com/продуктов/тестирование-системы-emi-и-emc/ВЧ-проводил-тестирование-системы-иммунитета</url>
+        <price>16600</price>
+        <currencyId>USD</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://www.lisungroup.com/wp-content/uploads/2019/07/RFCI61000-6_AL-3-1080x1080.jpg</picture>
+        <description>Система испытаний на устойчивость к кондуктивным помехам по IEC 61000-4-6.</description>
+      </offer>
+      <offer id="P16_LSHF61000" available="true">
+        <name>Анализатор гармоник и фликера LSHF61000-3-2/3</name>
+        <vendor>LISUN</vendor>
+        <vendorCode>LSHF61000-3-2/3</vendorCode>
+        <url>https://ru.lisungroup.com/продуктов/тестовая-система-emi/анализатор-гармоник-и-мерцания</url>
+        <price>3400</price>
+        <currencyId>USD</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://www.lisungroup.com/wp-content/uploads/2026/03/LSHF61000-3_AL3-1080x1080.jpg</picture>
+        <description>Анализатор гармоник и фликера по IEC 61000-3-2 и IEC 61000-3-3.</description>
+      </offer>
+      <offer id="P17_LS-PA80M1G" available="true">
+        <name>Широкополосный усилитель мощности LS-PA80M1G-300W</name>
+        <vendor>LISUN</vendor>
+        <vendorCode>LS-PA80M1G-300W</vendorCode>
+        <url>https://ru.lisungroup.com/продуктов/автомобильные-испытания-ЭМС/усилитель-мощности-ЭМС-РЧ</url>
+        <price>16600</price>
+        <currencyId>USD</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://www.lisungroup.com/wp-content/uploads/2026/05/LS-PA150K230M-80W_AL-1080x1080.jpg</picture>
+        <description>Широкополосный усилитель мощности 80 МГц - 1 ГГц, 300 Вт, для испытаний ЭМС.</description>
+      </offer>
+      <offer id="P18_AC-3M" available="true">
+        <name>Полубезэховая камера AC-3M (3 метра)</name>
+        <vendor>LISUN</vendor>
+        <vendorCode>AC-3M</vendorCode>
+        <url>https://ru.lisungroup.com/продуктов/тестовая-система-emi/Безэховая-камера-3-м</url>
+        <price>312900</price>
+        <currencyId>USD</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://www.lisungroup.com/wp-content/uploads/2023/10/AC-3M-1080x1080.jpg</picture>
+        <description>Полубезэховая экранированная камера 3 метра для испытаний ЭМС.</description>
+      </offer>
+      <offer id="P19_GTEM-2" available="true">
+        <name>GTEM-камера GTEM-2 для испытаний ЭМС</name>
+        <vendor>LISUN</vendor>
+        <vendorCode>GTEM-2</vendorCode>
+        <url>https://ru.lisungroup.com/продуктов/тестовая-система-emi/камера-стволовых-клеток</url>
+        <price>31300</price>
+        <currencyId>USD</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://www.lisungroup.com/wp-content/uploads/2021/06/GTEM-2_AL-1080x1080.jpg</picture>
+        <description>GTEM-камера для испытаний на излучение и устойчивость к ЭМП.</description>
+      </offer>
+      <offer id="P11_JL-X" available="true">
+        <name>Камера для испытаний IPX5/IPX6 на водонепроницаемость</name>
+        <vendor>LISUN</vendor>
+        <url>https://ru.lisungroup.com/продуктов/IP-водонепроницаемый-пылезащитный/водонепроницаемый-тест</url>
+        <price>13100</price>
+        <currencyId>USD</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://www.lisungroup.com/wp-content/uploads/2019/06/JL-X_AL-1080x1080.jpg</picture>
+        <description>Камера для испытаний на водонепроницаемость и пылезащиту IPX5/IPX6.</description>
+      </offer>
+      <offer id="P12_GDJS-015B" available="true">
+        <name>Климатическая камера GDJS-015B (тепло, холод, влага)</name>
+        <vendor>LISUN</vendor>
+        <vendorCode>GDJS-015B</vendorCode>
+        <url>https://ru.lisungroup.com/продуктов/камера-экологических-испытаний/камера-высокой-и-низкой-температуры-влажности</url>
+        <price>17700</price>
+        <currencyId>USD</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://www.lisungroup.com/wp-content/uploads/2019/06/GDJS_AL10-1080x1080.jpg</picture>
+        <description>Климатическая камера тепла, холода и влажности для испытаний материалов.</description>
+      </offer>
+      <offer id="P13_UV-263LS" available="true">
+        <name>Камера УФ-старения UV-263LS</name>
+        <vendor>LISUN</vendor>
+        <vendorCode>UV-263LS</vendorCode>
+        <url>https://ru.lisungroup.com/продуктов/испытание-на-коррозию-в-атмосферных-условиях/камера-для-испытания-на-старение-уф</url>
+        <price>8900</price>
+        <currencyId>USD</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://www.lisungroup.com/wp-content/uploads/2019/07/UV-263LS_AL-2-1080x1080.jpg</picture>
+        <description>Камера ускоренного УФ-старения для испытаний на светостойкость.</description>
+      </offer>
+      <offer id="P14_YWX" available="true">
+        <name>Камера соляного тумана YWX/Q-010</name>
+        <vendor>LISUN</vendor>
+        <vendorCode>YWX/Q-010</vendorCode>
+        <url>https://ru.lisungroup.com/продуктов/испытание-на-коррозию-в-атмосферных-условиях/тестер-солевого-тумана</url>
+        <price>4100</price>
+        <currencyId>USD</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://www.lisungroup.com/wp-content/uploads/2019/07/YWXQ-010_AL1-2-1080x1080.jpg</picture>
+        <description>Камера соляного тумана для испытаний на коррозионную стойкость покрытий.</description>
+      </offer>
+      <offer id="P20_ZRS-3H" available="true">
+        <name>Прибор для испытания раскалённой проволокой ZRS-3H</name>
+        <vendor>LISUN</vendor>
+        <vendorCode>ZRS-3H</vendorCode>
+        <url>https://ru.lisungroup.com/продуктов/испытание-на-огнестойкость/Испытательный-аппарат-накаливания</url>
+        <price>2800</price>
+        <currencyId>USD</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://www.lisungroup.com/wp-content/uploads/2021/07/glow_wire_tester_ZRS-3H_AL-1080x1080.jpg</picture>
+        <description>Прибор для испытания раскалённой проволокой по IEC 60695-2.</description>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>

@@ -1,0 +1,299 @@
+{
+  "unmatched": [],
+  "mapping": [
+    {
+      "index": 1,
+      "direction": "分布式光度计",
+      "category": "Lighting_Photometry",
+      "newGroup": "P01_G8_LSG-6000",
+      "sourceCampaign": 716087815,
+      "sourceGroup": 5823049149,
+      "duplicateGroups": [
+        5823049149
+      ],
+      "keywords": 4,
+      "negatives": 21,
+      "url": "https://ru.lisungroup.com/products/goniophotometer/lm-79-moving-detector-goniophotometer.html"
+    },
+    {
+      "index": 2,
+      "direction": "光谱积分球系统",
+      "category": "Lighting_Photometry",
+      "newGroup": "P02_G10_LPCE-2(LMS-9000)",
+      "sourceCampaign": 716087815,
+      "sourceGroup": 5823049150,
+      "duplicateGroups": [
+        5823049150,
+        5823049175
+      ],
+      "keywords": 4,
+      "negatives": 22,
+      "url": "https://ru.lisungroup.com/products/integrating-sphere/high-precision-spectroradiometer-integrating-sphere-system.html"
+    },
+    {
+      "index": 3,
+      "direction": "手持光谱仪",
+      "category": "Lighting_Photometry",
+      "newGroup": "P03_H1_LMS-6000",
+      "sourceCampaign": 716087815,
+      "sourceGroup": 5823049151,
+      "duplicateGroups": [
+        5823049151
+      ],
+      "keywords": 4,
+      "negatives": 20,
+      "url": "https://ru.lisungroup.com/products/integrating-sphere/portable-ccd-spectroradiometer.html"
+    },
+    {
+      "index": 4,
+      "direction": "EMI 接收测试",
+      "category": "EMC",
+      "newGroup": "P04_G1_EMI-9KB",
+      "sourceCampaign": 716087816,
+      "sourceGroup": 5823049152,
+      "duplicateGroups": [
+        5823049152,
+        5823049163
+      ],
+      "keywords": 4,
+      "negatives": 21,
+      "url": "https://ru.lisungroup.com/products/emi-test-system/emi-test-receiver.html"
+    },
+    {
+      "index": 5,
+      "direction": "浪涌抗扰度",
+      "category": "EMC",
+      "newGroup": "P05_G2_SG61000-5",
+      "sourceCampaign": 716087816,
+      "sourceGroup": 5823049153,
+      "duplicateGroups": [
+        5823049153,
+        5823049164,
+        5823049182
+      ],
+      "keywords": 4,
+      "negatives": 21,
+      "url": "https://ru.lisungroup.com/products/emi-and-emc-test-system/surge-generator.html"
+    },
+    {
+      "index": 6,
+      "direction": "静电放电",
+      "category": "EMC",
+      "newGroup": "P06_G3_ESD61000-2",
+      "sourceCampaign": 716087816,
+      "sourceGroup": 5823049154,
+      "duplicateGroups": [
+        5823049154,
+        5823049165,
+        5823049176,
+        5823049178,
+        5823049181
+      ],
+      "keywords": 4,
+      "negatives": 24,
+      "url": "https://ru.lisungroup.com/products/emi-and-emc-test-system/electrostatic-discharge-simulator.html"
+    },
+    {
+      "index": 7,
+      "direction": "EFT 脉冲群",
+      "category": "EMC",
+      "newGroup": "P07_G4_EFT61000-4",
+      "sourceCampaign": 716087816,
+      "sourceGroup": 5823049155,
+      "duplicateGroups": [
+        5823049155,
+        5823049166
+      ],
+      "keywords": 4,
+      "negatives": 21,
+      "url": "https://ru.lisungroup.com/products/emi-and-emc-test-system/eft-immunity-measurement.html"
+    },
+    {
+      "index": 8,
+      "direction": "电压跌落与中断",
+      "category": "EMC",
+      "newGroup": "P08_G6_CSS61000-11",
+      "sourceCampaign": 716087816,
+      "sourceGroup": 5823049156,
+      "duplicateGroups": [
+        5823049156
+      ],
+      "keywords": 4,
+      "negatives": 21,
+      "url": "https://ru.lisungroup.com/products/emi-and-emc-test-system/voltage-dips-and-interruptions-generator.html"
+    },
+    {
+      "index": 9,
+      "direction": "汽车 ISO7637",
+      "category": "EMC",
+      "newGroup": "P09_G18A_EMS-ISO7637",
+      "sourceCampaign": 716087816,
+      "sourceGroup": 5823049157,
+      "duplicateGroups": [
+        5823049157,
+        5823049179
+      ],
+      "keywords": 4,
+      "negatives": 22,
+      "url": "https://ru.lisungroup.com/products/automotive-emc-test/multifunctional-immunity-test-system-for-automotive-electronics.html"
+    },
+    {
+      "index": 10,
+      "direction": "汽车 ISO16750",
+      "category": "EMC",
+      "newGroup": "P10_G18B_LS-ISO16750",
+      "sourceCampaign": 716087816,
+      "sourceGroup": 5823049158,
+      "duplicateGroups": [
+        5823049158,
+        5823049180
+      ],
+      "keywords": 4,
+      "negatives": 28,
+      "url": "https://ru.lisungroup.com/products/automotive-emc-test/iso-16750-22023-automotive-electrics-electronics-testing-system.html"
+    },
+    {
+      "index": 15,
+      "direction": "射频传导抗扰度",
+      "category": "EMC",
+      "newGroup": "P15_G5_RFCI61000-6",
+      "sourceCampaign": 716087818,
+      "sourceGroup": 5823049167,
+      "duplicateGroups": [
+        5823049167
+      ],
+      "keywords": 4,
+      "negatives": 26,
+      "url": "https://ru.lisungroup.com/products/emi-and-emc-test-system/rf-conducted-immunity-test-system.html"
+    },
+    {
+      "index": 16,
+      "direction": "谐波与闪烁",
+      "category": "EMC",
+      "newGroup": "P16_G14_LSHF61000-3-2/3",
+      "sourceCampaign": 716087818,
+      "sourceGroup": 5823049168,
+      "duplicateGroups": [
+        5823049168
+      ],
+      "keywords": 5,
+      "negatives": 21,
+      "url": "https://ru.lisungroup.com/products/emi-test-system/harmonics-and-flicker-analyzer.html"
+    },
+    {
+      "index": 17,
+      "direction": "EMC 射频功放",
+      "category": "EMC",
+      "newGroup": "P17_G15_LS-PA80M1G-300W",
+      "sourceCampaign": 716087818,
+      "sourceGroup": 5823049169,
+      "duplicateGroups": [
+        5823049169
+      ],
+      "keywords": 4,
+      "negatives": 21,
+      "url": "https://ru.lisungroup.com/products/automotive-emc-test/emc-rf-power-amplifier.html"
+    },
+    {
+      "index": 18,
+      "direction": "暗室",
+      "category": "EMC",
+      "newGroup": "P18_G16_AC-3M",
+      "sourceCampaign": 716087818,
+      "sourceGroup": 5823049170,
+      "duplicateGroups": [
+        5823049170
+      ],
+      "keywords": 4,
+      "negatives": 23,
+      "url": "https://ru.lisungroup.com/products/emi-test-system/3m-anechoic-chamber.html"
+    },
+    {
+      "index": 19,
+      "direction": "GTEM 小室",
+      "category": "EMC",
+      "newGroup": "P19_G17_GTEM-2",
+      "sourceCampaign": 716087818,
+      "sourceGroup": 5823049171,
+      "duplicateGroups": [
+        5823049171
+      ],
+      "keywords": 4,
+      "negatives": 22,
+      "url": "https://ru.lisungroup.com/products/emi-test-system/gtem-cell-chamber.html"
+    },
+    {
+      "index": 11,
+      "direction": "IP 防水",
+      "category": "Environmental",
+      "newGroup": "P11_G9_JL-X",
+      "sourceCampaign": 716087817,
+      "sourceGroup": 5823049159,
+      "duplicateGroups": [
+        5823049159,
+        5823049173,
+        5823049177
+      ],
+      "keywords": 5,
+      "negatives": 22,
+      "url": "https://ru.lisungroup.com/products/ip-waterproof-dustproof/waterproof-test.html"
+    },
+    {
+      "index": 12,
+      "direction": "温湿度试验箱",
+      "category": "Environmental",
+      "newGroup": "P12_G11_GDJS-015B",
+      "sourceCampaign": 716087817,
+      "sourceGroup": 5823049160,
+      "duplicateGroups": [
+        5823049160,
+        5823049174
+      ],
+      "keywords": 4,
+      "negatives": 21,
+      "url": "https://ru.lisungroup.com/products/environmental-test-chamber/high-and-low-temperature-humidity-chamber.html"
+    },
+    {
+      "index": 13,
+      "direction": "UV 老化",
+      "category": "Environmental",
+      "newGroup": "P13_G12_UV-263LS",
+      "sourceCampaign": 716087817,
+      "sourceGroup": 5823049161,
+      "duplicateGroups": [
+        5823049161
+      ],
+      "keywords": 4,
+      "negatives": 19,
+      "url": "https://ru.lisungroup.com/products/weathering-corrosion-test/uv-aging-test-chamber.html"
+    },
+    {
+      "index": 14,
+      "direction": "盐雾腐蚀",
+      "category": "Environmental",
+      "newGroup": "P14_G13_YWX/Q-010",
+      "sourceCampaign": 716087817,
+      "sourceGroup": 5823049162,
+      "duplicateGroups": [
+        5823049162
+      ],
+      "keywords": 5,
+      "negatives": 21,
+      "url": "https://ru.lisungroup.com/products/weathering-corrosion-test/salt-spray-test-machine.html"
+    },
+    {
+      "index": 20,
+      "direction": "灼热丝",
+      "category": "Electrical_Safety",
+      "newGroup": "P20_G7_ZRS-3H",
+      "sourceCampaign": 716087819,
+      "sourceGroup": 5823049172,
+      "duplicateGroups": [
+        5823049172
+      ],
+      "keywords": 4,
+      "negatives": 20,
+      "url": "https://ru.lisungroup.com/products/flame-fire-resistance-test/glow-wire-test-apparatus.html"
+    }
+  ]
+}

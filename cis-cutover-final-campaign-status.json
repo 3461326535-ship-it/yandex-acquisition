@@ -1,0 +1,119 @@
+{
+  "result": {
+    "Campaigns": [
+      {
+        "Id": 29685287,
+        "Name": "ru.lisungroup.com Поиск",
+        "StartDate": "2017-08-17",
+        "Status": "ACCEPTED",
+        "State": "SUSPENDED"
+      },
+      {
+        "Id": 30766965,
+        "Name": "网盟平台",
+        "StartDate": "2017-10-12",
+        "Status": "MODERATION",
+        "State": "ARCHIVED"
+      },
+      {
+        "Id": 30767003,
+        "Name": "力汕电子科技有限公司+网盟平台",
+        "StartDate": "2017-10-12",
+        "Status": "MODERATION",
+        "State": "ARCHIVED"
+      },
+      {
+        "Id": 716087815,
+        "Name": "RU_Search_Optical",
+        "StartDate": "2026-11-16",
+        "Status": "ACCEPTED",
+        "State": "SUSPENDED"
+      },
+      {
+        "Id": 716087816,
+        "Name": "RU_Search_EMC",
+        "StartDate": "2026-11-16",
+        "Status": "ACCEPTED",
+        "State": "SUSPENDED"
+      },
+      {
+        "Id": 716087817,
+        "Name": "RU_Search_Environmental",
+        "StartDate": "2026-11-16",
+        "Status": "ACCEPTED",
+        "State": "SUSPENDED"
+      },
+      {
+        "Id": 716087818,
+        "Name": "UZ_Search_EMC",
+        "StartDate": "2026-11-16",
+        "Status": "ACCEPTED",
+        "State": "SUSPENDED"
+      },
+      {
+        "Id": 716087819,
+        "Name": "UZ_Search_Laboratory",
+        "StartDate": "2026-11-16",
+        "Status": "ACCEPTED",
+        "State": "SUSPENDED"
+      },
+      {
+        "Id": 716087820,
+        "Name": "KZ_Search_Core",
+        "StartDate": "2026-11-16",
+        "Status": "ACCEPTED",
+        "State": "SUSPENDED"
+      },
+      {
+        "Id": 716087821,
+        "Name": "BY_Search_EMC",
+        "StartDate": "2026-11-16",
+        "Status": "ACCEPTED",
+        "State": "SUSPENDED"
+      },
+      {
+        "Id": 716087822,
+        "Name": "CIS_Other_Search",
+        "StartDate": "2026-11-16",
+        "Status": "ACCEPTED",
+        "State": "SUSPENDED"
+      },
+      {
+        "Id": 716087823,
+        "Name": "CIS_Search_Brand",
+        "StartDate": "2026-11-16",
+        "Status": "ACCEPTED",
+        "State": "ON"
+      },
+      {
+        "Id": 716738018,
+        "Name": "CIS_2026_Lighting_Photometry",
+        "StartDate": "2026-11-26",
+        "Status": "ACCEPTED",
+        "State": "ON"
+      },
+      {
+        "Id": 716738019,
+        "Name": "CIS_2026_EMC",
+        "StartDate": "2026-11-26",
+        "Status": "ACCEPTED",
+        "State": "ON"
+      },
+      {
+        "Id": 716738020,
+        "Name": "CIS_2026_Environmental",
+        "StartDate": "2026-11-26",
+        "Status": "ACCEPTED",
+        "State": "ON"
+      },
+      {
+        "Id": 716738021,
+        "Name": "CIS_2026_Electrical_Safety",
+        "StartDate": "2026-11-26",
+        "Status": "ACCEPTED",
+        "State": "ON"
+      }
+    ]
+  },
+  "count": 16
+}

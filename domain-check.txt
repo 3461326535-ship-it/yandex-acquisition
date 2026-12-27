@@ -1,0 +1,46 @@
+==========================================================================================
+1. Google Ads 来源的会话，按落地页完整URL（最近7天）
+==========================================================================================
+  (无数据，尝试不过滤)
+  https://lisungroup.com/                                                          205
+  https://ru.lisungroup.com/                                                       64
+  https://ko.lisungroup.com/뉴스/기술-뉴스/EMC-테스트-란-무엇입니까.html                          36
+  https://demo1.lisungroup.com/                                                    34
+  https://lisungroup.com/products/ac-and-dc-power-supply/digital-cc-and-cv-dc-powe 33
+  https://lisungroup.com/news/technology-news/astm-salt-spray-test-in-corrosion-re 31
+  https://lisungroup.com/products/ip-waterproof-dustproof/waterproof-test.html     31
+  https://ko.lisungroup.com/                                                       30
+  https://hi.lisungroup.com/                                                       28
+  https://lisungroup.com/contact-us.html                                           28
+  https://ja.lisungroup.com/                                                       27
+  https://ne.lisungroup.com/                                                       27
+  https://de.lisungroup.com/                                                       26
+  https://ar.lisungroup.com/                                                       25
+  https://lisungroup.com/products/mechanical-test-machine/spring-impact-hammer-ik- 25
+
+==========================================================================================
+2. 全部会话按域名分布（最近7天）
+==========================================================================================
+  ERR HTTP Error 400: Bad Request
+
+==========================================================================================
+3. Google Ads 关键词报告里的最终到达网址
+==========================================================================================
+  不同最终到达网址数量: 17
+  https://www.lisungroup.com/products/weathering-corrosion-test/salt-spray $7117     转化44
+  https://www.lisungroup.com/products/emi-and-emc-test-system/electrostati $6401     转化80
+  https://www.lisungroup.com/products/ip-waterproof-dustproof/waterproof-t $4464     转化35
+  https://www.lisungroup.com/products/emi-and-emc-test-system/surge-genera $3916     转化86
+  https://www.lisungroup.com/products/environmental-test-chamber/high-and- $3768     转化22
+  https://www.lisungroup.com/products/emi-test-system/emi-test-receiver.ht $3166     转化40
+  https://www.lisungroup.com/products/goniophotometer/lm-79-moving-detecto $1283     转化22
+  https://www.lisungroup.com/products/flame-fire-resistance-test/glow-wire $1269     转化19
+  https://www.lisungroup.com/products/integrating-sphere/high-precision-sp $1037     转化17
+  https://www.lisungroup.com/products/led-test-instruments/integrating-sph $204      转化2
+  https://www.lisungroup.com/products/integrating-sphere/integrating-spher $187      转化3
+  https://www.lisungroup.com/products/emi-and-emc-test-system/impulse-with $73       转化0
+  https://www.lisungroup.com/products/ip-waterproof-dustproof/waterproof-t $43       转化0
+  https://www.lisungroup.com/products/emi-and-emc-test-system/multifunctio $26       转化0
+  https://www.lisungroup.com/products/environmental-test-chamber/high-and- $12       转化0
+  https://www.lisungroup.com/products/ip-waterproof-dustproof/high-tempera $0        转化0
+  https://www.lisungroup.com/products/goniophotometer/rotation-luminaire-g $0        转化0

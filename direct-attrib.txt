@@ -1,0 +1,42 @@
+=== Direct系列名 (ym:s:lastDirectClickOrderName) ===
+  CIS_2026_EMC                             26.0
+  CIS_2026_Environmental                   23.0
+  CIS_2026_Lighting_Photometry             7.0
+  CIS_Search_Brand                         4.0
+  External campaigns                       1.0
+
+=== Direct广告名 (ym:s:lastDirectClickBannerName) ===
+  GDJS-015B — камера тепла, холода и влаги 21.0
+  LSHF61000-3 — анализ гармоник и фликера  8.0
+  LMS-6000 — портативный спектрорадиометр. 5.0
+  LS-PA80M1G-300W — усилитель для ЭМС. Уси 5.0
+  ESD61000-2 — генератор разрядов ESD. ESD 4.0
+  LISUN — измерительное оборудование       4.0
+  ISO 16750-2 — стенд автоэлектроники. ISO 3.0
+  AC-3M — полубезэховая камера для ЭМС     2.0
+  EMI-9KB — приёмник электромагнитных поме 2.0
+  LSG-6000 — гониофотометр для LM-79. LSG- 2.0
+  EFT61000-4 — генератор наносекундных пом 1.0
+  SG61000-5 — генератор импульсных помех I 1.0
+  UV-263LS — камера УФ-старения материалов 1.0
+  YWX/Q-010 — камера соляного тумана. YWX/ 1.0
+
+=== Direct系列ID (ym:s:lastDirectClickOrder) ===
+  CIS_2026_EMC                             26.0
+  CIS_2026_Environmental                   23.0
+  CIS_2026_Lighting_Photometry             7.0
+  CIS_Search_Brand                         4.0
+  External campaigns                       1.0
+
+=== 最后来源 (ym:s:lastTrafficSource) ===
+  Direct traffic                           5353.0
+  Search engine traffic                    2614.0
+  Ad traffic                               639.0
+  Internal traffic                         192.0
+  Link traffic                             57.0
+  Social network traffic                   3.0
+
+=== 广告系统 (ym:s:lastAdvEngine) ===
+  Google Ads                               562.0
+  Yandex: Direct                           75.0
+  Yandex Direct: Not defined               2.0

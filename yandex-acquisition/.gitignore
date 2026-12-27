@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+node_modules/
+plan*.local.json
+*.tsv
+*.json.tmp

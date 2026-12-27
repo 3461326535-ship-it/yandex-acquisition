@@ -1,0 +1,14 @@
+{
+  "result": {
+    "Clients": [
+      {
+        "ClientId": 34773452,
+        "CreatedAt": "2017-08-10",
+        "Currency": "USD",
+        "Login": "lisungroup2017",
+        "Type": "SUBCLIENT",
+        "ClientInfo": "lisungroup"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+# 敏感信息排除（ERP 成本价、ERP 凭据、内部数据）
+# 仓库为公开备份，以下文件含敏感信息，不入库。
+
+# —— ERP 凭据 ——
+erp-fetch-products.js
+erp-probe.js
+erp-probe2.js
+erp-probe3.js
+erp-links.json
+erp-frames.txt
+erp-probe3.txt
+
+# —— ERP 原始数据 / 成本价（erp_usd 等）——
+erp-products-raw.json
+erp-final-map.json
+erp-final-map.txt
+erp-matched.json
+erp-matched.txt
+erp-candidates.txt
+erp-jl.txt
+feed-rows.json
+feed-prices.txt
+feed-view.txt
+final-map-view.txt
+product_scope_analysis.json
+analyze_product_scope.py
+
+# —— 含 ERP 成本价/定价公式的生成脚本 ——
+build_feed.py
+final_erp_map.py
+gen_feed_xml.py
+
+# —— 运行期产物 ——
+__pycache__/
+*.pyc
+node_modules/
+*.tmp

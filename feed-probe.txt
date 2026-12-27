@@ -1,0 +1,28 @@
+================================================================================
+1. 现有系列类型
+================================================================================
+  29685287     ru.lisungroup.com Поиск              Type=TEXT_CAMPAIGN          SUSPENDED/ACCEPTED
+  30766965     网盟平台                                 Type=TEXT_CAMPAIGN          ARCHIVED/MODERATION
+  30767003     力汕电子科技有限公司+网盟平台                      Type=TEXT_CAMPAIGN          ARCHIVED/MODERATION
+  716087815    RU_Search_Optical                    Type=TEXT_CAMPAIGN          SUSPENDED/ACCEPTED
+  716087816    RU_Search_EMC                        Type=TEXT_CAMPAIGN          SUSPENDED/ACCEPTED
+  716087817    RU_Search_Environmental              Type=TEXT_CAMPAIGN          SUSPENDED/ACCEPTED
+  716087818    UZ_Search_EMC                        Type=TEXT_CAMPAIGN          SUSPENDED/ACCEPTED
+  716087819    UZ_Search_Laboratory                 Type=TEXT_CAMPAIGN          SUSPENDED/ACCEPTED
+  716087820    KZ_Search_Core                       Type=TEXT_CAMPAIGN          SUSPENDED/ACCEPTED
+  716087821    BY_Search_EMC                        Type=TEXT_CAMPAIGN          SUSPENDED/ACCEPTED
+  716087822    CIS_Other_Search                     Type=TEXT_CAMPAIGN          SUSPENDED/ACCEPTED
+  716087823    CIS_Search_Brand                     Type=TEXT_CAMPAIGN          ON/ACCEPTED
+  716738018    CIS_2026_Lighting_Photometry         Type=TEXT_CAMPAIGN          ON/ACCEPTED
+  716738019    CIS_2026_EMC                         Type=TEXT_CAMPAIGN          ON/ACCEPTED
+  716738020    CIS_2026_Environmental               Type=TEXT_CAMPAIGN          ON/ACCEPTED
+  716738021    CIS_2026_Electrical_Safety           Type=TEXT_CAMPAIGN          ON/ACCEPTED
+
+================================================================================
+2. Feed 服务探测
+================================================================================
+  feeds            HTTP 200  {"error":{"request_id":"679869130087496109","error_code":8000,"error_detail":"The minimum number of items in the FieldNames array is 1","error_string":"Invalid request"}}
+  feeditems        HTTP 404 (服务不存在)
+  adextensions     HTTP 200  {"error":{"request_id":"1997472810643231540","error_code":8000,"error_detail":"The minimum number of items in the FieldNames array is 1","error_string":"Invalid request"}}
+  creatives        HTTP 200  {"error":{"request_id":"2875541134401464712","error_code":8000,"error_detail":"The minimum number of items in the FieldNames array is 1","error_string":"Invalid request"}}
+  businesses       HTTP 200  {"error":{"request_id":"8667064103937178545","error_code":8000,"error_detail":"The minimum number of items in the FieldNames array is 1","error_string":"Invalid request"}}

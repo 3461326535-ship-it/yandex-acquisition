@@ -1,0 +1,1 @@
+﻿{"method":"get","params":{"SelectionCriteria":{"Ids":[716087823,716738018,716738019,716738020,716738021,717021362]},"FieldNames":["Id","Name","State","Status"],"TextCampaignFieldNames":["BiddingStrategy"],"Page":{"Limit":20}}}

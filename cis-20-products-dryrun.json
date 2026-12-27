@@ -1,0 +1,1593 @@
+{
+  "mode": "dry-run",
+  "planMode": "draft-only",
+  "confirmationToken": "3d8b6e58fdf6",
+  "startDate": "2026-11-27",
+  "counts": {
+    "campaigns": 4,
+    "adGroups": 20,
+    "ads": 20,
+    "keywords": 83
+  },
+  "existingCampaigns": [
+    {
+      "Id": 29685287,
+      "Name": "ru.lisungroup.com Поиск",
+      "State": "SUSPENDED"
+    },
+    {
+      "Id": 30766965,
+      "Name": "网盟平台",
+      "State": "ARCHIVED"
+    },
+    {
+      "Id": 30767003,
+      "Name": "力汕电子科技有限公司+网盟平台",
+      "State": "ARCHIVED"
+    },
+    {
+      "Id": 716087815,
+      "Name": "RU_Search_Optical",
+      "State": "ON"
+    },
+    {
+      "Id": 716087816,
+      "Name": "RU_Search_EMC",
+      "State": "ON"
+    },
+    {
+      "Id": 716087817,
+      "Name": "RU_Search_Environmental",
+      "State": "ON"
+    },
+    {
+      "Id": 716087818,
+      "Name": "UZ_Search_EMC",
+      "State": "ON"
+    },
+    {
+      "Id": 716087819,
+      "Name": "UZ_Search_Laboratory",
+      "State": "ON"
+    },
+    {
+      "Id": 716087820,
+      "Name": "KZ_Search_Core",
+      "State": "ON"
+    },
+    {
+      "Id": 716087821,
+      "Name": "BY_Search_EMC",
+      "State": "ON"
+    },
+    {
+      "Id": 716087822,
+      "Name": "CIS_Other_Search",
+      "State": "ON"
+    },
+    {
+      "Id": 716087823,
+      "Name": "CIS_Search_Brand",
+      "State": "ON"
+    }
+  ],
+  "nameConflicts": [],
+  "resume": {
+    "source": null,
+    "failedStage": null,
+    "skippedStages": [],
+    "knownIds": 0
+  },
+  "deliveryGuards": [
+    "只调用 add；绝不发送 moderate / resume / unarchive / delete",
+    "不传 State 字段（Campaigns.add 也不接受）",
+    "不设词级出价、不充值",
+    "add 后 campaign/ad 默认 Status=DRAFT；StartDate 为未来日期作为二次保险"
+  ],
+  "pending": "确认后用 import execute --confirm TOKEN 执行（续跑需再带 --resume-from）",
+  "payloads": [
+    {
+      "stage": 1,
+      "batch": 1,
+      "service": "campaigns",
+      "payload": {
+        "method": "add",
+        "params": {
+          "Campaigns": [
+            {
+              "Name": "CIS_2026_Lighting_Photometry",
+              "StartDate": "2026-11-27",
+              "TextCampaign": {
+                "BiddingStrategy": {
+                  "Search": {
+                    "BiddingStrategyType": "HIGHEST_POSITION"
+                  },
+                  "Network": {
+                    "BiddingStrategyType": "SERVING_OFF"
+                  }
+                }
+              }
+            },
+            {
+              "Name": "CIS_2026_EMC",
+              "StartDate": "2026-11-27",
+              "TextCampaign": {
+                "BiddingStrategy": {
+                  "Search": {
+                    "BiddingStrategyType": "HIGHEST_POSITION"
+                  },
+                  "Network": {
+                    "BiddingStrategyType": "SERVING_OFF"
+                  }
+                }
+              }
+            },
+            {
+              "Name": "CIS_2026_Environmental",
+              "StartDate": "2026-11-27",
+              "TextCampaign": {
+                "BiddingStrategy": {
+                  "Search": {
+                    "BiddingStrategyType": "HIGHEST_POSITION"
+                  },
+                  "Network": {
+                    "BiddingStrategyType": "SERVING_OFF"
+                  }
+                }
+              }
+            },
+            {
+              "Name": "CIS_2026_Electrical_Safety",
+              "StartDate": "2026-11-27",
+              "TextCampaign": {
+                "BiddingStrategy": {
+                  "Search": {
+                    "BiddingStrategyType": "HIGHEST_POSITION"
+                  },
+                  "Network": {
+                    "BiddingStrategyType": "SERVING_OFF"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "refTargets": [
+        "campaign:CIS_Lighting_Photometry",
+        "campaign:CIS_EMC",
+        "campaign:CIS_Environmental",
+        "campaign:CIS_Electrical_Safety"
+      ]
+    },
+    {
+      "stage": 2,
+      "batch": 1,
+      "service": "adgroups",
+      "payload": {
+        "method": "add",
+        "params": {
+          "AdGroups": [
+            {
+              "Name": "P01_G8_LSG-6000",
+              "CampaignId": "${campaign:CIS_Lighting_Photometry}",
+              "RegionIds": [
+                149,
+                159,
+                167,
+                168,
+                169,
+                171,
+                207,
+                208,
+                209,
+                225
+              ],
+              "NegativeKeywords": {
+                "Items": [
+                  "!своими руками",
+                  "авито",
+                  "анализ крови",
+                  "анализ металлов",
+                  "бесплатно",
+                  "вакансия",
+                  "видеокамера",
+                  "видеонаблюдение",
+                  "запчасти",
+                  "зарплата",
+                  "инструкция",
+                  "курсовая",
+                  "масс спектрометр",
+                  "отзывы",
+                  "подержанный",
+                  "ремонт",
+                  "рентгенофлуоресцентный",
+                  "реферат",
+                  "самодельный",
+                  "скачать",
+                  "фотоаппарат"
+                ]
+              }
+            },
+            {
+              "Name": "P02_G10_LPCE-2(LMS-9000)",
+              "CampaignId": "${campaign:CIS_Lighting_Photometry}",
+              "RegionIds": [
+                149,
+                159,
+                167,
+                168,
+                169,
+                171,
+                207,
+                208,
+                209,
+                225
+              ],
+              "NegativeKeywords": {
+                "Items": [
+                  "!своими руками",
+                  "авито",
+                  "анализ крови",
+                  "анализ металлов",
+                  "бесплатно",
+                  "вакансия",
+                  "видеокамера",
+                  "видеонаблюдение",
+                  "запчасти",
+                  "зарплата",
+                  "инструкция",
+                  "курсовая",
+                  "масс спектрометр",
+                  "отзывы",
+                  "подержанный",
+                  "ремонт",
+                  "рентгенофлуоресцентный",
+                  "реферат",
+                  "самодельный",
+                  "скачать",
+                  "спектрометр рентгеновский",
+                  "фотоаппарат"
+                ]
+              }
+            },
+            {
+              "Name": "P03_H1_LMS-6000",
+              "CampaignId": "${campaign:CIS_Lighting_Photometry}",
+              "RegionIds": [
+                149,
+                159,
+                167,
+                168,
+                169,
+                171,
+                207,
+                208,
+                209,
+                225
+              ],
+              "NegativeKeywords": {
+                "Items": [
+                  "!своими руками",
+                  "авито",
+                  "анализ крови",
+                  "анализ металлов",
+                  "бесплатно",
+                  "вакансия",
+                  "видеокамера",
+                  "видеонаблюдение",
+                  "запчасти",
+                  "зарплата",
+                  "инструкция",
+                  "курсовая",
+                  "масс спектрометр",
+                  "отзывы",
+                  "подержанный",
+                  "ремонт",
+                  "реферат",
+                  "самодельный",
+                  "скачать",
+                  "фотоаппарат"
+                ]
+              }
+            },
+            {
+              "Name": "P04_G1_EMI-9KB",
+              "CampaignId": "${campaign:CIS_EMC}",
+              "RegionIds": [
+                149,
+                159,
+                167,
+                168,
+                169,
+                171,
+                207,
+                208,
+                209,
+                225
+              ],
+              "NegativeKeywords": {
+                "Items": [
+                  "!своими руками",
+                  "авито",
+                  "бензиновый генератор",
+                  "бесплатно",
+                  "вакансия",
+                  "видеокамера",
+                  "видеонаблюдение",
+                  "генератор случайных чисел",
+                  "дизельный генератор",
+                  "запчасти",
+                  "зарплата",
+                  "инструкция",
+                  "курсовая",
+                  "отзывы",
+                  "подержанный",
+                  "ремонт",
+                  "реферат",
+                  "самодельный",
+                  "скачать",
+                  "фотоаппарат",
+                  "электростанция"
+                ]
+              }
+            },
+            {
+              "Name": "P05_G2_SG61000-5",
+              "CampaignId": "${campaign:CIS_EMC}",
+              "RegionIds": [
+                149,
+                159,
+                167,
+                168,
+                169,
+                171,
+                207,
+                208,
+                209,
+                225
+              ],
+              "NegativeKeywords": {
+                "Items": [
+                  "!своими руками",
+                  "авито",
+                  "бензиновый генератор",
+                  "бесплатно",
+                  "вакансия",
+                  "видеокамера",
+                  "видеонаблюдение",
+                  "генератор случайных чисел",
+                  "дизельный генератор",
+                  "запчасти",
+                  "зарплата",
+                  "инструкция",
+                  "курсовая",
+                  "отзывы",
+                  "подержанный",
+                  "ремонт",
+                  "реферат",
+                  "самодельный",
+                  "скачать",
+                  "фотоаппарат",
+                  "электростанция"
+                ]
+              }
+            },
+            {
+              "Name": "P06_G3_ESD61000-2",
+              "CampaignId": "${campaign:CIS_EMC}",
+              "RegionIds": [
+                149,
+                159,
+                167,
+                168,
+                169,
+                171,
+                207,
+                208,
+                209,
+                225
+              ],
+              "NegativeKeywords": {
+                "Items": [
+                  "!своими руками",
+                  "авито",
+                  "бензиновый генератор",
+                  "бесплатно",
+                  "вакансия",
+                  "видеокамера",
+                  "видеонаблюдение",
+                  "генератор случайных чисел",
+                  "дизельный генератор",
+                  "запчасти",
+                  "зарплата",
+                  "инструкция",
+                  "курсовая",
+                  "отзывы",
+                  "подержанный",
+                  "ремонт",
+                  "реферат",
+                  "самодельный",
+                  "скачать",
+                  "фотоаппарат",
+                  "электростанция",
+                  "roe",
+                  "snr 0010",
+                  "кт903"
+                ]
+              }
+            },
+            {
+              "Name": "P07_G4_EFT61000-4",
+              "CampaignId": "${campaign:CIS_EMC}",
+              "RegionIds": [
+                149,
+                159,
+                167,
+                168,
+                169,
+                171,
+                207,
+                208,
+                209,
+                225
+              ],
+              "NegativeKeywords": {
+                "Items": [
+                  "!своими руками",
+                  "авито",
+                  "бензиновый генератор",
+                  "бесплатно",
+                  "вакансия",
+                  "видеокамера",
+                  "видеонаблюдение",
+                  "генератор случайных чисел",
+                  "дизельный генератор",
+                  "запчасти",
+                  "зарплата",
+                  "инструкция",
+                  "курсовая",
+                  "отзывы",
+                  "подержанный",
+                  "ремонт",
+                  "реферат",
+                  "самодельный",
+                  "скачать",
+                  "фотоаппарат",
+                  "электростанция"
+                ]
+              }
+            },
+            {
+              "Name": "P08_G6_CSS61000-11",
+              "CampaignId": "${campaign:CIS_EMC}",
+              "RegionIds": [
+                149,
+                159,
+                167,
+                168,
+                169,
+                171,
+                207,
+                208,
+                209,
+                225
+              ],
+              "NegativeKeywords": {
+                "Items": [
+                  "!своими руками",
+                  "авито",
+                  "бензиновый генератор",
+                  "бесплатно",
+                  "вакансия",
+                  "видеокамера",
+                  "видеонаблюдение",
+                  "генератор случайных чисел",
+                  "дизельный генератор",
+                  "запчасти",
+                  "зарплата",
+                  "инструкция",
+                  "курсовая",
+                  "отзывы",
+                  "подержанный",
+                  "ремонт",
+                  "реферат",
+                  "самодельный",
+                  "скачать",
+                  "фотоаппарат",
+                  "электростанция"
+                ]
+              }
+            },
+            {
+              "Name": "P09_G18A_EMS-ISO7637",
+              "CampaignId": "${campaign:CIS_EMC}",
+              "RegionIds": [
+                149,
+                159,
+                167,
+                168,
+                169,
+                171,
+                207,
+                208,
+                209,
+                225
+              ],
+              "NegativeKeywords": {
+                "Items": [
+                  "!своими руками",
+                  "16750",
+                  "авито",
+                  "бензиновый генератор",
+                  "бесплатно",
+                  "вакансия",
+                  "видеокамера",
+                  "видеонаблюдение",
+                  "генератор случайных чисел",
+                  "дизельный генератор",
+                  "запчасти",
+                  "зарплата",
+                  "инструкция",
+                  "курсовая",
+                  "отзывы",
+                  "подержанный",
+                  "ремонт",
+                  "реферат",
+                  "самодельный",
+                  "скачать",
+                  "фотоаппарат",
+                  "электростанция"
+                ]
+              }
+            },
+            {
+              "Name": "P10_G18B_LS-ISO16750",
+              "CampaignId": "${campaign:CIS_EMC}",
+              "RegionIds": [
+                149,
+                159,
+                167,
+                168,
+                169,
+                171,
+                207,
+                208,
+                209,
+                225
+              ],
+              "NegativeKeywords": {
+                "Items": [
+                  "!для сто",
+                  "!как сделать",
+                  "!как собрать",
+                  "!своими руками",
+                  "7637",
+                  "авито",
+                  "бензиновый генератор",
+                  "бесплатно",
+                  "вакансия",
+                  "видеокамера",
+                  "видеонаблюдение",
+                  "генератор случайных чисел",
+                  "дизельный генератор",
+                  "запчасти",
+                  "зарплата",
+                  "инструкция",
+                  "курсовая",
+                  "отзывы",
+                  "подержанный",
+                  "проверки генераторов",
+                  "проверки стартеров",
+                  "проверки эбу",
+                  "ремонт",
+                  "реферат",
+                  "самодельный",
+                  "скачать",
+                  "фотоаппарат",
+                  "электростанция"
+                ]
+              }
+            },
+            {
+              "Name": "P15_G5_RFCI61000-6",
+              "CampaignId": "${campaign:CIS_EMC}",
+              "RegionIds": [
+                149,
+                159,
+                167,
+                168,
+                169,
+                171,
+                207,
+                208,
+                209,
+                225
+              ],
+              "NegativeKeywords": {
+                "Items": [
+                  "!своими руками",
+                  "chat gp",
+                  "chatgpt",
+                  "oyin oynash",
+                  "oyinlar",
+                  "roe",
+                  "авито",
+                  "бензиновый генератор",
+                  "бесплатно",
+                  "вакансия",
+                  "видеокамера",
+                  "видеонаблюдение",
+                  "генератор случайных чисел",
+                  "дизельный генератор",
+                  "запчасти",
+                  "зарплата",
+                  "инструкция",
+                  "курсовая",
+                  "отзывы",
+                  "подержанный",
+                  "ремонт",
+                  "реферат",
+                  "самодельный",
+                  "скачать",
+                  "фотоаппарат",
+                  "электростанция"
+                ]
+              }
+            },
+            {
+              "Name": "P16_G14_LSHF61000-3-2/3",
+              "CampaignId": "${campaign:CIS_EMC}",
+              "RegionIds": [
+                149,
+                159,
+                167,
+                168,
+                169,
+                171,
+                207,
+                208,
+                209,
+                225
+              ],
+              "NegativeKeywords": {
+                "Items": [
+                  "!своими руками",
+                  "авито",
+                  "бензиновый генератор",
+                  "бесплатно",
+                  "вакансия",
+                  "видеокамера",
+                  "видеонаблюдение",
+                  "генератор случайных чисел",
+                  "дизельный генератор",
+                  "запчасти",
+                  "зарплата",
+                  "инструкция",
+                  "курсовая",
+                  "отзывы",
+                  "подержанный",
+                  "ремонт",
+                  "реферат",
+                  "самодельный",
+                  "скачать",
+                  "фотоаппарат",
+                  "электростанция"
+                ]
+              }
+            },
+            {
+              "Name": "P17_G15_LS-PA80M1G-300W",
+              "CampaignId": "${campaign:CIS_EMC}",
+              "RegionIds": [
+                149,
+                159,
+                167,
+                168,
+                169,
+                171,
+                207,
+                208,
+                209,
+                225
+              ],
+              "NegativeKeywords": {
+                "Items": [
+                  "!своими руками",
+                  "авито",
+                  "бензиновый генератор",
+                  "бесплатно",
+                  "вакансия",
+                  "видеокамера",
+                  "видеонаблюдение",
+                  "генератор случайных чисел",
+                  "дизельный генератор",
+                  "запчасти",
+                  "зарплата",
+                  "инструкция",
+                  "курсовая",
+                  "отзывы",
+                  "подержанный",
+                  "ремонт",
+                  "реферат",
+                  "самодельный",
+                  "скачать",
+                  "фотоаппарат",
+                  "электростанция"
+                ]
+              }
+            },
+            {
+              "Name": "P18_G16_AC-3M",
+              "CampaignId": "${campaign:CIS_EMC}",
+              "RegionIds": [
+                149,
+                159,
+                167,
+                168,
+                169,
+                171,
+                207,
+                208,
+                209,
+                225
+              ],
+              "NegativeKeywords": {
+                "Items": [
+                  "!своими руками",
+                  "авито",
+                  "бензиновый генератор",
+                  "бесплатно",
+                  "вакансия",
+                  "видеокамера",
+                  "видеонаблюдение",
+                  "генератор случайных чисел",
+                  "дизельный генератор",
+                  "запчасти",
+                  "зарплата",
+                  "звукоизоляция",
+                  "инструкция",
+                  "курсовая",
+                  "отзывы",
+                  "подержанный",
+                  "ремонт",
+                  "реферат",
+                  "самодельный",
+                  "скачать",
+                  "фотоаппарат",
+                  "фотостудия",
+                  "электростанция"
+                ]
+              }
+            },
+            {
+              "Name": "P19_G17_GTEM-2",
+              "CampaignId": "${campaign:CIS_EMC}",
+              "RegionIds": [
+                149,
+                159,
+                167,
+                168,
+                169,
+                171,
+                207,
+                208,
+                209,
+                225
+              ],
+              "NegativeKeywords": {
+                "Items": [
+                  "!своими руками",
+                  "авито",
+                  "антенна gtem купить",
+                  "бензиновый генератор",
+                  "бесплатно",
+                  "вакансия",
+                  "видеокамера",
+                  "видеонаблюдение",
+                  "генератор случайных чисел",
+                  "дизельный генератор",
+                  "запчасти",
+                  "зарплата",
+                  "инструкция",
+                  "курсовая",
+                  "отзывы",
+                  "подержанный",
+                  "ремонт",
+                  "реферат",
+                  "самодельный",
+                  "скачать",
+                  "фотоаппарат",
+                  "электростанция"
+                ]
+              }
+            },
+            {
+              "Name": "P11_G9_JL-X",
+              "CampaignId": "${campaign:CIS_Environmental}",
+              "RegionIds": [
+                149,
+                159,
+                167,
+                168,
+                169,
+                171,
+                207,
+                208,
+                209,
+                225
+              ],
+              "NegativeKeywords": {
+                "Items": [
+                  "!своими руками",
+                  "авито",
+                  "бесплатно",
+                  "вакансия",
+                  "видеокамера",
+                  "видеонаблюдение",
+                  "гидроизоляция",
+                  "запчасти",
+                  "зарплата",
+                  "инструкция",
+                  "крыша",
+                  "курсовая",
+                  "отзывы",
+                  "подержанный",
+                  "ремонт",
+                  "реферат",
+                  "самодельный",
+                  "скачать",
+                  "смартфон",
+                  "фотоаппарат",
+                  "часы",
+                  "чехол"
+                ]
+              }
+            },
+            {
+              "Name": "P12_G11_GDJS-015B",
+              "CampaignId": "${campaign:CIS_Environmental}",
+              "RegionIds": [
+                149,
+                159,
+                167,
+                168,
+                169,
+                171,
+                207,
+                208,
+                209,
+                225
+              ],
+              "NegativeKeywords": {
+                "Items": [
+                  "!своими руками",
+                  "авито",
+                  "бесплатно",
+                  "вакансия",
+                  "видеокамера",
+                  "видеонаблюдение",
+                  "запчасти",
+                  "зарплата",
+                  "инкубатор",
+                  "инструкция",
+                  "кондиционер",
+                  "курсовая",
+                  "отзывы",
+                  "погода",
+                  "подержанный",
+                  "ремонт",
+                  "реферат",
+                  "самодельный",
+                  "скачать",
+                  "фотоаппарат",
+                  "холодильник"
+                ]
+              }
+            },
+            {
+              "Name": "P13_G12_UV-263LS",
+              "CampaignId": "${campaign:CIS_Environmental}",
+              "RegionIds": [
+                149,
+                159,
+                167,
+                168,
+                169,
+                171,
+                207,
+                208,
+                209,
+                225
+              ],
+              "NegativeKeywords": {
+                "Items": [
+                  "!своими руками",
+                  "авито",
+                  "бесплатно",
+                  "вакансия",
+                  "видеокамера",
+                  "видеонаблюдение",
+                  "водонепроницаемость",
+                  "запчасти",
+                  "зарплата",
+                  "инструкция",
+                  "курсовая",
+                  "отзывы",
+                  "подержанный",
+                  "ремонт",
+                  "реферат",
+                  "самодельный",
+                  "скачать",
+                  "соляной туман",
+                  "фотоаппарат"
+                ]
+              }
+            },
+            {
+              "Name": "P14_G13_YWX/Q-010",
+              "CampaignId": "${campaign:CIS_Environmental}",
+              "RegionIds": [
+                149,
+                159,
+                167,
+                168,
+                169,
+                171,
+                207,
+                208,
+                209,
+                225
+              ],
+              "NegativeKeywords": {
+                "Items": [
+                  "!как сделать",
+                  "!своими руками",
+                  "авито",
+                  "бесплатно",
+                  "вакансия",
+                  "видеокамера",
+                  "видеонаблюдение",
+                  "водонепроницаемость",
+                  "запчасти",
+                  "зарплата",
+                  "имитатор дыма",
+                  "инструкция",
+                  "курсовая",
+                  "отзывы",
+                  "подержанный",
+                  "ремонт",
+                  "реферат",
+                  "самодельный",
+                  "скачать",
+                  "уф старение",
+                  "фотоаппарат"
+                ]
+              }
+            },
+            {
+              "Name": "P20_G7_ZRS-3H",
+              "CampaignId": "${campaign:CIS_Electrical_Safety}",
+              "RegionIds": [
+                149,
+                159,
+                167,
+                168,
+                169,
+                171,
+                207,
+                208,
+                209,
+                225
+              ],
+              "NegativeKeywords": {
+                "Items": [
+                  "!своими руками",
+                  "авито",
+                  "бесплатно",
+                  "вакансия",
+                  "видеокамера",
+                  "видеонаблюдение",
+                  "запчасти",
+                  "зарплата",
+                  "инструкция",
+                  "курсовая",
+                  "нихром",
+                  "отзывы",
+                  "подержанный",
+                  "проволока купить",
+                  "ремонт",
+                  "реферат",
+                  "самодельный",
+                  "сварка",
+                  "скачать",
+                  "фотоаппарат"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "refTargets": [
+        "group:CIS_Lighting_Photometry_P01",
+        "group:CIS_Lighting_Photometry_P02",
+        "group:CIS_Lighting_Photometry_P03",
+        "group:CIS_EMC_P04",
+        "group:CIS_EMC_P05",
+        "group:CIS_EMC_P06",
+        "group:CIS_EMC_P07",
+        "group:CIS_EMC_P08",
+        "group:CIS_EMC_P09",
+        "group:CIS_EMC_P10",
+        "group:CIS_EMC_P15",
+        "group:CIS_EMC_P16",
+        "group:CIS_EMC_P17",
+        "group:CIS_EMC_P18",
+        "group:CIS_EMC_P19",
+        "group:CIS_Environmental_P11",
+        "group:CIS_Environmental_P12",
+        "group:CIS_Environmental_P13",
+        "group:CIS_Environmental_P14",
+        "group:CIS_Electrical_Safety_P20"
+      ]
+    },
+    {
+      "stage": 3,
+      "batch": 1,
+      "service": "ads",
+      "payload": {
+        "method": "add",
+        "params": {
+          "Ads": [
+            {
+              "AdGroupId": "${group:CIS_Lighting_Photometry_P01}",
+              "TextAd": {
+                "Title": "LSG-6000 — гониофотометр для LM-79. LSG-6000: цена",
+                "Title2": "Поставка в страны СНГ",
+                "Text": "Измерение КСС и светового потока светильников. Подбор модели и цена.",
+                "Href": "https://ru.lisungroup.com/products/goniophotometer/lm-79-moving-detector-goniophotometer.html",
+                "Mobile": "NO"
+              }
+            },
+            {
+              "AdGroupId": "${group:CIS_Lighting_Photometry_P02}",
+              "TextAd": {
+                "Title": "LPCE-2 (LMS-9000) — интегрирующая сфера. LPCE-2: цена",
+                "Title2": "Поставка в страны СНГ",
+                "Text": "Измерение спектра, цвета и потока LED. Подбор конфигурации и цена.",
+                "Href": "https://ru.lisungroup.com/products/integrating-sphere/high-precision-spectroradiometer-integrating-sphere-system.html",
+                "Mobile": "NO"
+              }
+            },
+            {
+              "AdGroupId": "${group:CIS_Lighting_Photometry_P03}",
+              "TextAd": {
+                "Title": "LMS-6000 — портативный спектрорадиометр. LMS-6000: цена",
+                "Title2": "Поставка в страны СНГ",
+                "Text": "Измерение спектра и цвета в лаборатории и в поле. Запросите цену.",
+                "Href": "https://ru.lisungroup.com/products/integrating-sphere/portable-ccd-spectroradiometer.html",
+                "Mobile": "NO"
+              }
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P04}",
+              "TextAd": {
+                "Title": "EMI-9KB — приёмник электромагнитных помех. EMI-9KB: цена",
+                "Title2": "Поставка в страны СНГ",
+                "Text": "Измерение помех для испытаний ЭМС. Подбор конфигурации и расчёт цены.",
+                "Href": "https://ru.lisungroup.com/products/emi-test-system/emi-test-receiver.html",
+                "Mobile": "NO"
+              }
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P05}",
+              "TextAd": {
+                "Title": "SG61000-5 — генератор импульсных помех IEC 61000-4-5",
+                "Title2": "Поставка в страны СНГ",
+                "Text": "Испытания на устойчивость к перенапряжениям. Подбор модели и цена.",
+                "Href": "https://ru.lisungroup.com/products/emi-and-emc-test-system/surge-generator.html",
+                "Mobile": "NO"
+              }
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P06}",
+              "TextAd": {
+                "Title": "ESD61000-2 — генератор разрядов ESD. ESD61000-2: цена",
+                "Title2": "Поставка в страны СНГ",
+                "Text": "Имитатор электростатического разряда для ЭМС. Цена и комплектация.",
+                "Href": "https://ru.lisungroup.com/products/emi-and-emc-test-system/electrostatic-discharge-simulator.html",
+                "Mobile": "NO"
+              }
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P07}",
+              "TextAd": {
+                "Title": "EFT61000-4 — генератор наносекундных помех",
+                "Title2": "Поставка в страны СНГ",
+                "Text": "Испытания импульсными помехами по IEC 61000-4-4. Подбор модели.",
+                "Href": "https://ru.lisungroup.com/products/emi-and-emc-test-system/eft-immunity-measurement.html",
+                "Mobile": "NO"
+              }
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P08}",
+              "TextAd": {
+                "Title": "CSS61000-11 — провалы и прерывания напряжения",
+                "Title2": "Поставка в страны СНГ",
+                "Text": "Имитация провалов напряжения по IEC 61000-4-11. Подбор и стоимость.",
+                "Href": "https://ru.lisungroup.com/products/emi-and-emc-test-system/voltage-dips-and-interruptions-generator.html",
+                "Mobile": "NO"
+              }
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P09}",
+              "TextAd": {
+                "Title": "ISO 7637-2 — испытания автоэлектроники. ISO 7637-2: цена",
+                "Title2": "Поставка в страны СНГ",
+                "Text": "Генератор импульсных помех для бортовой сети. Конфигурация и цена.",
+                "Href": "https://ru.lisungroup.com/products/automotive-emc-test/multifunctional-immunity-test-system-for-automotive-electronics.html",
+                "Mobile": "NO"
+              }
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P10}",
+              "TextAd": {
+                "Title": "ISO 16750-2 — стенд автоэлектроники. ISO 16750-2: цена",
+                "Title2": "Поставка в страны СНГ",
+                "Text": "Испытания электрических систем автомобиля. Подбор и стоимость.",
+                "Href": "https://ru.lisungroup.com/products/automotive-emc-test/iso-16750-22023-automotive-electrics-electronics-testing-system.html",
+                "Mobile": "NO"
+              }
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P15}",
+              "TextAd": {
+                "Title": "RFCI61000-6 — система кондуктивных помех",
+                "Title2": "Поставка в страны СНГ",
+                "Text": "Испытания на устойчивость к РЧ-помехам. Конфигурация под стандарт.",
+                "Href": "https://ru.lisungroup.com/products/emi-and-emc-test-system/rf-conducted-immunity-test-system.html",
+                "Mobile": "NO"
+              }
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P16}",
+              "TextAd": {
+                "Title": "LSHF61000-3 — анализ гармоник и фликера",
+                "Title2": "Поставка в страны СНГ",
+                "Text": "Измерение гармоник и фликера по IEC 61000-3-2. Подбор модели и цена.",
+                "Href": "https://ru.lisungroup.com/products/emi-test-system/harmonics-and-flicker-analyzer.html",
+                "Mobile": "NO"
+              }
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P17}",
+              "TextAd": {
+                "Title": "LS-PA80M1G-300W — усилитель для ЭМС. Усилитель ЭМС: цена",
+                "Title2": "Поставка в страны СНГ",
+                "Text": "Широкополосный усилитель мощности для испытаний. Подбор и цена.",
+                "Href": "https://ru.lisungroup.com/products/automotive-emc-test/emc-rf-power-amplifier.html",
+                "Mobile": "NO"
+              }
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P18}",
+              "TextAd": {
+                "Title": "AC-3M — полубезэховая камера для ЭМС",
+                "Title2": "Поставка в страны СНГ",
+                "Text": "Проект 3-метровой камеры для испытаний. Комплектация и сроки.",
+                "Href": "https://ru.lisungroup.com/products/emi-test-system/3m-anechoic-chamber.html",
+                "Mobile": "NO"
+              }
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P19}",
+              "TextAd": {
+                "Title": "GTEM-2 — камера для ЭМС-испытаний. GTEM-2: цена",
+                "Title2": "Поставка в страны СНГ",
+                "Text": "Компактная GTEM-камера для излучений и устойчивости. Подбор и цена.",
+                "Href": "https://ru.lisungroup.com/products/emi-test-system/gtem-cell-chamber.html",
+                "Mobile": "NO"
+              }
+            },
+            {
+              "AdGroupId": "${group:CIS_Environmental_P11}",
+              "TextAd": {
+                "Title": "JL-X — камера для испытаний IPX5/IPX6. Камера IPX: цена",
+                "Title2": "Поставка в страны СНГ",
+                "Text": "Испытания на водонепроницаемость и пылезащиту. Подбор и расчёт цены.",
+                "Href": "https://ru.lisungroup.com/products/ip-waterproof-dustproof/waterproof-test.html",
+                "Mobile": "NO"
+              }
+            },
+            {
+              "AdGroupId": "${group:CIS_Environmental_P12}",
+              "TextAd": {
+                "Title": "GDJS-015B — камера тепла, холода и влаги",
+                "Title2": "Поставка в страны СНГ",
+                "Text": "Климатические испытания материалов. Подбор объёма и расчёт стоимости.",
+                "Href": "https://ru.lisungroup.com/products/environmental-test-chamber/high-and-low-temperature-humidity-chamber.html",
+                "Mobile": "NO"
+              }
+            },
+            {
+              "AdGroupId": "${group:CIS_Environmental_P13}",
+              "TextAd": {
+                "Title": "UV-263LS — камера УФ-старения материалов. UV-263LS: цена",
+                "Title2": "Поставка в страны СНГ",
+                "Text": "Ускоренные испытания на светостойкость. Подбор модели и цена.",
+                "Href": "https://ru.lisungroup.com/products/weathering-corrosion-test/uv-aging-test-chamber.html",
+                "Mobile": "NO"
+              }
+            },
+            {
+              "AdGroupId": "${group:CIS_Environmental_P14}",
+              "TextAd": {
+                "Title": "YWX/Q-010 — камера соляного тумана. YWX/Q-010: цена",
+                "Title2": "Поставка в страны СНГ",
+                "Text": "Испытания на коррозионную стойкость покрытий. Подбор и стоимость.",
+                "Href": "https://ru.lisungroup.com/products/weathering-corrosion-test/salt-spray-test-machine.html",
+                "Mobile": "NO"
+              }
+            },
+            {
+              "AdGroupId": "${group:CIS_Electrical_Safety_P20}",
+              "TextAd": {
+                "Title": "ZRS-3H — испытание раскалённой проволокой. ZRS-3H: цена",
+                "Title2": "Поставка в страны СНГ",
+                "Text": "Проверка огнестойкости материалов и изделий. Подбор прибора и цена.",
+                "Href": "https://ru.lisungroup.com/products/flame-fire-resistance-test/glow-wire-test-apparatus.html",
+                "Mobile": "NO"
+              }
+            }
+          ]
+        }
+      },
+      "refTargets": []
+    },
+    {
+      "stage": 4,
+      "batch": 1,
+      "service": "keywords",
+      "payload": {
+        "method": "add",
+        "params": {
+          "Keywords": [
+            {
+              "AdGroupId": "${group:CIS_Lighting_Photometry_P01}",
+              "Keyword": "гониофотометр купить"
+            },
+            {
+              "AdGroupId": "${group:CIS_Lighting_Photometry_P01}",
+              "Keyword": "гониофотометр для светильников"
+            },
+            {
+              "AdGroupId": "${group:CIS_Lighting_Photometry_P01}",
+              "Keyword": "lsg 6000"
+            },
+            {
+              "AdGroupId": "${group:CIS_Lighting_Photometry_P01}",
+              "Keyword": "LSG-6000 купить"
+            },
+            {
+              "AdGroupId": "${group:CIS_Lighting_Photometry_P02}",
+              "Keyword": "спектрорадиометр с интегрирующей сферой"
+            },
+            {
+              "AdGroupId": "${group:CIS_Lighting_Photometry_P02}",
+              "Keyword": "система измерения светового потока"
+            },
+            {
+              "AdGroupId": "${group:CIS_Lighting_Photometry_P02}",
+              "Keyword": "lpce 2"
+            },
+            {
+              "AdGroupId": "${group:CIS_Lighting_Photometry_P02}",
+              "Keyword": "LMS-9000"
+            },
+            {
+              "AdGroupId": "${group:CIS_Lighting_Photometry_P03}",
+              "Keyword": "портативный спектрорадиометр"
+            },
+            {
+              "AdGroupId": "${group:CIS_Lighting_Photometry_P03}",
+              "Keyword": "спектрорадиометр для светодиодов"
+            },
+            {
+              "AdGroupId": "${group:CIS_Lighting_Photometry_P03}",
+              "Keyword": "lms 6000"
+            },
+            {
+              "AdGroupId": "${group:CIS_Lighting_Photometry_P03}",
+              "Keyword": "LMS-6000 купить"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P04}",
+              "Keyword": "приемник электромагнитных помех"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P04}",
+              "Keyword": "измеритель помех emi"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P04}",
+              "Keyword": "emi 9kb"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P04}",
+              "Keyword": "EMI-9KB купить"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P05}",
+              "Keyword": "генератор микросекундных импульсных помех"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P05}",
+              "Keyword": "генератор помех iec 61000 4 5"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P05}",
+              "Keyword": "sg61000 5"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P05}",
+              "Keyword": "IEC 61000-4-5"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P06}",
+              "Keyword": "генератор электростатических разрядов"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P06}",
+              "Keyword": "имитатор разрядов esd купить"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P06}",
+              "Keyword": "esd61000 2"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P06}",
+              "Keyword": "ESD61000-2 купить"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P07}",
+              "Keyword": "генератор наносекундных импульсных помех"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P07}",
+              "Keyword": "генератор помех iec 61000 4 4"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P07}",
+              "Keyword": "eft61000 4"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P07}",
+              "Keyword": "IEC 61000-4-4"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P08}",
+              "Keyword": "генератор провалов напряжения"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P08}",
+              "Keyword": "испытания iec 61000 4 11 оборудование"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P08}",
+              "Keyword": "css61000 11"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P08}",
+              "Keyword": "IEC 61000-4-11"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P09}",
+              "Keyword": "генератор импульсов iso 7637 2"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P09}",
+              "Keyword": "испытания автомобильной электроники iso 7637"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P09}",
+              "Keyword": "ems iso7637"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P09}",
+              "Keyword": "ISO 7637-2"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P10}",
+              "Keyword": "оборудование для испытаний iso 16750 2"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P10}",
+              "Keyword": "система испытаний автомобильной электроники"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P10}",
+              "Keyword": "ls iso16750"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P10}",
+              "Keyword": "ISO 16750-2"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P15}",
+              "Keyword": "система испытаний на кондуктивные помехи"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P15}",
+              "Keyword": "генератор помех iec 61000 4 6"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P15}",
+              "Keyword": "rfci61000 6"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P15}",
+              "Keyword": "IEC 61000-4-6"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P16}",
+              "Keyword": "анализатор гармоник и фликера"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P16}",
+              "Keyword": "анализатор iec 61000 3 2"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P16}",
+              "Keyword": "lshf61000"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P16}",
+              "Keyword": "LSHF61000-3-2"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P16}",
+              "Keyword": "IEC 61000-3-2"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P17}",
+              "Keyword": "усилитель мощности для испытаний эмс"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P17}",
+              "Keyword": "широкополосный усилитель для испытаний"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P17}",
+              "Keyword": "ls pa80m1g 300w"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P17}",
+              "Keyword": "усилитель ЭМС купить"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P18}",
+              "Keyword": "полубезэховая камера для испытаний эмс"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P18}",
+              "Keyword": "безэховая камера 3 метра"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P18}",
+              "Keyword": "ac 3m lisun"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P18}",
+              "Keyword": "AC-3M"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P19}",
+              "Keyword": "gtem камера купить"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P19}",
+              "Keyword": "камера gtem для испытаний эмс"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P19}",
+              "Keyword": "gtem 2"
+            },
+            {
+              "AdGroupId": "${group:CIS_EMC_P19}",
+              "Keyword": "GTEM-2 LISUN"
+            },
+            {
+              "AdGroupId": "${group:CIS_Environmental_P11}",
+              "Keyword": "оборудование для испытаний ipx"
+            },
+            {
+              "AdGroupId": "${group:CIS_Environmental_P11}",
+              "Keyword": "установка испытаний на водонепроницаемость"
+            },
+            {
+              "AdGroupId": "${group:CIS_Environmental_P11}",
+              "Keyword": "камера испытаний ipx5 ipx6"
+            },
+            {
+              "AdGroupId": "${group:CIS_Environmental_P11}",
+              "Keyword": "JL-X"
+            },
+            {
+              "AdGroupId": "${group:CIS_Environmental_P11}",
+              "Keyword": "камера IPX5 IPX6 купить"
+            },
+            {
+              "AdGroupId": "${group:CIS_Environmental_P12}",
+              "Keyword": "климатическая камера тепло холод влага"
+            },
+            {
+              "AdGroupId": "${group:CIS_Environmental_P12}",
+              "Keyword": "камера температуры и влажности купить"
+            },
+            {
+              "AdGroupId": "${group:CIS_Environmental_P12}",
+              "Keyword": "gdjs 015b"
+            },
+            {
+              "AdGroupId": "${group:CIS_Environmental_P12}",
+              "Keyword": "GDJS-015B купить"
+            },
+            {
+              "AdGroupId": "${group:CIS_Environmental_P13}",
+              "Keyword": "камера уф старения"
+            },
+            {
+              "AdGroupId": "${group:CIS_Environmental_P13}",
+              "Keyword": "камера ультрафиолетового старения купить"
+            },
+            {
+              "AdGroupId": "${group:CIS_Environmental_P13}",
+              "Keyword": "uv 263ls"
+            },
+            {
+              "AdGroupId": "${group:CIS_Environmental_P13}",
+              "Keyword": "UV-263LS купить"
+            },
+            {
+              "AdGroupId": "${group:CIS_Environmental_P14}",
+              "Keyword": "камера соляного тумана"
+            },
+            {
+              "AdGroupId": "${group:CIS_Environmental_P14}",
+              "Keyword": "камера коррозионных испытаний купить"
+            },
+            {
+              "AdGroupId": "${group:CIS_Environmental_P14}",
+              "Keyword": "камера солевого тумана ywx"
+            },
+            {
+              "AdGroupId": "${group:CIS_Environmental_P14}",
+              "Keyword": "YWX-Q-010"
+            },
+            {
+              "AdGroupId": "${group:CIS_Environmental_P14}",
+              "Keyword": "YWX-Q-010 купить"
+            },
+            {
+              "AdGroupId": "${group:CIS_Electrical_Safety_P20}",
+              "Keyword": "прибор для испытания нагретой проволокой"
+            },
+            {
+              "AdGroupId": "${group:CIS_Electrical_Safety_P20}",
+              "Keyword": "установка испытания раскаленной проволокой"
+            },
+            {
+              "AdGroupId": "${group:CIS_Electrical_Safety_P20}",
+              "Keyword": "zrs 3h"
+            },
+            {
+              "AdGroupId": "${group:CIS_Electrical_Safety_P20}",
+              "Keyword": "ZRS-3H купить"
+            }
+          ]
+        }
+      },
+      "refTargets": []
+    }
+  ]
+}

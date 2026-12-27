@@ -1,0 +1,9 @@
+================================================================================
+1. feeds.add 试探 BusinessType
+================================================================================
+  RETAIL         ERR 8000 | An item in the Feeds array contains the unknown parameter Url
+  OTHER          ERR 8000 | An item in the Feeds array contains the unknown parameter Url
+  EDUCATION      ERR 8000 | Feeds.BusinessType contains an invalid enumeration value, expected: RETAIL, HOTELS, REALTY, AUTOMOBILES, FLIGHTS, OTHER
+  HOTELS         ERR 8000 | An item in the Feeds array contains the unknown parameter Url
+  REAL_ESTATE    ERR 8000 | Feeds.BusinessType contains an invalid enumeration value, expected: RETAIL, HOTELS, REALTY, AUTOMOBILES, FLIGHTS, OTHER
+  AUTOMOTIVE     ERR 8000 | Feeds.BusinessType contains an invalid enumeration value, expected: RETAIL, HOTELS, REALTY, AUTOMOBILES, FLIGHTS, OTHER

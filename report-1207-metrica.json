@@ -1,0 +1,927 @@
+{
+  "goalIds": {
+    "form_submit": 681410312,
+    "tel_click": 681410336,
+    "email_click": 681410285,
+    "chat_online": 681410371,
+    "contact_data_auto": 307786483
+  },
+  "results": {
+    "campaign_daily": {
+      "query": {
+        "ids": [
+          45633777
+        ],
+        "dimensions": [
+          "ym:s:date",
+          "ym:s:lastDirectClickOrderName"
+        ],
+        "metrics": [
+          "ym:s:visits",
+          "ym:s:bounceRate",
+          "ym:s:goal681410312reaches",
+          "ym:s:goal681410336reaches",
+          "ym:s:goal681410285reaches",
+          "ym:s:goal681410371reaches",
+          "ym:s:goal307786483reaches"
+        ],
+        "sort": [
+          "-ym:s:visits"
+        ],
+        "date1": "2026-11-30",
+        "date2": "2026-12-06",
+        "filters": "ym:s:lastDirectClickOrderName!=''",
+        "limit": 1000,
+        "offset": 1,
+        "group": "Week",
+        "benchmarks_version": "1795392000000",
+        "benchmarks_sub_industry": "false",
+        "auto_group_size": "1",
+        "exp_bucket_size": "100",
+        "attr_name": "",
+        "funnel_window": "",
+        "benchmarks_quantile": "50",
+        "time_interval": "1SECOND",
+        "intervals": "1",
+        "quantile": "50",
+        "offline_window": "21",
+        "attribution": "CROSS_DEVICE_LAST_SIGNIFICANT",
+        "currency": "USD",
+        "benchmarks_attribution": "Automatic",
+        "adfox_event_id": "0",
+        "funnel_pattern": ""
+      },
+      "data": [
+        {
+          "dimensions": [
+            {
+              "name": "2026-12-03"
+            },
+            {
+              "name": "CIS_2026_Products_20_SevenCountries"
+            }
+          ],
+          "metrics": [
+            376.0,
+            75.26595745,
+            0.0,
+            0.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "name": "2026-12-04"
+            },
+            {
+              "name": "CIS_2026_Products_20_SevenCountries"
+            }
+          ],
+          "metrics": [
+            59.0,
+            91.52542373,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "name": "2026-12-01"
+            },
+            {
+              "name": "CIS_2026_EMC"
+            }
+          ],
+          "metrics": [
+            5.0,
+            20.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "name": "2026-12-02"
+            },
+            {
+              "name": "CIS_2026_EMC"
+            }
+          ],
+          "metrics": [
+            4.0,
+            50.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "name": "2026-12-03"
+            },
+            {
+              "name": "CIS_2026_EMC"
+            }
+          ],
+          "metrics": [
+            4.0,
+            25.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "name": "2026-12-04"
+            },
+            {
+              "name": "CIS_2026_EMC"
+            }
+          ],
+          "metrics": [
+            4.0,
+            25.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "name": "2026-12-05"
+            },
+            {
+              "name": "CIS_2026_Products_20_SevenCountries"
+            }
+          ],
+          "metrics": [
+            4.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "name": "2026-12-06"
+            },
+            {
+              "name": "CIS_2026_Products_20_SevenCountries"
+            }
+          ],
+          "metrics": [
+            4.0,
+            75.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "name": "2026-11-30"
+            },
+            {
+              "name": "CIS_2026_EMC"
+            }
+          ],
+          "metrics": [
+            3.0,
+            66.66666667,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "name": "2026-12-01"
+            },
+            {
+              "name": "CIS_2026_Environmental"
+            }
+          ],
+          "metrics": [
+            3.0,
+            33.33333333,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "name": "2026-12-03"
+            },
+            {
+              "name": "CIS_2026_Environmental"
+            }
+          ],
+          "metrics": [
+            3.0,
+            66.66666667,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "name": "2026-11-30"
+            },
+            {
+              "name": "CIS_2026_Environmental"
+            }
+          ],
+          "metrics": [
+            2.0,
+            100.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "name": "2026-12-04"
+            },
+            {
+              "name": "CIS_2026_Environmental"
+            }
+          ],
+          "metrics": [
+            2.0,
+            50.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "name": "2026-12-05"
+            },
+            {
+              "name": "CIS_2026_EMC"
+            }
+          ],
+          "metrics": [
+            2.0,
+            50.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "name": "2026-12-01"
+            },
+            {
+              "name": "CIS_Search_Brand"
+            }
+          ],
+          "metrics": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "name": "2026-12-02"
+            },
+            {
+              "name": "CIS_2026_Environmental"
+            }
+          ],
+          "metrics": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "name": "2026-12-02"
+            },
+            {
+              "name": "CIS_2026_Lighting_Photometry"
+            }
+          ],
+          "metrics": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "name": "2026-12-02"
+            },
+            {
+              "name": "CIS_Search_Brand"
+            }
+          ],
+          "metrics": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "name": "2026-12-04"
+            },
+            {
+              "name": "CIS_2026_Lighting_Photometry"
+            }
+          ],
+          "metrics": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "name": "2026-12-04"
+            },
+            {
+              "name": "CIS_Search_Brand"
+            }
+          ],
+          "metrics": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "name": "2026-12-05"
+            },
+            {
+              "name": "CIS_2026_Lighting_Photometry"
+            }
+          ],
+          "metrics": [
+            1.0,
+            100.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "total_rows": 21,
+      "total_rows_rounded": false,
+      "sampled": false,
+      "contains_sensitive_data": false,
+      "sample_share": 1.0,
+      "sample_size": 12857,
+      "sample_space": 12857,
+      "data_lag": 0,
+      "totals": [
+        482.0,
+        73.65145228,
+        0.0,
+        0.0,
+        2.0,
+        0.0,
+        0.0
+      ],
+      "min": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max": [
+        376.0,
+        100.0,
+        0.0,
+        0.0,
+        2.0,
+        0.0,
+        0.0
+      ]
+    },
+    "country": {
+      "query": {
+        "ids": [
+          45633777
+        ],
+        "dimensions": [
+          "ym:s:regionCountry"
+        ],
+        "metrics": [
+          "ym:s:visits",
+          "ym:s:bounceRate",
+          "ym:s:goal681410312reaches",
+          "ym:s:goal681410336reaches",
+          "ym:s:goal681410285reaches",
+          "ym:s:goal681410371reaches",
+          "ym:s:goal307786483reaches"
+        ],
+        "sort": [
+          "-ym:s:visits"
+        ],
+        "date1": "2026-11-30",
+        "date2": "2026-12-06",
+        "filters": "ym:s:lastDirectClickOrderName!=''",
+        "limit": 1000,
+        "offset": 1,
+        "group": "Week",
+        "benchmarks_version": "1795392000000",
+        "benchmarks_sub_industry": "false",
+        "auto_group_size": "1",
+        "exp_bucket_size": "100",
+        "attr_name": "",
+        "funnel_window": "",
+        "benchmarks_quantile": "50",
+        "time_interval": "1SECOND",
+        "intervals": "1",
+        "quantile": "50",
+        "offline_window": "21",
+        "attribution": "CROSS_DEVICE_LAST_SIGNIFICANT",
+        "currency": "USD",
+        "benchmarks_attribution": "Automatic",
+        "adfox_event_id": "0",
+        "funnel_pattern": ""
+      },
+      "data": [
+        {
+          "dimensions": [
+            {
+              "icon_id": "207",
+              "icon_type": "country",
+              "iso_name": "KG",
+              "id": "207",
+              "name": "Kyrgyzstan"
+            }
+          ],
+          "metrics": [
+            132.0,
+            81.06060606,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "icon_id": "167",
+              "icon_type": "country",
+              "iso_name": "AZ",
+              "id": "167",
+              "name": "Azerbaijan"
+            }
+          ],
+          "metrics": [
+            106.0,
+            64.1509434,
+            0.0,
+            0.0,
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "icon_id": "209",
+              "icon_type": "country",
+              "iso_name": "TJ",
+              "id": "209",
+              "name": "Tajikistan"
+            }
+          ],
+          "metrics": [
+            102.0,
+            87.25490196,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "icon_id": "168",
+              "icon_type": "country",
+              "iso_name": "AM",
+              "id": "168",
+              "name": "Armenia"
+            }
+          ],
+          "metrics": [
+            54.0,
+            70.37037037,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "icon_id": "225",
+              "icon_type": "country",
+              "iso_name": "RU",
+              "id": "225",
+              "name": "Russia"
+            }
+          ],
+          "metrics": [
+            52.0,
+            44.23076923,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "icon_id": "208",
+              "icon_type": "country",
+              "iso_name": "MD",
+              "id": "208",
+              "name": "Moldova"
+            }
+          ],
+          "metrics": [
+            31.0,
+            90.32258065,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "icon_id": "149",
+              "icon_type": "country",
+              "iso_name": "BY",
+              "id": "149",
+              "name": "Belarus"
+            }
+          ],
+          "metrics": [
+            3.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "icon_id": "169",
+              "icon_type": "country",
+              "iso_name": "GE",
+              "id": "169",
+              "name": "Georgia"
+            }
+          ],
+          "metrics": [
+            2.0,
+            100.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "total_rows": 8,
+      "total_rows_rounded": false,
+      "sampled": false,
+      "contains_sensitive_data": false,
+      "sample_share": 1.0,
+      "sample_size": 12857,
+      "sample_space": 12857,
+      "data_lag": 0,
+      "totals": [
+        482.0,
+        73.65145228,
+        0.0,
+        0.0,
+        2.0,
+        0.0,
+        0.0
+      ],
+      "min": [
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max": [
+        132.0,
+        100.0,
+        0.0,
+        0.0,
+        2.0,
+        0.0,
+        0.0
+      ]
+    },
+    "source": {
+      "query": {
+        "ids": [
+          45633777
+        ],
+        "dimensions": [
+          "ym:s:lastSignTrafficSource"
+        ],
+        "metrics": [
+          "ym:s:visits",
+          "ym:s:bounceRate",
+          "ym:s:goal681410312reaches",
+          "ym:s:goal681410336reaches",
+          "ym:s:goal681410285reaches",
+          "ym:s:goal681410371reaches",
+          "ym:s:goal307786483reaches"
+        ],
+        "sort": [
+          "-ym:s:visits"
+        ],
+        "date1": "2026-11-30",
+        "date2": "2026-12-06",
+        "limit": 1000,
+        "offset": 1,
+        "group": "Week",
+        "benchmarks_version": "1795392000000",
+        "benchmarks_sub_industry": "false",
+        "auto_group_size": "1",
+        "exp_bucket_size": "100",
+        "attr_name": "",
+        "funnel_window": "",
+        "benchmarks_quantile": "50",
+        "time_interval": "1SECOND",
+        "intervals": "1",
+        "quantile": "50",
+        "offline_window": "21",
+        "attribution": "CROSS_DEVICE_LAST_SIGNIFICANT",
+        "currency": "USD",
+        "benchmarks_attribution": "Automatic",
+        "adfox_event_id": "0",
+        "funnel_pattern": ""
+      },
+      "data": [
+        {
+          "dimensions": [
+            {
+              "icon_id": "0",
+              "icon_type": "traffic-source",
+              "name": "Direct traffic",
+              "id": "direct"
+            }
+          ],
+          "metrics": [
+            6699.0,
+            88.56545753,
+            11.0,
+            0.0,
+            1.0,
+            1.0,
+            2.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "icon_id": "2",
+              "icon_type": "traffic-source",
+              "name": "Search engine traffic",
+              "id": "organic"
+            }
+          ],
+          "metrics": [
+            4530.0,
+            43.200883,
+            21.0,
+            2.0,
+            3.0,
+            1.0,
+            8.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "icon_id": "3",
+              "icon_type": "traffic-source",
+              "name": "Ad traffic",
+              "id": "ad"
+            }
+          ],
+          "metrics": [
+            1356.0,
+            47.12389381,
+            17.0,
+            6.0,
+            6.0,
+            8.0,
+            10.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "icon_id": "1",
+              "icon_type": "traffic-source",
+              "name": "Link traffic",
+              "id": "referral"
+            }
+          ],
+          "metrics": [
+            167.0,
+            16.76646707,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "icon_id": "-1",
+              "icon_type": "traffic-source",
+              "name": "Internal traffic",
+              "id": "internal"
+            }
+          ],
+          "metrics": [
+            100.0,
+            25.0,
+            1.0,
+            2.0,
+            1.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "dimensions": [
+            {
+              "icon_id": "8",
+              "icon_type": "traffic-source",
+              "name": "Social network traffic",
+              "id": "social"
+            }
+          ],
+          "metrics": [
+            5.0,
+            20.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "total_rows": 6,
+      "total_rows_rounded": false,
+      "sampled": false,
+      "contains_sensitive_data": false,
+      "sample_share": 1.0,
+      "sample_size": 12857,
+      "sample_space": 12857,
+      "data_lag": 0,
+      "totals": [
+        12857.0,
+        66.75740842,
+        50.0,
+        11.0,
+        11.0,
+        10.0,
+        21.0
+      ],
+      "min": [
+        5.0,
+        16.76646707,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max": [
+        6699.0,
+        88.56545753,
+        21.0,
+        6.0,
+        6.0,
+        8.0,
+        10.0
+      ]
+    }
+  }
+}

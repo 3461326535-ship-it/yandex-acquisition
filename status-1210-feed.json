@@ -1,0 +1,21 @@
+{
+  "httpStatus": 200,
+  "units": "16/164018/168000",
+  "response": {
+    "result": {
+      "Feeds": [
+        {
+          "Id": 4184466,
+          "Name": "LISUN CIS products 2026-12",
+          "UpdatedAt": "2026-12-09T09:05:41",
+          "NumberOfItems": 20,
+          "NumberOfListings": 0,
+          "Status": "UPDATING",
+          "UrlFeed": {
+            "Url": "https://demo.lisungroup.cn/yandex-feed.xml?v=20261209-1412"
+          }
+        }
+      ]
+    }
+  }
+}

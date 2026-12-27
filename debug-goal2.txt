@@ -1,0 +1,5 @@
+A {"goal":{"is_favorite":1}} -> HTTP 400 {"errors":[{"error_type":"invalid_json","message":"Could not read JSON, error in line 1, column 27, path: goal"}],"code":400,"message":"Could not read JSON, error in line 1, column 27, path: goal"}
+B is_favorite:true -> HTTP 400 {"errors":[{"error_type":"invalid_json","message":"Could not read JSON, error in line 1, column 28, path: goal"}],"code":400,"message":"Could not read JSON, error in line 1, column 28, path: goal"}
+C flat is_favorite:1 -> HTTP 400 {"errors":[{"error_type":"invalid_parameter","message":"must not be null","location":"goal"}],"code":400,"message":"must not be null"}
+D charset -> HTTP 400 {"errors":[{"error_type":"invalid_json","message":"Could not read JSON, error in line 1, column 25, path: goal"}],"code":400,"message":"Could not read JSON, error in line 1, column 25, path: goal"}
+E full-object -> OK 200 {"goal":{"id":681410336,"name":"tel_click","type":"action","default_price":0.0,"is_retargeting":0,"goal_source":"user","is_favorite":1,"status":"Active","labels":[],"conditions":[{"type":"contain","ur

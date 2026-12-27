@@ -1,0 +1,138 @@
+=== Metrica 目标完整属性 ===
+共 17 个目标
+
+ID: 307786483
+  name: Автоцель: заполнил контактные данные
+  type: contact_data
+  is_favorite(关键目标): 1
+  default_price: 0.0
+  flag: None
+  status: Active
+
+ID: 681410285
+  name: email_click
+  type: action
+  is_favorite(关键目标): 1
+  default_price: 0.0
+  flag: None
+  status: Active
+
+ID: 681410312
+  name: wpform_submission_submit
+  type: action
+  is_favorite(关键目标): 1
+  default_price: 0.0
+  flag: None
+  status: Active
+
+ID: 681410336
+  name: tel_click
+  type: action
+  is_favorite(关键目标): 1
+  default_price: 0.0
+  flag: None
+  status: Active
+
+ID: 681410371
+  name: chat_online
+  type: action
+  is_favorite(关键目标): 1
+  default_price: 0.0
+  flag: None
+  status: Active
+
+ID: 321590895
+  name: Свяжитесь с нами
+  type: url
+  is_favorite(关键目标): 0
+  default_price: 0.0
+  flag: None
+  status: Active
+
+ID: 322126957
+  name: Контактная форма
+  type: button
+  is_favorite(关键目标): 0
+  default_price: 0.0
+  flag: None
+  status: Active
+
+ID: 230265219
+  name: Все номера телефонов
+  type: phone
+  is_favorite(关键目标): 0
+  default_price: 0.0
+  flag: None
+  status: Active
+
+ID: 321675597
+  name: Форма страницы продукта
+  type: button
+  is_favorite(关键目标): 0
+  default_price: 0.0
+  flag: None
+  status: Active
+
+ID: 328615827
+  name: Отправка формы
+  type: url
+  is_favorite(关键目标): 0
+  default_price: 0.0
+  flag: None
+  status: Active
+
+ID: 328615871
+  name: SalesHK@Lisungroup.com
+  type: email
+  is_favorite(关键目标): 0
+  default_price: 0.0
+  flag: None
+  status: Active
+
+ID: 328615872
+  name: SalesSH@Lisungroup.com
+  type: email
+  is_favorite(关键目标): 0
+  default_price: 0.0
+  flag: None
+  status: Active
+
+ID: 328615873
+  name: SalesDE@Lisungroup.com
+  type: email
+  is_favorite(关键目标): 0
+  default_price: 0.0
+  flag: None
+  status: Active
+
+ID: 328615874
+  name: Sales@Lisungroup.com
+  type: email
+  is_favorite(关键目标): 0
+  default_price: 0.0
+  flag: None
+  status: Active
+
+ID: 329102185
+  name: Автоцель: клик по email
+  type: email
+  is_favorite(关键目标): 0
+  default_price: 0.0
+  flag: None
+  status: Active
+
+ID: 338957614
+  name: Автоцель: отправил контактные данные
+  type: contact_data_sent
+  is_favorite(关键目标): 0
+  default_price: 0.0
+  flag: None
+  status: Active
+
+ID: 681410120
+  name: wpform_submission
+  type: action
+  is_favorite(关键目标): 0
+  default_price: 0.0
+  flag: None
+  status: Active

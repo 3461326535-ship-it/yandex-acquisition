@@ -1,0 +1,129 @@
+[
+ {
+  "Id": 716087823,
+  "Name": "CIS_Search_Brand",
+  "NegativeKeywords": {
+   "Items": [
+    "chat gp",
+    "chatgpt",
+    "lxp",
+    "neg",
+    "oyin oynash",
+    "oyinlar",
+    "roe",
+    "snr 0010",
+    "анифап",
+    "взлет",
+    "измерительное окно",
+    "измерительные приборы",
+    "измеряющий освещение",
+    "контрольно измерительная техника",
+    "кт903",
+    "магазин",
+    "мультиметр",
+    "очищения окисления",
+    "пускового тока",
+    "следящего света",
+    "средства измерений",
+    "тестер",
+    "цифровые измерительные приборы",
+    "электроизмерительные приборы"
+   ]
+  },
+  "TextCampaign": {
+   "BiddingStrategy": {
+    "Search": {
+     "BiddingStrategyType": "WB_MAXIMUM_CLICKS",
+     "WbMaximumClicks": {
+      "WeeklySpendLimit": 10000000,
+      "BudgetType": "WEEKLY_BUDGET",
+      "BidCeiling": 550000
+     }
+    },
+    "Network": {
+     "BiddingStrategyType": "SERVING_OFF"
+    }
+   }
+  }
+ },
+ {
+  "Id": 716738018,
+  "Name": "CIS_2026_Lighting_Photometry",
+  "NegativeKeywords": null,
+  "TextCampaign": {
+   "BiddingStrategy": {
+    "Search": {
+     "BiddingStrategyType": "WB_MAXIMUM_CLICKS",
+     "WbMaximumClicks": {
+      "WeeklySpendLimit": 25000000,
+      "BudgetType": "WEEKLY_BUDGET",
+      "BidCeiling": null
+     }
+    },
+    "Network": {
+     "BiddingStrategyType": "SERVING_OFF"
+    }
+   }
+  }
+ },
+ {
+  "Id": 716738019,
+  "Name": "CIS_2026_EMC",
+  "NegativeKeywords": null,
+  "TextCampaign": {
+   "BiddingStrategy": {
+    "Search": {
+     "BiddingStrategyType": "WB_MAXIMUM_CLICKS",
+     "WbMaximumClicks": {
+      "WeeklySpendLimit": 50000000,
+      "BudgetType": "WEEKLY_BUDGET",
+      "BidCeiling": null
+     }
+    },
+    "Network": {
+     "BiddingStrategyType": "SERVING_OFF"
+    }
+   }
+  }
+ },
+ {
+  "Id": 716738020,
+  "Name": "CIS_2026_Environmental",
+  "NegativeKeywords": null,
+  "TextCampaign": {
+   "BiddingStrategy": {
+    "Search": {
+     "BiddingStrategyType": "WB_MAXIMUM_CLICKS",
+     "WbMaximumClicks": {
+      "WeeklySpendLimit": 25000000,
+      "BudgetType": "WEEKLY_BUDGET",
+      "BidCeiling": null
+     }
+    },
+    "Network": {
+     "BiddingStrategyType": "SERVING_OFF"
+    }
+   }
+  }
+ },
+ {
+  "Id": 717021362,
+  "Name": "CIS_2026_Products_20_SevenCountries",
+  "NegativeKeywords": null,
+  "TextCampaign": {
+   "BiddingStrategy": {
+    "Search": {
+     "BiddingStrategyType": "AVERAGE_CPC",
+     "AverageCpc": {
+      "AverageCpc": 1000000,
+      "WeeklySpendLimit": 30000000,
+      "BudgetType": "WEEKLY_BUDGET"
+     }
+    },
+    "Network": {
+     "BiddingStrategyType": "SERVING_OFF"
+    }
+   }
+  }
+ }
+]

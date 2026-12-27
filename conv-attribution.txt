@@ -1,0 +1,7 @@
+筛选                             tel_click    wpform_submit email_click  chat_online  fill_contact  合计
+全部来源                           34           158          12           28           56            288
+Ad traffic（含Google）            13           23           2            11           16            65
+仅 Yandex Direct                0            0            0            0            0             0
+仅 Google Ads                   0            0            0            0            0             0
+自然搜索                           7            74           4            9            18            112
+直接访问                           4            40           6            3            13            66

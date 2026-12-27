@@ -1,0 +1,71 @@
+{
+  "result": {
+    "Ads": [
+      {
+        "Id": 1928099727146962520,
+        "AdGroupId": 5832353371,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Испытания на водонепроницаемость и пылезащиту. Подбор и расчёт цены.",
+          "Title": "JL-X — камера для испытаний IPX5/IPX6. Камера IPX: цена",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/ip-waterproof-dustproof/waterproof-test.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962521,
+        "AdGroupId": 5832353372,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Климатические испытания материалов. Подбор объёма и расчёт стоимости.",
+          "Title": "GDJS-015B — камера тепла, холода и влаги",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/environmental-test-chamber/high-and-low-temperature-humidity-chamber.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962522,
+        "AdGroupId": 5832353373,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Ускоренные испытания на светостойкость. Подбор модели и цена.",
+          "Title": "UV-263LS — камера УФ-старения материалов. UV-263LS: цена",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/weathering-corrosion-test/uv-aging-test-chamber.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      },
+      {
+        "Id": 1928099727146962523,
+        "AdGroupId": 5832353374,
+        "Status": "ACCEPTED",
+        "Type": "TEXT_AD",
+        "TextAd": {
+          "Text": "Испытания на коррозионную стойкость покрытий. Подбор и стоимость.",
+          "Title": "YWX/Q-010 — камера соляного тумана. YWX/Q-010: цена",
+          "Title2": null,
+          "Href": "https://ru.lisungroup.com/products/weathering-corrosion-test/salt-spray-test-machine.html",
+          "Mobile": "NO",
+          "DisplayUrlPath": null,
+          "VCardId": null,
+          "SitelinkSetId": null
+        }
+      }
+    ]
+  },
+  "count": 4
+}

@@ -1,0 +1,453 @@
+[
+  {
+    "path": "D:\\Downloads\\cis_quotations_detail.csv",
+    "exists": true,
+    "size": 584749,
+    "type": "csv",
+    "encoding": "utf-8-sig",
+    "data_rows": 6215,
+    "sample": [
+      [
+        "报价单号",
+        "区域",
+        "客户",
+        "产品编码",
+        "产品名称",
+        "规格型号",
+        "数量",
+        "单位",
+        "单价",
+        "金额"
+      ],
+      [
+        "QTLS20263750",
+        "俄罗斯",
+        "Special Systems Photonics LLC",
+        "IS-0.5M-UFT",
+        "",
+        "",
+        "1.000",
+        "10014",
+        "1580.000000",
+        "1580.0000"
+      ],
+      [
+        "QTLS20263746",
+        "俄罗斯",
+        "Geniled",
+        "M9824A",
+        "",
+        "",
+        "1.000",
+        "10014",
+        "1590.000000",
+        "1590.0000"
+      ],
+      [
+        "QTLS20263746",
+        "俄罗斯",
+        "Geniled",
+        "M9835A",
+        "",
+        "",
+        "1.000",
+        "10014",
+        "2980.000000",
+        "2980.0000"
+      ],
+      [
+        "QTLS20263732",
+        "乌兹别克斯坦",
+        "EKLES SERTFICATE",
+        "ZRS-3H",
+        "",
+        "",
+        "1.000",
+        "10014",
+        "2600.000000",
+        "2600.0000"
+      ],
+      [
+        "QTLS20263732",
+        "乌兹别克斯坦",
+        "EKLES SERTFICATE",
+        "ZY-3",
+        "",
+        "",
+        "1.000",
+        "10014",
+        "2600.000000",
+        "2600.0000"
+      ]
+    ]
+  },
+  {
+    "path": "D:\\Downloads\\cis_quotations_main.csv",
+    "exists": true,
+    "size": 93597,
+    "type": "csv",
+    "encoding": "utf-8-sig",
+    "data_rows": 1764,
+    "sample": [
+      [
+        "quotationId",
+        "报价单号",
+        "区域",
+        "客户"
+      ],
+      [
+        "39527",
+        "QTLS20263750",
+        "俄罗斯",
+        "Special Systems Photonics LLC"
+      ],
+      [
+        "39522",
+        "QTLS20263746",
+        "俄罗斯",
+        "Geniled"
+      ],
+      [
+        "39508",
+        "QTLS20263732",
+        "乌兹别克斯坦",
+        "EKLES SERTFICATE"
+      ],
+      [
+        "39492",
+        "QTLS20263716",
+        "俄罗斯",
+        "EKS Lighting Technology Ltd"
+      ],
+      [
+        "39490",
+        "QTLS20263714",
+        "白俄罗斯",
+        "LLC Globaltest"
+      ]
+    ]
+  },
+  {
+    "path": "D:\\Downloads\\cis_orders_detail.csv",
+    "exists": true,
+    "size": 47986,
+    "type": "csv",
+    "encoding": "utf-8-sig",
+    "data_rows": 423,
+    "sample": [
+      [
+        "订单号",
+        "区域",
+        "客户",
+        "产品编码",
+        "产品名称",
+        "规格型号",
+        "数量",
+        "单位",
+        "单价",
+        "金额",
+        "海关编码"
+      ],
+      [
+        "PILS20260622",
+        "乌兹别克斯坦(Uzbekstan)",
+        "EKLES SERTFICATE",
+        "ZRS-3H",
+        "",
+        "",
+        "1.000000",
+        "10014",
+        "2600.000000",
+        "2600.00000",
+        ""
+      ],
+      [
+        "PILS20260622",
+        "乌兹别克斯坦(Uzbekstan)",
+        "EKLES SERTFICATE",
+        "ZY-3",
+        "",
+        "",
+        "1.000000",
+        "10014",
+        "2600.000000",
+        "2600.00000",
+        ""
+      ],
+      [
+        "PILS20260622",
+        "乌兹别克斯坦(Uzbekstan)",
+        "EKLES SERTFICATE",
+        "TTC-1",
+        "",
+        "",
+        "1.000000",
+        "10014",
+        "2900.000000",
+        "2900.00000",
+        ""
+      ],
+      [
+        "PILS20260622",
+        "乌兹别克斯坦(Uzbekstan)",
+        "EKLES SERTFICATE",
+        "RSB-WC",
+        "",
+        "",
+        "1.000000",
+        "10014",
+        "3300.000000",
+        "3300.00000",
+        ""
+      ],
+      [
+        "PILS20260583",
+        "哈萨克斯坦(Kazakhstan)",
+        "T-Standard LLP",
+        "LISN-C",
+        "",
+        "",
+        "1.000000",
+        "10014",
+        "980.000000",
+        "980.00000",
+        ""
+      ]
+    ]
+  },
+  {
+    "path": "D:\\Downloads\\cis_orders_main.csv",
+    "exists": true,
+    "size": 7635,
+    "type": "csv",
+    "encoding": "utf-8-sig",
+    "data_rows": 112,
+    "sample": [
+      [
+        "orderId",
+        "订单号",
+        "区域",
+        "客户"
+      ],
+      [
+        "6575",
+        "PILS20260622",
+        "乌兹别克斯坦(Uzbekstan)",
+        "EKLES SERTFICATE"
+      ],
+      [
+        "6536",
+        "PILS20260583",
+        "哈萨克斯坦(Kazakhstan)",
+        "T-Standard LLP"
+      ],
+      [
+        "6509",
+        "PILS20260556",
+        "哈萨克斯坦(Kazakhstan)",
+        "Limited Liability Partnership «KAZAUTOCERT»"
+      ],
+      [
+        "6482",
+        "PILS20260529",
+        "哈萨克斯坦(Kazakhstan)",
+        "LLP \"Light KZ-2020\""
+      ],
+      [
+        "6457",
+        "PILS20260504",
+        "俄罗斯(Russian Federation)",
+        "LLC Trade and Manufacturing Company “Varton”"
+      ]
+    ]
+  },
+  {
+    "path": "D:\\Downloads\\google setup-20260527.xlsx",
+    "exists": true,
+    "size": 26647,
+    "type": "xlsx",
+    "error": "TypeError: expected <class 'openpyxl.styles.fills.Fill'>"
+  },
+  {
+    "path": "D:\\Downloads\\LISUN_俄语站翻译问题.xlsx",
+    "exists": true,
+    "size": 38189,
+    "type": "xlsx",
+    "sheets": [
+      {
+        "name": "唯一URL",
+        "rows": 22,
+        "cols": 8,
+        "sample": [
+          [
+            "序号",
+            "落地页 URL",
+            "归属广告组",
+            "组数",
+            "产品方向",
+            "页面状态",
+            "错误条数",
+            "结论"
+          ],
+          [
+            1,
+            "https://ru.lisungroup.com/products/goniophotometer/lm-79-moving-detector-goniophotometer.html",
+            "RU_Search_Optical::G8",
+            1,
+            "分布式光度计",
+            "HTTP 200 / ru",
+            15,
+            "需重写"
+          ],
+          [
+            2,
+            "https://ru.lisungroup.com/products/integrating-sphere/high-precision-spectroradiometer-integrating-sphere-system.html",
+            "RU_Search_Optical::G10; KZ_Search_Core::G10",
+            2,
+            "光谱积分球系统",
+            "HTTP 200 / ru",
+            4,
+            "需重写"
+          ],
+          [
+            3,
+            "https://ru.lisungroup.com/products/integrating-sphere/portable-ccd-spectroradiometer.html",
+            "RU_Search_Optical::H1",
+            1,
+            "手持光谱仪",
+            "HTTP 200 / ru",
+            3,
+            "需修订"
+          ],
+          [
+            4,
+            "https://ru.lisungroup.com/products/emi-test-system/emi-test-receiver.html",
+            "RU_Search_EMC::G1; UZ_Search_EMC::G1",
+            2,
+            "EMI 接收测试",
+            "HTTP 200 / ru",
+            7,
+            "需重写"
+          ],
+          [
+            5,
+            "https://ru.lisungroup.com/products/emi-and-emc-test-system/surge-generator.html",
+            "RU_Search_EMC::G2; UZ_Search_EMC::G2; CIS_Other_Search::G2",
+            3,
+            "浪涌抗扰度",
+            "HTTP 200 / ru",
+            10,
+            "需重写"
+          ],
+          [
+            6,
+            "https://ru.lisungroup.com/products/emi-and-emc-test-system/electrostatic-discharge-simulator.html",
+            "RU_Search_EMC::G3; UZ_Search_EMC::G3; KZ_Search_Core::G3; BY_Search_EMC::G3; CIS_Other_Search::G3",
+            5,
+            "静电放电",
+            "HTTP 200 / ru",
+            4,
+            "需修订"
+          ],
+          [
+            7,
+            "https://ru.lisungroup.com/products/emi-and-emc-test-system/eft-immunity-measurement.html",
+            "RU_Search_EMC::G4; UZ_Search_EMC::G4",
+            2,
+            "EFT 脉冲群",
+            "HTTP 200 / ru",
+            3,
+            "需修订"
+          ]
+        ]
+      },
+      {
+        "name": "每页错误",
+        "rows": 156,
+        "cols": 8,
+        "sample": [
+          [
+            "页序",
+            "落地页 URL",
+            "级别",
+            "错误类型",
+            "具体问题（原文 → 说明）",
+            "建议改法",
+            "谁去改",
+            "复核标记"
+          ],
+          [
+            "1",
+            "https://ru.lisungroup.com/products/goniophotometer/lm-79-moving-detector-goniophotometer.html",
+            "P0",
+            "占位符泄漏",
+            "原文：«Вт/мXNUMX»、«12,000 XNUMX люмен»、«1,000,000 XNUMX XNUMX циклов»\n问题：上标 ² 与千分位分隔符也被写成 «XNUMX»：P13 «Вт/мXNUMX»（英文 W/m²）、P01 «12,000 XNUMX люмен»、P18 «1,000,000 …",
+            "按英文恢复：Вт/м²、12 000 люмен、1 000 000 циклов、13 А（以英文原值为准）",
+            "翻译流程",
+            "复核标记"
+          ],
+          [
+            "1",
+            "https://ru.lisungroup.com/products/goniophotometer/lm-79-moving-detector-goniophotometer.html",
+            "P0",
+            "术语误译",
+            "原文：LM-79 Гониофотометр с детектором движения (зеркало типа C)\n问题：「детектор движения」= 运动传感器（红外感应），与 moving detector（转臂移动探测器）完全不是一回事，专业买家一眼看出外行。",
+            "Гониофотометр с подвижным детектором и зеркалом типа C (LM-79)",
+            "俄语站",
+            null
+          ],
+          [
+            "1",
+            "https://ru.lisungroup.com/products/goniophotometer/lm-79-moving-detector-goniophotometer.html",
+            "P0",
+            "句子拼接崩坏",
+            "原文：разработан в строгом соответствии с IES LM-79Система соответствует ста…\n问题：机翻把一句话拆成两截又拼回去：缺空格、двойное «соответствует»、版本号 «-24» 掉到句尾成了孤字。这是最典型的机翻残骸。",
+            "разработан в строгом соответствии с IES LM-79-24 и EN 13032-1:2019",
+            "翻译流程",
+            null
+          ],
+          [
+            "1",
+            "https://ru.lisungroup.com/products/goniophotometer/lm-79-moving-detector-goniophotometer.html",
+            "P0",
+            "型号被转写成西里尔字母",
+            "原文：ЛСГ-6000 / ЛСГ-6000Б / ЛСГ-6000Л\n问题：LSG-6000 被转成 «ЛСГ-6000»，与广告标题、型录、报价单全部对不上；买家复制型号搜索会搜不到。",
+            "LSG-6000 / LSG-6000B / LSG-6000L",
+            "词表",
+            null
+          ],
+          [
+            "1",
+            "https://ru.lisungroup.com/products/goniophotometer/lm-79-moving-detector-goniophotometer.html",
+            "P0",
+            "数据丢失",
+            "原文：值格为空（英文为 «<0.1%»）\n问题：俄语页该值为空单元格。英文是 `<0.1%`，以 `<` 开头的文本在翻译链路里被当作标签处理掉了；同页其他 `<` 开头的值也有风险。",
+            "补回 «<0,1 %»",
+            "翻译流程",
+            null
+          ],
+          [
+            "1",
+            "https://ru.lisungroup.com/products/goniophotometer/lm-79-moving-detector-goniophotometer.html",
+            "P1",
+            "语序崩坏 / 缺型号",
+            "原文：LM-79 Подвижный детектор Гониофотометр с подвижным зеркалом типа C\n问题：四个名词直接堆叠，读不成句；且广告标题承诺型号 LSG-6000，title 里没有型号。",
+            "LSG-6000 — гониофотометр с подвижным детектором и зеркалом типа C (LM-79)",
+            "英文站",
+            null
+          ],
+          [
+            "1",
+            "https://ru.lisungroup.com/products/goniophotometer/lm-79-moving-detector-goniophotometer.html",
+            "P1",
+            "性数一致错误",
+            "原文：Движущееся детекторное зеркало гониофотометра типа С производства LISU…\n问题：主语是中性名词 «зеркало»，谓语却用阳性 «предназначен»；「измерения светодиодов」（测量 LED 本身）语义也错，应为测量 LED 灯具…",
+            "Гониофотометр LSG-6000 с подвижным детектором типа C предназначен для измерений светодиодн…",
+            "俄语站",
+            null
+          ]
+        ]
+      }
+    ]
+  }
+]
